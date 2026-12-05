@@ -33,7 +33,7 @@
     ],
     "max_age_years": 20
   },
-  "checked_at": "2026-11-28T15:09:53+08:00",
+  "checked_at": "2026-12-05T14:58:44+08:00",
   "sources": [
     {
       "source": "幸福家",
@@ -61,9 +61,13 @@
       "source": "信義",
       "pages": 1,
       "discovered": 19,
-      "parsed": 19,
+      "parsed": 16,
       "matched": 0,
-      "errors": [],
+      "errors": [
+        "HTTPSConnectionPool(host='www.sinyi.com.tw', port=443): Read timed out. (read timeout=20)",
+        "HTTPSConnectionPool(host='www.sinyi.com.tw', port=443): Read timed out. (read timeout=20)",
+        "HTTPSConnectionPool(host='www.sinyi.com.tw', port=443): Read timed out. (read timeout=20)"
+      ],
       "scope": "最多3頁、20詳細頁；不代表全市場",
       "status": "部分範圍已讀取"
     },
@@ -83,9 +87,11 @@
       "source": "591",
       "pages": 1,
       "discovered": 5,
-      "parsed": 5,
+      "parsed": 4,
       "matched": 0,
-      "errors": [],
+      "errors": [
+        "來源跳轉到其他網域"
+      ],
       "scope": "最多3頁、20詳細頁；不代表全市場",
       "status": "部分範圍已讀取"
     }
@@ -93,39 +99,42 @@
   "listings": [],
   "pending": [
     {
-      "title": "綠綠光彩森林系電梯車墅",
-      "address": "台南市安南區買屋",
+      "title": "安南大地坪電梯獨霸豪邸",
+      "address": "台南市安南區安中路一段９２４號",
       "district": "安南區",
       "type": "別墅/透天",
       "price_twd": null,
-      "building_ping": 108.84,
-      "land_ping": 55.21,
-      "main_ping": 92.89,
-      "age_years": 11.1,
+      "building_ping": 135.6,
+      "land_ping": 95.1,
+      "main_ping": 126.7,
+      "age_years": 14.9,
       "elevator": "刊登稱有電梯，設備現況待看屋",
       "amenities": {
-        "採買": [],
+        "採買": [
+          " 有景觀 有陽台 廁所開窗 房間皆有窗 近公園 近市場 2D/3D看屋 有電梯 新降價 近學校 有 21",
+          "宅區; 注意事項 -- 物件特色 機能 近公園 近市場 近學校 特色 2D/3D看屋 新降價 屋況 房間"
+        ],
         "交通": [
-          "也可快速連結國道1永康交流道",
-          "請依照捷運官方實際核定站名為主 交通 寵物 公車 ( 1 ) 公共自行車 ( 1 ) 0 環館三路"
+          "經由安吉路串連國道系統交流道與外縣市交通",
+          "區內亦有多條公車路線"
         ],
         "醫療": [
-          "可就近中洲寮的診所",
-          "大型醫療院所則可至市立安南醫院"
+          "區內設有診所與藥局",
+          "大型醫療院所可就近前往奇美醫院"
         ],
         "公園": [
-          " 警衛管理 具垃圾處理 健身房 游泳池 有花園 近公園 2D/3D看屋 有電梯 有 91 人也在關注這間",
-          "分區證明影本; 注意事項 -- 物件特色 機能 近公園 特色 2D/3D看屋 屋況 房間皆有窗 前後陽台"
+          " 有裝潢 有景觀 有陽台 廁所開窗 房間皆有窗 近公園 近市場 2D/3D看屋 有電梯 新降價 近學校 ",
+          "－１」住宅區; 注意事項 -- 物件特色 機能 近公園 近市場 近學校 特色 2D/3D看屋 新降價 屋"
         ]
       },
       "source": "信義",
-      "url": "https://www.sinyi.com.tw/buy/house/8443RL",
-      "checked_at": "2026-11-28T15:10:28+08:00",
+      "url": "https://www.sinyi.com.tw/buy/house/7590XJ",
+      "checked_at": "2026-12-05T15:01:50+08:00",
       "status": "待核對",
       "reasons": [
         "price_twd待確認"
       ],
-      "is_new_listing": false
+      "is_new_listing": true
     }
   ],
   "excluded": [
@@ -148,7 +157,7 @@
       },
       "source": "幸福家",
       "url": "https://www.singfujia.com/buy/detail/99317",
-      "checked_at": "2026-11-28T15:09:58+08:00",
+      "checked_at": "2026-12-05T14:58:49+08:00",
       "status": "排除",
       "reasons": [
         "不在指定四區"
@@ -174,7 +183,7 @@
       },
       "source": "幸福家",
       "url": "https://www.singfujia.com/buy/detail/94683",
-      "checked_at": "2026-11-28T15:09:59+08:00",
+      "checked_at": "2026-12-05T14:58:50+08:00",
       "status": "排除",
       "reasons": [
         "不在指定四區"
@@ -202,7 +211,7 @@
       },
       "source": "幸福家",
       "url": "https://www.singfujia.com/buy/detail/91965",
-      "checked_at": "2026-11-28T15:10:00+08:00",
+      "checked_at": "2026-12-05T14:58:51+08:00",
       "status": "排除",
       "reasons": [
         "building_ping不符條件"
@@ -228,12 +237,42 @@
       },
       "source": "幸福家",
       "url": "https://www.singfujia.com/buy/detail/89471",
-      "checked_at": "2026-11-28T15:10:02+08:00",
+      "checked_at": "2026-12-05T14:58:52+08:00",
       "status": "排除",
       "reasons": [
         "不在指定四區"
       ],
       "is_new_listing": false
+    },
+    {
+      "title": "善化幸福滿屋雙車電梯豪墅A",
+      "address": "台南市善化區什乃",
+      "district": "善化區",
+      "type": "透天別墅",
+      "price_twd": 32000000,
+      "building_ping": 88.36,
+      "land_ping": 39.87,
+      "main_ping": 81.54,
+      "age_years": 0.8,
+      "elevator": "刊登稱有電梯，設備現況待看屋",
+      "amenities": {
+        "採買": [],
+        "交通": [
+          "鄰近善化火車站"
+        ],
+        "醫療": [],
+        "公園": [
+          "活機能成熟：鄰近陽明、善化國小、善化國中、溪美森林公園採買、休閒、教育需求一次滿足"
+        ]
+      },
+      "source": "幸福家",
+      "url": "https://www.singfujia.com/buy/detail/109979",
+      "checked_at": "2026-12-05T14:58:53+08:00",
+      "status": "排除",
+      "reasons": [
+        "不在指定四區"
+      ],
+      "is_new_listing": true
     },
     {
       "title": "西港電梯5房6衛4車豪邸",
@@ -258,12 +297,12 @@
       },
       "source": "幸福家",
       "url": "https://www.singfujia.com/buy/detail/109902",
-      "checked_at": "2026-11-28T15:10:03+08:00",
+      "checked_at": "2026-12-05T14:58:55+08:00",
       "status": "排除",
       "reasons": [
         "不在指定四區"
       ],
-      "is_new_listing": true
+      "is_new_listing": false
     },
     {
       "title": "善化幸福滿屋雙車電梯豪墅B",
@@ -274,7 +313,7 @@
       "building_ping": 91.16,
       "land_ping": 34.18,
       "main_ping": 84.41,
-      "age_years": 0.7,
+      "age_years": 0.8,
       "elevator": "刊登稱有電梯，設備現況待看屋",
       "amenities": {
         "採買": [],
@@ -288,12 +327,12 @@
       },
       "source": "幸福家",
       "url": "https://www.singfujia.com/buy/detail/109817",
-      "checked_at": "2026-11-28T15:10:04+08:00",
+      "checked_at": "2026-12-05T14:58:56+08:00",
       "status": "排除",
       "reasons": [
         "不在指定四區"
       ],
-      "is_new_listing": true
+      "is_new_listing": false
     },
     {
       "title": "虎尾寮富利暘仰全新電梯車墅",
@@ -304,7 +343,7 @@
       "building_ping": 61.27,
       "land_ping": 20.18,
       "main_ping": 53.39,
-      "age_years": 2.6,
+      "age_years": 2.7,
       "elevator": "刊登稱有電梯，設備現況待看屋",
       "amenities": {
         "採買": [],
@@ -314,7 +353,7 @@
       },
       "source": "幸福家",
       "url": "https://www.singfujia.com/buy/detail/109690",
-      "checked_at": "2026-11-28T15:10:05+08:00",
+      "checked_at": "2026-12-05T14:58:57+08:00",
       "status": "排除",
       "reasons": [
         "不在指定四區"
@@ -330,7 +369,7 @@
       "building_ping": 73.84,
       "land_ping": 44.01,
       "main_ping": 67.39,
-      "age_years": 4.2,
+      "age_years": 4.3,
       "elevator": "刊登稱有電梯，設備現況待看屋",
       "amenities": {
         "採買": [
@@ -342,7 +381,7 @@
       },
       "source": "幸福家",
       "url": "https://www.singfujia.com/buy/detail/109666",
-      "checked_at": "2026-11-28T15:10:06+08:00",
+      "checked_at": "2026-12-05T14:58:58+08:00",
       "status": "排除",
       "reasons": [
         "building_ping不符條件"
@@ -370,7 +409,7 @@
       },
       "source": "幸福家",
       "url": "https://www.singfujia.com/buy/detail/109608",
-      "checked_at": "2026-11-28T15:10:07+08:00",
+      "checked_at": "2026-12-05T14:59:00+08:00",
       "status": "排除",
       "reasons": [
         "不在指定四區"
@@ -386,7 +425,7 @@
       "building_ping": 78.51,
       "land_ping": 43.51,
       "main_ping": 73.4,
-      "age_years": 1.2,
+      "age_years": 1.3,
       "elevator": "刊登稱有電梯，設備現況待看屋",
       "amenities": {
         "採買": [
@@ -400,7 +439,7 @@
       },
       "source": "幸福家",
       "url": "https://www.singfujia.com/buy/detail/109351",
-      "checked_at": "2026-11-28T15:10:08+08:00",
+      "checked_at": "2026-12-05T14:59:01+08:00",
       "status": "排除",
       "reasons": [
         "不在指定四區"
@@ -416,7 +455,7 @@
       "building_ping": 79.54,
       "land_ping": 43.2,
       "main_ping": 74.56,
-      "age_years": 1.2,
+      "age_years": 1.3,
       "elevator": "刊登稱有電梯，設備現況待看屋",
       "amenities": {
         "採買": [
@@ -430,7 +469,7 @@
       },
       "source": "幸福家",
       "url": "https://www.singfujia.com/buy/detail/109346",
-      "checked_at": "2026-11-28T15:10:10+08:00",
+      "checked_at": "2026-12-05T14:59:02+08:00",
       "status": "排除",
       "reasons": [
         "不在指定四區"
@@ -446,7 +485,7 @@
       "building_ping": 84.15,
       "land_ping": 45.19,
       "main_ping": 76.22,
-      "age_years": 1.2,
+      "age_years": 1.3,
       "elevator": "刊登稱有電梯，設備現況待看屋",
       "amenities": {
         "採買": [
@@ -460,7 +499,7 @@
       },
       "source": "幸福家",
       "url": "https://www.singfujia.com/buy/detail/109337",
-      "checked_at": "2026-11-28T15:10:11+08:00",
+      "checked_at": "2026-12-05T14:59:03+08:00",
       "status": "排除",
       "reasons": [
         "不在指定四區"
@@ -486,7 +525,7 @@
       },
       "source": "幸福家",
       "url": "https://www.singfujia.com/buy/detail/109195",
-      "checked_at": "2026-11-28T15:10:12+08:00",
+      "checked_at": "2026-12-05T14:59:04+08:00",
       "status": "排除",
       "reasons": [
         "不在指定四區"
@@ -512,7 +551,7 @@
       },
       "source": "幸福家",
       "url": "https://www.singfujia.com/buy/detail/109179",
-      "checked_at": "2026-11-28T15:10:13+08:00",
+      "checked_at": "2026-12-05T14:59:05+08:00",
       "status": "排除",
       "reasons": [
         "不在指定四區"
@@ -538,7 +577,7 @@
       },
       "source": "幸福家",
       "url": "https://www.singfujia.com/buy/detail/109174",
-      "checked_at": "2026-11-28T15:10:14+08:00",
+      "checked_at": "2026-12-05T14:59:07+08:00",
       "status": "排除",
       "reasons": [
         "不在指定四區"
@@ -554,7 +593,7 @@
       "building_ping": 73.35,
       "land_ping": 20.21,
       "main_ping": 63.35,
-      "age_years": 2.5,
+      "age_years": 2.6,
       "elevator": "刊登稱有電梯，設備現況待看屋",
       "amenities": {
         "採買": [
@@ -566,7 +605,7 @@
       },
       "source": "幸福家",
       "url": "https://www.singfujia.com/buy/detail/109150",
-      "checked_at": "2026-11-28T15:10:15+08:00",
+      "checked_at": "2026-12-05T14:59:08+08:00",
       "status": "排除",
       "reasons": [
         "不在指定四區"
@@ -592,7 +631,7 @@
       },
       "source": "幸福家",
       "url": "https://www.singfujia.com/buy/detail/108906",
-      "checked_at": "2026-11-28T15:10:17+08:00",
+      "checked_at": "2026-12-05T14:59:09+08:00",
       "status": "排除",
       "reasons": [
         "building_ping不符條件"
@@ -618,7 +657,7 @@
       },
       "source": "幸福家",
       "url": "https://www.singfujia.com/buy/detail/108895",
-      "checked_at": "2026-11-28T15:10:18+08:00",
+      "checked_at": "2026-12-05T14:59:10+08:00",
       "status": "排除",
       "reasons": [
         "不在指定四區"
@@ -644,73 +683,7 @@
       },
       "source": "幸福家",
       "url": "https://www.singfujia.com/buy/detail/108880",
-      "checked_at": "2026-11-28T15:10:19+08:00",
-      "status": "排除",
-      "reasons": [
-        "不在指定四區"
-      ],
-      "is_new_listing": false
-    },
-    {
-      "title": "南紡復興學區全新電梯車墅",
-      "address": "台南市東區裕農路",
-      "district": "東區",
-      "type": "透天別墅",
-      "price_twd": 39900000,
-      "building_ping": 84.85,
-      "land_ping": 32.71,
-      "main_ping": 77.67,
-      "age_years": 2,
-      "elevator": "刊登稱有電梯，設備現況待看屋",
-      "amenities": {
-        "採買": [],
-        "交通": [
-          "間好規劃 2.每間衛浴皆有對外窗 3.附近有兩條主幹道"
-        ],
-        "醫療": [],
-        "公園": []
-      },
-      "source": "幸福家",
-      "url": "https://www.singfujia.com/buy/detail/108736",
-      "checked_at": "2026-11-28T15:10:20+08:00",
-      "status": "排除",
-      "reasons": [
-        "不在指定四區"
-      ],
-      "is_new_listing": false
-    },
-    {
-      "title": "永康電梯兩房小資族首選",
-      "address": "",
-      "district": "",
-      "type": "",
-      "price_twd": null,
-      "building_ping": 20.86,
-      "land_ping": 4.41,
-      "main_ping": 14.37,
-      "age_years": 34.0,
-      "elevator": "刊登稱有電梯，設備現況待看屋",
-      "amenities": {
-        "採買": [
-          "裝潢 廁所開窗 房間皆有窗 具垃圾處理 近公園 近市場 近學校 低總價 2D/3D看屋 有電梯 新降價 ",
-          "近超市 有 1296 人也在關注這間👀 基本資料 建坪 "
-        ],
-        "交通": [
-          "服務費成交價1% 收合物件詳情 周邊生活機能 永康車站生活圈 永康車站生活圈 展開全文 永康車站生活圈位",
-          "區域內主要幹道中山南路可直達台南市區"
-        ],
-        "醫療": [
-          "醫療資源方面有晉生醫院、永達醫院",
-          "亦可沿中山南路至成功大學醫學院附設醫院"
-        ],
-        "公園": [
-          "南路 有裝潢 廁所開窗 房間皆有窗 具垃圾處理 近公園 近市場 近學校 低總價 2D/3D看屋 有電梯 ",
-          "分區證明影本; 注意事項 -- 物件特色 機能 近公園 近市場 近學校 近超市 特色 低總價 2D/3D"
-        ]
-      },
-      "source": "信義",
-      "url": "https://www.sinyi.com.tw/buy/house/0694PX",
-      "checked_at": "2026-11-28T15:10:30+08:00",
+      "checked_at": "2026-12-05T14:59:11+08:00",
       "status": "排除",
       "reasons": [
         "不在指定四區"
@@ -748,7 +721,7 @@
       },
       "source": "信義",
       "url": "https://www.sinyi.com.tw/buy/house/8464LB",
-      "checked_at": "2026-11-28T15:10:31+08:00",
+      "checked_at": "2026-12-05T15:01:07+08:00",
       "status": "排除",
       "reasons": [
         "不在指定四區"
@@ -764,7 +737,7 @@
       "building_ping": 82.05,
       "land_ping": 6.62,
       "main_ping": 34.71,
-      "age_years": 8.6,
+      "age_years": 8.7,
       "elevator": "刊登稱有電梯，設備現況待看屋",
       "amenities": {
         "採買": [
@@ -786,7 +759,7 @@
       },
       "source": "信義",
       "url": "https://www.sinyi.com.tw/buy/house/3102TJ",
-      "checked_at": "2026-11-28T15:10:33+08:00",
+      "checked_at": "2026-12-05T15:01:17+08:00",
       "status": "排除",
       "reasons": [
         "building_ping不符條件"
@@ -818,13 +791,13 @@
           "亦有診所與藥局"
         ],
         "公園": [
-          "間皆有窗 警衛管理 具垃圾處理 健身房 有花園 近公園 信義嚴選 2D/3D看屋 有電梯 近學校 有 1",
+          "間皆有窗 警衛管理 具垃圾處理 健身房 有花園 近公園 信義嚴選 2D/3D看屋 有電梯 近學校 有 9",
           "書有效日期 118年3月25日 物件特色 機能 近公園 近學校 特色 信義嚴選 2D/3D看屋 屋況 房"
         ]
       },
       "source": "信義",
       "url": "https://www.sinyi.com.tw/buy/house/1684RB",
-      "checked_at": "2026-11-28T15:10:34+08:00",
+      "checked_at": "2026-12-05T15:01:25+08:00",
       "status": "排除",
       "reasons": [
         "building_ping不符條件"
@@ -844,7 +817,7 @@
       "elevator": "刊登稱有電梯，設備現況待看屋",
       "amenities": {
         "採買": [
-          "街 有陽台 房間皆有窗 2D/3D看屋 有電梯 近超市 近公園 近學校 有 465 人也在關注這間👀 基",
+          "街 有陽台 房間皆有窗 2D/3D看屋 有電梯 近超市 近公園 近學校 有 459 人也在關注這間👀 基",
           "分區證明影本; 注意事項 -- 物件特色 機能 近超市 近公園 近學校 特色 2D/3D看屋 屋況 房間"
         ],
         "交通": [
@@ -856,13 +829,13 @@
           "鄰近台南新樓醫院、高雄榮總台南分院"
         ],
         "公園": [
-          "台 房間皆有窗 2D/3D看屋 有電梯 近超市 近公園 近學校 有 465 人也在關注這間👀 基本資料 ",
+          "台 房間皆有窗 2D/3D看屋 有電梯 近超市 近公園 近學校 有 459 人也在關注這間👀 基本資料 ",
           "影本; 注意事項 -- 物件特色 機能 近超市 近公園 近學校 特色 2D/3D看屋 屋況 房間皆有窗 "
         ]
       },
       "source": "信義",
       "url": "https://www.sinyi.com.tw/buy/house/0161RD",
-      "checked_at": "2026-11-28T15:10:40+08:00",
+      "checked_at": "2026-12-05T15:01:32+08:00",
       "status": "排除",
       "reasons": [
         "不在指定四區"
@@ -882,7 +855,7 @@
       "elevator": "刊登稱有電梯，設備現況待看屋",
       "amenities": {
         "採買": [
-          "間皆有窗 警衛管理 具垃圾處理 有花園 近公園 近市場 近學校 2D/3D看屋 有電梯 近超市 有 78",
+          "間皆有窗 警衛管理 具垃圾處理 有花園 近公園 近市場 近學校 2D/3D看屋 有電梯 近超市 有 76",
           "宅區; 注意事項 -- 物件特色 機能 近公園 近市場 近學校 近超市 特色 2D/3D看屋 屋況 房間"
         ],
         "交通": [
@@ -900,7 +873,7 @@
       },
       "source": "信義",
       "url": "https://www.sinyi.com.tw/buy/house/6926UF",
-      "checked_at": "2026-11-28T15:10:46+08:00",
+      "checked_at": "2026-12-05T15:01:37+08:00",
       "status": "排除",
       "reasons": [
         "building_ping不符條件"
@@ -920,7 +893,7 @@
       "elevator": "刊登稱有電梯，設備現況待看屋",
       "amenities": {
         "採買": [
-          " 警衛管理 具垃圾處理 健身房 有花園 近公園 近市場 近學校 2D/3D看屋 有電梯 近超市 有 93",
+          " 警衛管理 具垃圾處理 健身房 有花園 近公園 近市場 近學校 2D/3D看屋 有電梯 近超市 有 84",
           "影本; 注意事項 -- 物件特色 機能 近公園 近市場 近學校 近超市 特色 2D/3D看屋 屋況 房間"
         ],
         "交通": [
@@ -938,7 +911,7 @@
       },
       "source": "信義",
       "url": "https://www.sinyi.com.tw/buy/house/1326HB",
-      "checked_at": "2026-11-28T15:10:48+08:00",
+      "checked_at": "2026-12-05T15:01:39+08:00",
       "status": "排除",
       "reasons": [
         "不在指定四區"
@@ -954,7 +927,7 @@
       "building_ping": 39.38,
       "land_ping": 7.64,
       "main_ping": 24.8,
-      "age_years": 31.6,
+      "age_years": 31.7,
       "elevator": "刊登稱有電梯，設備現況待看屋",
       "amenities": {
         "採買": [
@@ -976,83 +949,7 @@
       },
       "source": "信義",
       "url": "https://www.sinyi.com.tw/buy/house/8340DQ",
-      "checked_at": "2026-11-28T15:10:50+08:00",
-      "status": "排除",
-      "reasons": [
-        "building_ping不符條件"
-      ],
-      "is_new_listing": false
-    },
-    {
-      "title": "府都大世紀溫馨三房平車",
-      "address": "台南市安平區永華路二段８４１號",
-      "district": "安平區",
-      "type": "",
-      "price_twd": null,
-      "building_ping": 47.7,
-      "land_ping": 2.71,
-      "main_ping": 27.84,
-      "age_years": 31.5,
-      "elevator": "刊登稱有電梯，設備現況待看屋",
-      "amenities": {
-        "採買": [
-          " 警衛管理 具垃圾處理 健身房 游泳池 近公園 近市場 2D/3D看屋 有電梯 近超市 近學校 有 51",
-          "宅區; 注意事項 -- 物件特色 機能 近公園 近市場 近超市 近學校 特色 2D/3D看屋 屋況 房間"
-        ],
-        "交通": [
-          "主要幹道永華路、健康路可直達台南市中心",
-          "主要交通幹道如永華路及中華西路"
-        ],
-        "醫療": [
-          "鄰區華平路上設有診所",
-          "就近醫療院所需跨過運河至台南市區奇美醫院西門院區"
-        ],
-        "公園": [
-          "間皆有窗 警衛管理 具垃圾處理 健身房 游泳池 近公園 近市場 2D/3D看屋 有電梯 近超市 近學校 ",
-          "住六」住宅區; 注意事項 -- 物件特色 機能 近公園 近市場 近超市 近學校 特色 2D/3D看屋 屋"
-        ]
-      },
-      "source": "信義",
-      "url": "https://www.sinyi.com.tw/buy/house/9722YU",
-      "checked_at": "2026-11-28T15:10:52+08:00",
-      "status": "排除",
-      "reasons": [
-        "building_ping不符條件"
-      ],
-      "is_new_listing": false
-    },
-    {
-      "title": "孔廟商圈建學區電梯三房",
-      "address": "台南市中西區民生路二段３０５號",
-      "district": "中西區",
-      "type": "",
-      "price_twd": null,
-      "building_ping": 28.13,
-      "land_ping": 6.54,
-      "main_ping": 20.02,
-      "age_years": 33.5,
-      "elevator": "刊登稱有電梯，設備現況待看屋",
-      "amenities": {
-        "採買": [
-          ") 台南市中西區開山路 有裝潢 有陽台 近公園 近市場 近學校 低總價 2D/3D看屋 有電梯 新降價 ",
-          "影本; 注意事項 -- 物件特色 機能 近公園 近市場 近學校 特色 低總價 2D/3D看屋 新降價 屋"
-        ],
-        "交通": [
-          "鄰近台南火車站",
-          "區內有公車路線與自行車租借站"
-        ],
-        "醫療": [
-          "有多家診所",
-          "鄰近台南醫院、成大附設醫院"
-        ],
-        "公園": [
-          "44BX) 台南市中西區開山路 有裝潢 有陽台 近公園 近市場 近學校 低總價 2D/3D看屋 有電梯 ",
-          "分區證明影本; 注意事項 -- 物件特色 機能 近公園 近市場 近學校 特色 低總價 2D/3D看屋 新"
-        ]
-      },
-      "source": "信義",
-      "url": "https://www.sinyi.com.tw/buy/house/3944BX",
-      "checked_at": "2026-11-28T15:10:53+08:00",
+      "checked_at": "2026-12-05T15:01:45+08:00",
       "status": "排除",
       "reasons": [
         "building_ping不符條件"
@@ -1072,7 +969,7 @@
       "elevator": "刊登稱有電梯，設備現況待看屋",
       "amenities": {
         "採買": [
-          " 有裝潢 有陽台 廁所開窗 具垃圾處理 近公園 近市場 近學校 2D/3D看屋 有影片 有電梯 有 46",
+          " 有裝潢 有陽台 廁所開窗 具垃圾處理 近公園 近市場 近學校 2D/3D看屋 有影片 有電梯 有 50",
           "影本; 注意事項 -- 物件特色 機能 近公園 近市場 近學校 特色 2D/3D看屋 有影片 屋況 有陽"
         ],
         "交通": [
@@ -1090,45 +987,7 @@
       },
       "source": "信義",
       "url": "https://www.sinyi.com.tw/buy/house/6517RQ",
-      "checked_at": "2026-11-28T15:10:58+08:00",
-      "status": "排除",
-      "reasons": [
-        "building_ping不符條件"
-      ],
-      "is_new_listing": false
-    },
-    {
-      "title": "長谷海頓屋況優質四房平車",
-      "address": "台南市北區海安路三段８０２號",
-      "district": "北區",
-      "type": "",
-      "price_twd": null,
-      "building_ping": 57.58,
-      "land_ping": 6.15,
-      "main_ping": 32.97,
-      "age_years": 27.5,
-      "elevator": "刊登稱有電梯，設備現況待看屋",
-      "amenities": {
-        "採買": [
-          "理 具垃圾處理 健身房 游泳池 有花園 近公園 近市場 近學校 2D/3D看屋 有電梯 近超市 有 14",
-          "影本; 注意事項 -- 物件特色 機能 近公園 近市場 近學校 近超市 特色 2D/3D看屋 屋況 房間"
-        ],
-        "交通": [
-          "主要幹道永華路、健康路可直達台南市中心",
-          "主要交通幹道如永華路及中華西路"
-        ],
-        "醫療": [
-          "鄰區華平路上設有診所",
-          "就近醫療院所需跨過運河至台南市區奇美醫院西門院區"
-        ],
-        "公園": [
-          " 警衛管理 具垃圾處理 健身房 游泳池 有花園 近公園 近市場 近學校 2D/3D看屋 有電梯 近超市 ",
-          "分區證明影本; 注意事項 -- 物件特色 機能 近公園 近市場 近學校 近超市 特色 2D/3D看屋 屋"
-        ]
-      },
-      "source": "信義",
-      "url": "https://www.sinyi.com.tw/buy/house/0265GJ",
-      "checked_at": "2026-11-28T15:11:00+08:00",
+      "checked_at": "2026-12-05T15:01:52+08:00",
       "status": "排除",
       "reasons": [
         "building_ping不符條件"
@@ -1148,7 +1007,7 @@
       "elevator": "刊登稱有電梯，設備現況待看屋",
       "amenities": {
         "採買": [
-          "有陽台 廁所開窗 房間皆有窗 警衛管理 近公園 近市場 近學校 2D/3D看屋 有電梯 近超市 有 30",
+          "有陽台 廁所開窗 房間皆有窗 警衛管理 近公園 近市場 近學校 2D/3D看屋 有電梯 近超市 有 28",
           "影本; 注意事項 -- 物件特色 機能 近公園 近市場 近學校 近超市 特色 2D/3D看屋 屋況 房間"
         ],
         "交通": [
@@ -1166,7 +1025,7 @@
       },
       "source": "信義",
       "url": "https://www.sinyi.com.tw/buy/house/34622L",
-      "checked_at": "2026-11-28T15:11:03+08:00",
+      "checked_at": "2026-12-05T15:01:56+08:00",
       "status": "排除",
       "reasons": [
         "building_ping不符條件"
@@ -1204,40 +1063,7 @@
       },
       "source": "信義",
       "url": "https://www.sinyi.com.tw/buy/house/5111JT",
-      "checked_at": "2026-11-28T15:11:05+08:00",
-      "status": "排除",
-      "reasons": [
-        "不在指定四區"
-      ],
-      "is_new_listing": false
-    },
-    {
-      "title": "遠雄明日讚次頂樓視野三房",
-      "address": "",
-      "district": "",
-      "type": "",
-      "price_twd": null,
-      "building_ping": 40.48,
-      "land_ping": 8.7,
-      "main_ping": 20.27,
-      "age_years": 2.4,
-      "elevator": "刊登稱有電梯，設備現況待看屋",
-      "amenities": {
-        "採買": [],
-        "交通": [
-          "方實際核定站名為主 交通 購物 醫療 金融 休閒 公車 ( 7 ) 公共自行車 ( 5 ) 停車場 ( "
-        ],
-        "醫療": [
-          "最近需至市區台南市立醫院"
-        ],
-        "公園": [
-          " 有陽台 房間皆有窗 警衛管理 健身房 有花園 近公園 近學校 低總價 2D/3D看屋 有電梯 新降價 ",
-          "書有效日期 119年5月28日 物件特色 機能 近公園 近學校 特色 低總價 2D/3D看屋 新降價 屋"
-        ]
-      },
-      "source": "信義",
-      "url": "https://www.sinyi.com.tw/buy/house/8495CH",
-      "checked_at": "2026-11-28T15:11:07+08:00",
+      "checked_at": "2026-12-05T15:02:02+08:00",
       "status": "排除",
       "reasons": [
         "不在指定四區"
@@ -1257,7 +1083,7 @@
       "elevator": "刊登稱有電梯，設備現況待看屋",
       "amenities": {
         "採買": [
-          "廁所開窗 警衛管理 具垃圾處理 有花園 近公園 近市場 近學校 2D/3D看屋 有電梯 近超市 有 53",
+          "廁所開窗 警衛管理 具垃圾處理 有花園 近公園 近市場 近學校 2D/3D看屋 有電梯 近超市 有 51",
           "宅區; 注意事項 -- 物件特色 機能 近公園 近市場 近學校 近超市 特色 2D/3D看屋 屋況 前後"
         ],
         "交通": [
@@ -1275,7 +1101,7 @@
       },
       "source": "信義",
       "url": "https://www.sinyi.com.tw/buy/house/1414NW",
-      "checked_at": "2026-11-28T15:11:12+08:00",
+      "checked_at": "2026-12-05T15:02:04+08:00",
       "status": "排除",
       "reasons": [
         "building_ping不符條件"
@@ -1306,13 +1132,13 @@
           "亦有診所與藥局"
         ],
         "公園": [
-          "有窗 警衛管理 具垃圾處理 無障礙空間 健身房 近公園 低總價 2D/3D看屋 有電梯 近學校 有 34",
+          "有窗 警衛管理 具垃圾處理 無障礙空間 健身房 近公園 低總價 2D/3D看屋 有電梯 近學校 有 38",
           "書有效日期 116年1月21日 物件特色 機能 近公園 近學校 特色 低總價 2D/3D看屋 屋況 房間"
         ]
       },
       "source": "信義",
       "url": "https://www.sinyi.com.tw/buy/house/3812BK",
-      "checked_at": "2026-11-28T15:11:18+08:00",
+      "checked_at": "2026-12-05T15:02:09+08:00",
       "status": "排除",
       "reasons": [
         "building_ping不符條件"
@@ -1320,37 +1146,110 @@
       "is_new_listing": false
     },
     {
-      "title": "近成大｜開元寶明亮四房",
-      "address": "台南市北區買屋",
-      "district": "北區",
+      "title": "南科高收租｜電梯雙套房",
+      "address": "",
+      "district": "",
       "type": "",
       "price_twd": null,
-      "building_ping": 47.54,
-      "land_ping": 4.09,
-      "main_ping": 30.7,
-      "age_years": 30.0,
+      "building_ping": 24.84,
+      "land_ping": 7.65,
+      "main_ping": 15.22,
+      "age_years": 10.7,
       "elevator": "刊登稱有電梯，設備現況待看屋",
       "amenities": {
         "採買": [
-          "衛管理 具垃圾處理 無障礙空間 有花園 近公園 近市場 近學校 低總價 2D/3D看屋 有電梯 近超市 ",
+          "開窗 房間皆有窗 警衛管理 具垃圾處理 近公園 近市場 2D/3D看屋 有電梯 近超市 近學校 有 30",
+          "影本; 注意事項 -- 物件特色 機能 近公園 近市場 近超市 近學校 特色 2D/3D看屋 屋況 房間"
+        ],
+        "交通": [
+          "鄰近新市交流道串聯國道8、1、3",
+          "鄰近國道8新市交流道"
+        ],
+        "醫療": [
+          "設有藥局、診所",
+          "大型醫療院所可就至臺南醫院新化分院"
+        ],
+        "公園": [
+          "0 廁所開窗 房間皆有窗 警衛管理 具垃圾處理 近公園 近市場 2D/3D看屋 有電梯 近超市 近學校 ",
+          "分區證明影本; 注意事項 -- 物件特色 機能 近公園 近市場 近超市 近學校 特色 2D/3D看屋 屋"
+        ]
+      },
+      "source": "信義",
+      "url": "https://www.sinyi.com.tw/buy/house/7854MH",
+      "checked_at": "2026-12-05T15:02:13+08:00",
+      "status": "排除",
+      "reasons": [
+        "不在指定四區"
+      ],
+      "is_new_listing": true
+    },
+    {
+      "title": "⭐伯納伯森三面採光陽光宅",
+      "address": "台南市安平區永華路二段８４１號",
+      "district": "安平區",
+      "type": "",
+      "price_twd": null,
+      "building_ping": 38.13,
+      "land_ping": 2.63,
+      "main_ping": 26.64,
+      "age_years": 31.6,
+      "elevator": "刊登稱有電梯，設備現況待看屋",
+      "amenities": {
+        "採買": [
+          "間皆有窗 警衛管理 具垃圾處理 有花園 近公園 近市場 近學校 低總價 2D/3D看屋 有電梯 近超市 ",
           "影本; 注意事項 -- 物件特色 機能 近公園 近市場 近學校 近超市 特色 低總價 2D/3D看屋 屋"
         ],
         "交通": [
-          "開元路為區域內主要幹道",
-          "道路沿線設有多條市區公車路線"
+          "主要交通幹道如永華路及中華西路",
+          "主要幹道永華路、健康路可直達台南市中心"
         ],
         "醫療": [
-          "醫療服務由開元寺慈愛醫院及國立成功大學醫學院附設醫院支援",
-          "區內設有診所與藥局"
+          "區內設有多間診所與藥局",
+          "醫療院所鄰近郭綜合醫院與衛生福利部臺南醫院"
         ],
         "公園": [
-          "有窗 警衛管理 具垃圾處理 無障礙空間 有花園 近公園 近市場 近學校 低總價 2D/3D看屋 有電梯 ",
+          "開窗 房間皆有窗 警衛管理 具垃圾處理 有花園 近公園 近市場 近學校 低總價 2D/3D看屋 有電梯 ",
           "分區證明影本; 注意事項 -- 物件特色 機能 近公園 近市場 近學校 近超市 特色 低總價 2D/3D"
         ]
       },
       "source": "信義",
-      "url": "https://www.sinyi.com.tw/buy/house/4143JW",
-      "checked_at": "2026-11-28T15:11:24+08:00",
+      "url": "https://www.sinyi.com.tw/buy/house/3265AB",
+      "checked_at": "2026-12-05T15:02:16+08:00",
+      "status": "排除",
+      "reasons": [
+        "building_ping不符條件"
+      ],
+      "is_new_listing": true
+    },
+    {
+      "title": "高品質！詠泉津露台雙車位",
+      "address": "台南市安南區買屋",
+      "district": "安南區",
+      "type": "",
+      "price_twd": null,
+      "building_ping": 70.31,
+      "land_ping": 8.35,
+      "main_ping": 30.04,
+      "age_years": 4.6,
+      "elevator": "刊登稱有電梯，設備現況待看屋",
+      "amenities": {
+        "採買": [
+          "超商超市、商店與餐飲",
+          "鄰近民有文賢零售市場與家樂福中正店"
+        ],
+        "交通": [],
+        "醫療": [
+          "醫療院所鄰近國立成功大學醫學院附設醫院、衛生福利部臺南醫院",
+          "亦有診所與藥局"
+        ],
+        "公園": [
+          "具垃圾處理 無障礙空間 健身房 游泳池 有花園 近公園 2D/3D看屋 有電梯 近學校 有 200 人也",
+          "書有效日期 117年2月20日 物件特色 機能 近公園 近學校 特色 2D/3D看屋 屋況 房間皆有窗 "
+        ]
+      },
+      "source": "信義",
+      "url": "https://www.sinyi.com.tw/buy/house/64009Z",
+      "checked_at": "2026-12-05T15:02:20+08:00",
       "status": "排除",
       "reasons": [
         "building_ping不符條件"
@@ -1367,13 +1266,83 @@
       "land_ping": null,
       "main_ping": null,
       "age_years": null,
+      "elevator": "待確認",
+      "amenities": {
+        "採買": [
+          "m.value} 生 活機能 近便利商 店 近傳統市場 近公園綠地 近 學校 附近交通 仁愛新生路口公車"
+        ],
+        "交通": [
+          "市場 近公園綠地 近 學校 附近交通 仁愛新生路口公車站 信義新生路口公車站 大安森林公園捷運站 行業資",
+          " 交通 學校 購物 餐飲 醫院 公園 銀行 捷運 公車 國小 國中 幼兒園 醫院 藥店 此區域暫無信息 "
+        ],
+        "醫療": [
+          "的新房 地圖&街景 地圖 交通 學校 購物 餐飲 醫院 公園 銀行 <iframe id=\"detail",
+          "</iframe> 周邊 交通 學校 購物 餐飲 醫院 公園 銀行 捷運 公車 國小 國中 幼兒園 醫院"
+        ],
+        "公園": [
+          "大安森林公園靜巷二房雅寓【幸安國小+金華國中】 - 591售屋",
+          "lue} 生 活機能 近便利商 店 近傳統市場 近公園綠地 近 學校 附近交通 仁愛新生路口公車站 信義"
+        ]
+      },
+      "source": "591",
+      "url": "https://sale.591.com.tw/home/house/detail/2/21157305.html",
+      "checked_at": "2026-12-05T15:02:24+08:00",
+      "status": "排除",
+      "reasons": [
+        "不在指定四區"
+      ],
+      "is_new_listing": true
+    },
+    {
+      "title": "${title}",
+      "address": "",
+      "district": "",
+      "type": "",
+      "price_twd": null,
+      "building_ping": null,
+      "land_ping": 33.88,
+      "main_ping": null,
+      "age_years": null,
+      "elevator": "待確認",
+      "amenities": {
+        "採買": [
+          "tem.value} 生活機能 近便利商店 近傳統市場 近百貨公司 近公園綠地 近 學校 近醫療機 構 "
+        ],
+        "交通": [
+          " 交通 學校 購物 餐飲 醫院 公園 銀行 捷運 公車 國小 國中 幼兒園 醫院 藥店 此區域暫無信息 "
+        ],
+        "醫療": [
+          "的新房 地圖&街景 地圖 交通 學校 購物 餐飲 醫院 公園 銀行 <iframe id=\"detail",
+          "</iframe> 周邊 交通 學校 購物 餐飲 醫院 公園 銀行 捷運 公車 國小 國中 幼兒園 醫院"
+        ],
+        "公園": [
+          " 生活機能 近便利商店 近傳統市場 近百貨公司 近公園綠地 近 學校 近醫療機 構 附近交通 芝山捷運站",
+          " 地圖&街景 地圖 交通 學校 購物 餐飲 醫院 公園 銀行 <iframe id=\"detail-ma"
+        ]
+      },
+      "source": "591",
+      "url": "https://sale.591.com.tw/home/house/detail/2/21211588.html",
+      "checked_at": "2026-12-05T15:02:26+08:00",
+      "status": "排除",
+      "reasons": [
+        "不在指定四區"
+      ],
+      "is_new_listing": true
+    },
+    {
+      "title": "${title}",
+      "address": "",
+      "district": "",
+      "type": "",
+      "price_twd": null,
+      "building_ping": null,
+      "land_ping": null,
+      "main_ping": null,
+      "age_years": null,
       "elevator": "刊登稱有電梯，設備現況待看屋",
       "amenities": {
-        "採買": [
-          "國光市場、南機場夜市生活機能便捷"
-        ],
+        "採買": [],
         "交通": [
-          " 學校 近醫療 機構 近 夜市 附近交通 青年社區公車站 未來廈安里捷運站 萬華火車站 行業資質 所屬公",
           " 交通 學校 購物 餐飲 醫院 公園 銀行 捷運 公車 國小 國中 幼兒園 醫院 藥店 此區域暫無信息 "
         ],
         "醫療": [
@@ -1381,13 +1350,13 @@
           "</iframe> 周邊 交通 學校 購物 餐飲 醫院 公園 銀行 捷運 公車 國小 國中 幼兒園 醫院"
         ],
         "公園": [
-          "介經紀有限公司 公司名：中信房屋 分公司：萬華青年公園加盟店 查看聯絡電話 09 05-765-689 ",
-          "e} 生 活 機能 近便利 商店 近傳統市 場 近公園綠地 近 學校 近醫療 機構 近 夜市 附近交通 "
+          " 地圖&街景 地圖 交通 學校 購物 餐飲 醫院 公園 銀行 <iframe id=\"detail-ma",
+          "frame> 周邊 交通 學校 購物 餐飲 醫院 公園 銀行 捷運 公車 國小 國中 幼兒園 醫院 藥店"
         ]
       },
       "source": "591",
-      "url": "https://sale.591.com.tw/home/house/detail/2/21141568.html",
-      "checked_at": "2026-11-28T15:11:28+08:00",
+      "url": "https://sale.591.com.tw/home/house/detail/2/21275531.html",
+      "checked_at": "2026-12-05T15:02:27+08:00",
       "status": "排除",
       "reasons": [
         "不在指定四區"
@@ -1407,10 +1376,9 @@
       "elevator": "待確認",
       "amenities": {
         "採買": [
-          ".value} 生 活 機能 近 便利商店 近傳統市場 近公 園綠地 近 學校 附近交通 聯合二村公車站"
+          "value} 生 活 機能 近便 利商店 近傳統 市場 近公園綠 地 近 學 校 近醫療機 構 近夜市 "
         ],
         "交通": [
-          "統市場 近公 園綠地 近 學校 附近交通 聯合二村公車站 行業資質 所屬公司： 21世紀不動產-民生圓環",
           " 交通 學校 購物 餐飲 醫院 公園 銀行 捷運 公車 國小 國中 幼兒園 醫院 藥店 此區域暫無信息 "
         ],
         "醫療": [
@@ -1418,125 +1386,13 @@
           "</iframe> 周邊 交通 學校 購物 餐飲 醫院 公園 銀行 捷運 公車 國小 國中 幼兒園 醫院"
         ],
         "公園": [
-          "佳地段位置｜生活機能成熟、交通便利 2️⃣  民生公園｜好停車",
+          "e} 生 活 機能 近便 利商店 近傳統 市場 近公園綠 地 近 學 校 近醫療機 構 近夜市 附近交通",
           " 地圖&街景 地圖 交通 學校 購物 餐飲 醫院 公園 銀行 <iframe id=\"detail-ma"
         ]
       },
       "source": "591",
-      "url": "https://sale.591.com.tw/home/house/detail/2/21072670.html",
-      "checked_at": "2026-11-28T15:11:29+08:00",
-      "status": "排除",
-      "reasons": [
-        "不在指定四區"
-      ],
-      "is_new_listing": true
-    },
-    {
-      "title": "${title}",
-      "address": "",
-      "district": "",
-      "type": "",
-      "price_twd": null,
-      "building_ping": null,
-      "land_ping": null,
-      "main_ping": null,
-      "age_years": null,
-      "elevator": "待確認",
-      "amenities": {
-        "採買": [
-          "m.value} 生 活 機能 近便利商店 近傳統市場 近百貨公司 近公園綠地 近學校 近醫療機 構 附"
-        ],
-        "交通": [
-          "公園綠地 近學校 近醫療機 構 附近交通 東和公園公車站 行業資質 所屬公司： 住商不動產-天母福國店 ",
-          " 交通 學校 購物 餐飲 醫院 公園 銀行 捷運 公車 國小 國中 幼兒園 醫院 藥店 此區域暫無信息 "
-        ],
-        "醫療": [
-          "約舒適,只要簡易整理可直接入住 6.榮總與振興及各診所醫療資源豐富,給家人更完善的照顧 補充說明: 1、",
-          "的新房 地圖&街景 地圖 交通 學校 購物 餐飲 醫院 公園 銀行 <iframe id=\"detail"
-        ],
-        "公園": [
-          "專任歡迎店配.天和東和公園.在城市中享受溪流與森林,三房美寓 - 591售屋",
-          " 活 機能 近便利商店 近傳統市場 近百貨公司 近公園綠地 近學校 近醫療機 構 附近交通 東和公園公車"
-        ]
-      },
-      "source": "591",
-      "url": "https://sale.591.com.tw/home/house/detail/2/21139342.html",
-      "checked_at": "2026-11-28T15:11:30+08:00",
-      "status": "排除",
-      "reasons": [
-        "不在指定四區"
-      ],
-      "is_new_listing": true
-    },
-    {
-      "title": "${title}",
-      "address": "",
-      "district": "",
-      "type": "",
-      "price_twd": null,
-      "building_ping": null,
-      "land_ping": null,
-      "main_ping": null,
-      "age_years": null,
-      "elevator": "待確認",
-      "amenities": {
-        "採買": [
-          "m.value} 生 活 機能 近便利商店 近傳統市場 近百貨公司 近公園綠地 近 學校 近醫療機構 附",
-          "特色遊具 步行約4分鐘 → 潭美國小學區 鄰近： 家樂福內湖店 大潤發內湖店 內湖 Costco 🚗 交通"
-        ],
-        "交通": [
-          "公園綠地 近 學校 近醫療機構 附近交通 潭美國小公車站 松山捷運站 松山火車站 行業資質 所屬公司： ",
-          " 🚗 交通優勢 開車1分鐘上成美橋 約3分鐘到松山車站、饒河街夜市、五分埔 約7分鐘直達信義計畫區 🔑 "
-        ],
-        "醫療": [
-          "的新房 地圖&街景 地圖 交通 學校 購物 餐飲 醫院 公園 銀行 <iframe id=\"detail",
-          "</iframe> 周邊 交通 學校 購物 餐飲 醫院 公園 銀行 捷運 公車 國小 國中 幼兒園 醫院"
-        ],
-        "公園": [
-          " 活 機能 近便利商店 近傳統市場 近百貨公司 近公園綠地 近 學校 近醫療機構 附近交通 潭美國小公車",
-          "鬧中取靜 步行約3分鐘 → 成美右岸河濱公園（約4公頃） 大片綠地＋全新特色遊具 步行約4分鐘"
-        ]
-      },
-      "source": "591",
-      "url": "https://sale.591.com.tw/home/house/detail/2/21208279.html",
-      "checked_at": "2026-11-28T15:11:32+08:00",
-      "status": "排除",
-      "reasons": [
-        "不在指定四區"
-      ],
-      "is_new_listing": true
-    },
-    {
-      "title": "${title}",
-      "address": "",
-      "district": "",
-      "type": "",
-      "price_twd": null,
-      "building_ping": null,
-      "land_ping": null,
-      "main_ping": null,
-      "age_years": null,
-      "elevator": "待確認",
-      "amenities": {
-        "採買": [
-          "em.value} 生活機能 近便利商店 近傳 統市場 近公園綠地 附近交通 捷運昆陽站公車站 昆陽捷運"
-        ],
-        "交通": [
-          "店 近傳 統市場 近公園綠地 附近交通 捷運昆陽站公車站 昆陽捷運站 行業資質 所屬公司： 有巢氏房屋-",
-          " 交通 學校 購物 餐飲 醫院 公園 銀行 捷運 公車 國小 國中 幼兒園 醫院 藥店 此區域暫無信息 "
-        ],
-        "醫療": [
-          "的新房 地圖&街景 地圖 交通 學校 購物 餐飲 醫院 公園 銀行 <iframe id=\"detail",
-          "</iframe> 周邊 交通 學校 購物 餐飲 醫院 公園 銀行 捷運 公車 國小 國中 幼兒園 醫院"
-        ],
-        "公園": [
-          "alue} 生活機能 近便利商店 近傳 統市場 近公園綠地 附近交通 捷運昆陽站公車站 昆陽捷運站 行業",
-          " 地圖&街景 地圖 交通 學校 購物 餐飲 醫院 公園 銀行 <iframe id=\"detail-ma"
-        ]
-      },
-      "source": "591",
-      "url": "https://sale.591.com.tw/home/house/detail/2/21298510.html",
-      "checked_at": "2026-11-28T15:11:33+08:00",
+      "url": "https://sale.591.com.tw/home/house/detail/2/21071829.html",
+      "checked_at": "2026-12-05T15:02:30+08:00",
       "status": "排除",
       "reasons": [
         "不在指定四區"
@@ -1551,16 +1407,20 @@
     "sale.591.com.tw/home/house/detail/2/20957998.html",
     "sale.591.com.tw/home/house/detail/2/20964695.html",
     "sale.591.com.tw/home/house/detail/2/21034998.html",
+    "sale.591.com.tw/home/house/detail/2/21071829.html",
     "sale.591.com.tw/home/house/detail/2/21072670.html",
     "sale.591.com.tw/home/house/detail/2/21098401.html",
     "sale.591.com.tw/home/house/detail/2/21139342.html",
     "sale.591.com.tw/home/house/detail/2/21141568.html",
     "sale.591.com.tw/home/house/detail/2/21151126.html",
+    "sale.591.com.tw/home/house/detail/2/21157305.html",
     "sale.591.com.tw/home/house/detail/2/21162065.html",
     "sale.591.com.tw/home/house/detail/2/21165518.html",
     "sale.591.com.tw/home/house/detail/2/21208279.html",
     "sale.591.com.tw/home/house/detail/2/21210121.html",
+    "sale.591.com.tw/home/house/detail/2/21211588.html",
     "sale.591.com.tw/home/house/detail/2/21274169.html",
+    "sale.591.com.tw/home/house/detail/2/21275531.html",
     "sale.591.com.tw/home/house/detail/2/21291430.html",
     "sale.591.com.tw/home/house/detail/2/21298510.html",
     "www.singfujia.com/buy/detail/108596",
@@ -1581,6 +1441,7 @@
     "www.singfujia.com/buy/detail/109690",
     "www.singfujia.com/buy/detail/109817",
     "www.singfujia.com/buy/detail/109902",
+    "www.singfujia.com/buy/detail/109979",
     "www.singfujia.com/buy/detail/89471",
     "www.singfujia.com/buy/detail/91965",
     "www.singfujia.com/buy/detail/94683",
@@ -1592,14 +1453,18 @@
     "www.sinyi.com.tw/buy/house/1414NW",
     "www.sinyi.com.tw/buy/house/1684RB",
     "www.sinyi.com.tw/buy/house/3102TJ",
+    "www.sinyi.com.tw/buy/house/3265AB",
     "www.sinyi.com.tw/buy/house/34622L",
     "www.sinyi.com.tw/buy/house/3640AT",
     "www.sinyi.com.tw/buy/house/3812BK",
     "www.sinyi.com.tw/buy/house/3944BX",
     "www.sinyi.com.tw/buy/house/4143JW",
     "www.sinyi.com.tw/buy/house/5111JT",
+    "www.sinyi.com.tw/buy/house/64009Z",
     "www.sinyi.com.tw/buy/house/6517RQ",
     "www.sinyi.com.tw/buy/house/6926UF",
+    "www.sinyi.com.tw/buy/house/7590XJ",
+    "www.sinyi.com.tw/buy/house/7854MH",
     "www.sinyi.com.tw/buy/house/8340DQ",
     "www.sinyi.com.tw/buy/house/8443RL",
     "www.sinyi.com.tw/buy/house/8464LB",
