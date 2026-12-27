@@ -18,5 +18,53 @@
       "https://www.sinyi.com.tw/buy/house/8443RL",
       "https://www.sinyi.com.tw/buy/house/HS86590HB"
     ]
+  },
+  {
+    "title": "宗大湖美霞觀｜西賢一街角窗電梯雙車別墅（優先候選）",
+    "reviewed_at": "2026-12-27",
+    "expires_at": "2027-01-03T23:59:59+08:00",
+    "address": "台南市中西區西賢一街（門牌未公開核實）",
+    "price_twd": 43880000,
+    "building_ping": 106.34,
+    "land_ping": 45.02,
+    "age_years": 15.1,
+    "shopping": "住商其他同社區刊登提和緯黃昏市場；實際距離未核對",
+    "transport": "確切門牌與Google開車距離未核實",
+    "medical": "醫院名稱及距離未核實",
+    "park": "永慶刊登提西賢公園；實際步行距離未核實",
+    "notes": "住商GS162109及社區列表、永慶區域列表交叉可見開價4,388萬，原刊4,880萬，差492萬（10.08%），實際調價日未確認。主建物104.69坪；刊登稱一樓有孝親房、並排雙車。GS162109四樓5房2廳5衛，FS231487五樓，疑似同戶而非兩戶；仍需核對門牌、登記格局、法定用途、在售與電梯現況。首次補查，不代表剛上市。",
+    "url": "https://www.hbhousing.com.tw/detail?sn=GS162109",
+    "source": "住商",
+    "type": "透天別墅（刊登）",
+    "evidence_urls": [
+      "https://www.hbhousing.com.tw/detail?sn=GS162109",
+      "https://www.hbhousing.com.tw/detail?sn=FS231487",
+      "https://www.hbhousing.com.tw/buyhouse/community/L633105299fb991",
+      "https://buy.yungching.com.tw/list/%E5%8F%B0%E5%8D%97%E5%B8%82-%E4%B8%AD%E8%A5%BF%E5%8D%80_c/1500-_price"
+    ]
+  },
+  {
+    "title": "海佃路三段電梯店住（混合用途，非純住宅推薦）",
+    "reviewed_at": "2026-12-27",
+    "expires_at": "2027-01-03T23:59:59+08:00",
+    "address": "台南市安南區海佃路三段（門牌未核實）",
+    "price_twd": 39880000,
+    "building_ping": 108.22,
+    "land_ping": 49.96,
+    "age_years": 7.2,
+    "shopping": "信義刊登提海佃路、安中路沿線商家；未核實距離",
+    "transport": "確切Google開車距離未核實",
+    "medical": "刊登生活圈提奇美醫院；距離未核實",
+    "park": "刊登生活圈提台江文化中心；距離未核實",
+    "notes": "信義0455VK及永慶7358786開價3,988萬；來源歷史價及不同平台目前開價不同，疑似同戶，不能當作兩戶或認定今日降價。信義標示謄本住宅、辦公室；主建物88.79坪、主加陽台97.47坪，總建坪108.22含6.35坪屋頂突出物及4.40坪騎樓，另有加蓋1房1廳。永慶廣告明示電梯店住辦。非純住宅嚴格符合項，需確認登記、加蓋、車位、在售與電梯現況。",
+    "url": "https://www.sinyi.com.tw/buy/house/0455VK",
+    "source": "信義／永慶",
+    "type": "店住／住辦",
+    "evidence_urls": [
+      "https://www.sinyi.com.tw/buy/house/0455VK",
+      "https://buy.yungching.com.tw/house/7358786",
+      "https://sale.591.com.tw/home/house/detail/2/21439916.html",
+      "https://www.rakuya.com.tw/sell_item/info?ehid=05c5e934531451e&from=list_similar"
+    ]
   }
 ]
