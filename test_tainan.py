@@ -6,12 +6,12 @@ from tainan import CONFIG, qualify, elevator, sf_record, parse_detail, messages,
 
 class TainanTests(unittest.TestCase):
     def row(self):
-        return dict(title='已裝電梯透天',district='安南區',type='透天別墅',price_twd=40000000,
+        return dict(title='已裝電梯透天',district='安南區',type='透天別墅',price_twd=50000000,
                     building_ping=100,land_ping=40,age_years=20,elevator=elevator('已裝電梯透天'))
 
     def test_thresholds(self):
         self.assertEqual(qualify(self.row())[0],'刊登符合')
-        for k,v in [('price_twd',40000001),('building_ping',99.99),('land_ping',39.99),('district','東區'),('age_years',20.1)]:
+        for k,v in [('price_twd',50000001),('building_ping',99.99),('land_ping',39.99),('district','東區'),('age_years',20.1)]:
             r=self.row();r[k]=v;self.assertEqual(qualify(r)[0],'排除')
 
     def test_unknown_is_not_match(self):
@@ -50,7 +50,7 @@ class TainanTests(unittest.TestCase):
     def test_message_empty_and_unreadable(self):
         report=dict(checked_at='2026-11-20',listings=[],pending=[],sources=[dict(source='591',status='讀取失敗',parsed=0,errors=['403'])])
         text='\n'.join(messages(report))
-        self.assertIn('台南電梯透天',text);self.assertIn('讀取失敗',text);self.assertIn('未讀取不代表沒有房源',text)
+        self.assertIn('總價≤5,000萬',text);self.assertIn('台南電梯透天',text);self.assertIn('讀取失敗',text);self.assertIn('未讀取不代表沒有房源',text)
         self.assertNotIn('萬円',text);self.assertTrue(all(len(x)<=4500 for x in messages(report)))
 
     def test_sinyi_headline_price(self):

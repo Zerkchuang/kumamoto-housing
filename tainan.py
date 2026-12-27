@@ -14,7 +14,7 @@ from bs4 import BeautifulSoup
 ROOT = Path(__file__).resolve().parent
 CONFIG = json.loads((ROOT / 'tainan_config.json').read_text())
 SOURCES = {
-    '幸福家': ('https://www.singfujia.com/buy?city=Tainan-city&types=house-villa&price-max=4000&search='+quote('電梯'), r'/buy/detail/\d+'),
+    '幸福家': ('https://www.singfujia.com/buy?city=Tainan-city&types=house-villa&price-max='+str(CONFIG['max_price_twd']//10000)+'&search='+quote('電梯'), r'/buy/detail/\d+'),
     '永慶': ('https://buy.yungching.com.tw/list/'+quote('台南市-')+'_c/'+quote('電梯')+'_kw', r'/house/\d+'),
     '信義': ('https://www.sinyi.com.tw/buy/list/'+quote('電梯')+'-keyword/Tainan-city', r'/buy/house/[A-Za-z0-9]+'),
     '5168': ('https://buy.houseprice.tw/list/'+quote('台南市')+'_city/', r'/house/\d+_\d+/'),
@@ -235,21 +235,74 @@ def mark_new_listings(report, previous):
         parsed = urlparse(row['url'])
         return parsed.netloc.lower() + parsed.path.rstrip('/')
     known = set(previous.get('known_listing_keys', []))
-    for group in ('listings', 'pending', 'reviewed', 'excluded'):
-        known.update(key(r) for r in previous.get(group, []) if r.get('url'))
-    current = set()
-    for group in ('listings', 'pending', 'reviewed', 'excluded'):
-        for row in report.get(group, []):
+    history = dict(previous.get('listing_history', {}))
+    fields = ('price_twd', 'building_ping', 'land_ping', 'age_years', 'elevator', 'address', 'type', 'title')
+    groups = ('listings', 'pending', 'reviewed', 'excluded')
+    def snapshot(row, group):
+        return {**{k: row.get(k) for k in fields}, 'source': row.get('source'), 'url': row['url'],
+                'group': group, 'seen': True, 'last_seen': row.get('checked_at') or row.get('reviewed_at')}
+    for group in groups:
+        for row in previous.get(group, []):
             if row.get('url'):
-                identity = key(row)
-                row['is_new_listing'] = identity not in known
-                current.add(identity)
+                identity = key(row); known.add(identity)
+                history.setdefault(identity, snapshot(row, group))
+    current, changes = set(), []
+    relevant = {'listings', 'pending', 'reviewed'}
+    for group in groups:
+        for row in report.get(group, []):
+            if not row.get('url'):
+                continue
+            identity = key(row)
+            prior = history.get(identity)
+            now = snapshot(row, group)
+            now['last_seen'] = now['last_seen'] or report.get('checked_at')
+            row['is_new_listing'] = identity not in known
+            current.add(identity)
+            change = []
+            if row['is_new_listing'] and group in relevant:
+                change.append('首次收錄（不等於剛上市）')
+            if prior and (group in relevant or prior['group'] in relevant):
+                a,b = prior.get('price_twd'), now.get('price_twd')
+                if isinstance(a,(int,float)) and isinstance(b,(int,float)) and a != b:
+                    change.append(f'{"降價" if b<a else "調高"}：{a/10000:,.2f}→{b/10000:,.2f}萬台幣')
+                elif a is None and b is not None:
+                    change.append(f'新確認售價：{b/10000:,.2f}萬台幣')
+                if not prior.get('seen', True):
+                    change.append('再次讀到刊登')
+                labels={'listings':'刊登符合','pending':'待核對','reviewed':'人工補充','excluded':'排除'}
+                if prior['group'] != group:
+                    change.append(f'條件狀態：{labels[prior["group"]]}→{labels[group]}')
+                for k,label in [('building_ping','建坪'),('land_ping','地坪'),('elevator','電梯'),('address','地址'),('type','類型'),('title','標題')]:
+                    a,b=prior.get(k),now.get(k)
+                    if b is not None and b != '' and a != b and (a is not None or k != 'title'):
+                        change.append(f'{label}：{a if a is not None else "待核"}→{b}')
+            if change:
+                row['listing_changes']=change
+                changes.append(dict(title=row.get('title') or row['url'],url=row['url'],updates=change))
+            if prior:
+                # A missing field is not proof that the house itself changed.
+                for k in fields:
+                    if now.get(k) is None or now.get(k)=='':
+                        now[k]=prior.get(k)
+            history[identity]=now
+    parsed_sources={s['source'] for s in report.get('sources',[]) if s.get('parsed',0)>0}
+    for identity, prior in history.items():
+        if identity not in current and prior.get('seen',True) and prior.get('group') in {'listings','pending'} and prior.get('source') in parsed_sources:
+            prior['seen']=False
+            changes.append(dict(title=prior.get('title') or prior['url'],url=prior['url'],
+                                updates=['本輪未讀到（搜尋範圍有限，並非確認下架或成交）']))
+    report['listing_history']=history
+    report['listing_changes']=changes
     report['known_listing_keys'] = sorted(known | current)
     return report
 
 
 def messages(report):
-    blocks = [f"🏡 {CONFIG['title']}\n核對：{report['checked_at']}\n安南／北區／安平／中西\n總價≤4,000萬｜建坪≥100坪｜地坪≥40坪｜屋齡≤20年｜已有電梯\n採買→交通→醫療；公園加分。無五公里限制。\n刊登符合 {len(report['listings'])} 筆；待核對 {len(report['pending'])} 筆。跨站未合併，不代表獨立房屋數。"]
+    blocks = [f"🏡 {CONFIG['title']}\n核對：{report['checked_at']}\n安南／北區／安平／中西\n總價≤{CONFIG['max_price_twd']//10000:,.0f}萬｜建坪≥100坪｜地坪≥40坪｜屋齡≤20年｜已有電梯\n採買→交通→醫療；公園加分。無五公里限制。\n刊登符合 {len(report['listings'])} 筆；待核對 {len(report['pending'])} 筆。跨站未合併，不代表獨立房屋數。"]
+    updates=report.get('listing_changes',[])
+    blocks.append(f'本輪刊登變動 {len(updates)} 筆（跨站可能重複）')
+    for c in updates:
+        blocks.append(f"【物件更新】{c['title'][:120]}\n"+'；'.join(c['updates'])+'\n'+c['url'])
     for status, rows in [('刊登符合', report['listings']), ('待核對', report['pending'])]:
         for r in rows:
             price = f"{r['price_twd']/10000:,.0f}萬" if r['price_twd'] else '待確認'

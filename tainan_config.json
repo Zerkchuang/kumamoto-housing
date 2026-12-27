@@ -7,7 +7,7 @@
     "安平區",
     "中西區"
   ],
-  "max_price_twd": 40000000,
+  "max_price_twd": 50000000,
   "min_building_ping": 100,
   "min_land_ping": 40,
   "elevator": "installed",

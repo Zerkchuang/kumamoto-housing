@@ -88,8 +88,10 @@ class SourcesTest(unittest.TestCase):
         rows=[]
         for i in range(150):
             rows.append(dict(property_id=f'tatara_{i}', property_type='condo', building_area=135.5, current_price=65000000, region='熊本市東區', title='住宅'*30,land_area=0,layout='4LDK',build_year='2020年9月',url=f'https://www.tatara-fudousan.com/property_detail/{i}'))
-        with self.assertRaises(RuntimeError):
-            build_messages({'checked_at':'test','sources':[]},rows)
+        chunks=build_messages({'checked_at':'test','sources':[]},rows)
+        self.assertGreater(len(chunks),1)
+        self.assertTrue(all(0<len(chunk)<=4500 for chunk in chunks))
+        for row in rows:self.assertIn(row['url'], '\n'.join(chunks))
     def test_empty_report_still_has_status(self):
         messages=build_messages({'checked_at':'test','sources':[dict(source='HOME’S',scope='連線測試',status='HTTP 403',discovered=0,matched=0,errors=0)]},[])
         self.assertEqual(len(messages), 1)

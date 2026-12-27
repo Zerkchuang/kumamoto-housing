@@ -35,9 +35,26 @@ class NewListingTests(unittest.TestCase):
             second = dict(checked_at='2026-11-22', sources=[])
             crawler.save([row], second)
             self.assertEqual(second['new_property_ids'], [])
+            self.assertIn('降價：3,000.00→2,900.00萬円', second['listing_changes'][0]['updates'])
+            self.assertIn('降價', '\n'.join(build_messages(second,[row])))
             crawler.save([], dict(checked_at='2026-11-23', sources=[]))
             returning = dict(checked_at='2026-11-24', sources=[])
             crawler.save([row], returning)
             self.assertEqual(returning['new_property_ids'], [])
+            self.assertIn('再次讀到刊登', returning['listing_changes'][0]['updates'])
+
+    def test_tainan_price_change_and_missing_history(self):
+        url='https://example.com/house/1'
+        row=dict(url=url,title='房屋',price_twd=49000000,source='信義',building_ping=100,land_ping=40)
+        first=mark_new_listings(dict(listings=[row],sources=[dict(source='信義',parsed=1)]),{})
+        second=mark_new_listings(dict(listings=[dict(row,price_twd=47000000)],sources=[dict(source='信義',parsed=1)]),first)
+        self.assertIn('降價：4,900.00→4,700.00萬台幣',second['listing_changes'][0]['updates'])
+        failed=mark_new_listings(dict(listings=[],sources=[dict(source='信義',parsed=0)]),second)
+        self.assertEqual(failed['listing_changes'],[])
+        absent=mark_new_listings(dict(listings=[],sources=[dict(source='信義',parsed=1)]),failed)
+        self.assertIn('並非確認下架或成交',absent['listing_changes'][0]['updates'][0])
+        again=mark_new_listings(dict(listings=[dict(row,price_twd=47000000)],sources=[dict(source='信義',parsed=1)]),absent)
+        self.assertIn('再次讀到刊登',again['listing_changes'][0]['updates'])
+        self.assertFalse(again['listings'][0]['is_new_listing'])
 
 if __name__ == '__main__': unittest.main()

@@ -43,8 +43,11 @@ def build_messages(report, rows):
     # A single concise update; missing fields have no labels or placeholders.
     rows = sorted(rows, key=lambda r: (r['region'] != '光之森', r['region'], r['current_price']))
     header = f"🏡 熊本房源｜{report['checked_at']}\n刊登 {len(rows)} 筆（跨站可能重複）；可售狀態以仲介回覆為準。"
+    updates=report.get('listing_changes', [])
+    change_blocks=[f'物件變動 {len(updates)} 筆（刊登非獨立房屋數）']
+    for c in updates:
+        change_blocks.append(f"【{c['region']}】{c['title'][:65]}\n"+'；'.join(c['updates'])+'\n'+c['url'])
     blocks = []
-    compact = []
     for r in rows:
         marker = '🔴 新增｜' if r['property_id'] in report.get('new_property_ids', []) else ''
         title = f"{marker}【{r['region']}】{r['title'][:65]}"
@@ -61,18 +64,20 @@ def build_messages(report, rows):
         base = '\n'.join([title, '｜'.join(facts), r['url']])
         nearby = amenity_text(r)
         blocks.append(base + ('\n' + nearby if nearby else ''))
-        compact.append(base)
-    message = '\n\n'.join([header] + blocks)
-    if len(message) > 4500:
-        message = '\n\n'.join([header + '\n本則為精簡總覽，周邊資訊請開啟房源連結。'] + compact)
-    if len(message) > 4500:
-        # Keep every listing's URL and price if full descriptions exceed one message.
-        message = header + '\n本則為精簡連結總覽。\n\n' + '\n\n'.join(
-            f"【{r['region']}】" + (f"{r['current_price']/10000:,.0f}萬円" if r.get('current_price') else '') + '\n' + r['url']
-            for r in rows)
-    if len(message) > 4500:
-        raise RuntimeError('Inventory exceeds a single LINE message; use a linked report')
-    return [message]
+    # Preserve every changed listing and link; split instead of failing on a long report.
+    if not rows:
+        header += '\n本輪沒有取得符合刊登；不等於市場無房或已售。'
+    parts=[header]+change_blocks+blocks
+    chunks,current=[], ''
+    for block in parts:
+        # Long property text is safely split, no silent truncation.
+        for i in range(0,len(block),4500):
+            fragment=block[i:i+4500]
+            if current and len(current)+len(fragment)+2>4500:
+                chunks.append(current);current=''
+            current+=('\n\n' if current else '')+fragment
+    if current:chunks.append(current)
+    return chunks
 
 
 def resolve_target(token):
@@ -84,10 +89,20 @@ def resolve_target(token):
                 response = requests.get(endpoint, headers={'X-Push-Signature': signature}, timeout=60)
                 response.raise_for_status()
                 break
-            except requests.RequestException:
+            except requests.RequestException as exc:
                 if attempt == 2:
                     raise
-                time.sleep(10 * (attempt + 1))
+                code = exc.response.status_code if exc.response is not None else 0
+                if code == 429:
+                    try: delay = max(30 * (2**attempt), int(exc.response.headers.get('Retry-After','0')))
+                    except ValueError: delay = 30 * (2**attempt)
+                    if delay > 180:
+                        raise RuntimeError('房產推播目標服務限流，等待時間超過本次重試上限') from exc
+                    time.sleep(delay)
+                elif code and code < 500:
+                    raise
+                else:
+                    time.sleep(10 * (attempt + 1))
         target = response.json().get('target')
         if not target:
             raise RuntimeError('Render returned no LINE push target')

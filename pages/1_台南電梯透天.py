@@ -4,7 +4,7 @@ import streamlit as st
 
 st.set_page_config(page_title='台南電梯透天',page_icon='🏡',layout='wide')
 st.title('台南電梯透天')
-st.caption('自住｜安南、北區、安平、中西｜總價≤4,000萬｜建坪≥100坪｜地坪≥40坪｜屋齡≤20年｜已有電梯')
+st.caption('自住｜安南、北區、安平、中西｜總價≤5,000萬｜建坪≥100坪｜地坪≥40坪｜屋齡≤20年｜已有電梯')
 st.caption('採買→交通→醫療；附近公園加分；不設五公里限制。每週六台灣時間08:00排程，實際執行可能延遲。')
 path=Path(__file__).resolve().parents[1]/'tainan_report.json'
 if not path.exists():

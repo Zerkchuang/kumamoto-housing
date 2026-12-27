@@ -424,10 +424,31 @@ def save(items, report=None):
     ids = {item["property_id"] for item in items}
     new = changed = 0
     new_ids = []
+    listing_changes = []
     for item in items:
         old = cur.execute(
-            "SELECT current_price,price_basis FROM properties WHERE property_id=?", (item["property_id"],)
+            "SELECT current_price,price_basis,status,title,address,region,land_area,building_area,layout,build_year,property_type,url FROM properties WHERE property_id=?", (item["property_id"],)
         ).fetchone()
+        updates = []
+        if old is None:
+            updates.append('首次收錄（非確認剛上市）')
+        else:
+            a,b=old[0],item['current_price']
+            if old[1] == item['price_basis']:
+                if a and b and a != b:
+                    updates.append(f'{"降價" if b<a else "調高"}：{a/10000:,.2f}→{b/10000:,.2f}萬円')
+                elif not a and b:
+                    updates.append(f'新確認售價：{b/10000:,.2f}萬円')
+            elif a != b:
+                updates.append('價格口徑重新核對，不視為漲跌')
+            if old[2] != 'active':
+                updates.append('再次讀到刊登')
+            for i,k,label in [(3,'title','標題'),(4,'address','地址'),(5,'region','區域'),(6,'land_area','土地㎡'),(7,'building_area','建物㎡'),(8,'layout','格局'),(9,'build_year','完工年月'),(10,'property_type','類型')]:
+                before,after=old[i],item.get(k)
+                if after and '待確認' not in str(after) and after != before:
+                    updates.append(f'{label}：{before or "待核"}→{after}')
+        if updates:
+            listing_changes.append(dict(property_id=item['property_id'],title=item['title'],region=item['region'],url=item['url'],updates=updates))
         if old is None:
             new_ids.append(item["property_id"])
             new += 1
@@ -466,13 +487,17 @@ def save(items, report=None):
                     item['price_basis'], item.get('amenities_json', '{}'), item["property_id"],
                 ),
             )
-    for (pid,) in cur.execute(
-        "SELECT property_id FROM properties"
+    for pid, status, title, region, url in cur.execute(
+        "SELECT property_id,status,title,region,url FROM properties"
     ).fetchall():
         if pid not in ids:
+            if status=='active' and items:
+                listing_changes.append(dict(property_id=pid,title=title,region=region,url=url,
+                    updates=['本輪未讀到（範圍及來源有限，並非確認下架或成交）']))
             cur.execute("UPDATE properties SET status='unverified' WHERE property_id=?", (pid,))
     if report is not None:
         report['new_property_ids'] = sorted(new_ids)
+        report['listing_changes'] = listing_changes
         cur.execute('CREATE TABLE IF NOT EXISTS run_report(id INTEGER PRIMARY KEY, payload TEXT)')
         cur.execute('INSERT OR REPLACE INTO run_report VALUES(1,?)', (json.dumps(report, ensure_ascii=False),))
     conn.commit()
