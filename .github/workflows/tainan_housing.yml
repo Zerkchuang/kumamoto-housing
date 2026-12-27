@@ -17,6 +17,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   search-and-push:
+    if: "!contains(github.event.head_commit.message, '[report-links-only]')"
     runs-on: ubuntu-latest
     timeout-minutes: 35
     steps:
@@ -58,9 +59,13 @@ jobs:
         run: |
           python - <<'PY'
           import json
-          from tainan import messages
+          from tainan import messages, summarize_housing
           from line_notify import push_line
           with open('tainan_report.json') as f:
               report = json.load(f)
-          push_line(messages(report))
+          from pathlib import Path
+          expected = "\n\n---\n\n".join(messages(report))+"\n"
+          if Path("tainan_preview.txt").read_text() != expected:
+              raise RuntimeError("網站報告與本輪房源不一致，停止發送摘要")
+          push_line(summarize_housing(report))
           PY

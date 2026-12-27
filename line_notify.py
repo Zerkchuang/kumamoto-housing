@@ -1,4 +1,5 @@
 import json
+import sys
 import os
 import sqlite3
 import hmac
@@ -80,6 +81,20 @@ def build_messages(report, rows):
     return chunks
 
 
+KUMAMOTO_REPORT_URL = 'https://kumamoto-home-map.chuangkaifu.chatgpt.site/updates.html'
+
+
+def summarize_housing(report, rows):
+    changes=report.get('listing_changes', [])
+    lines=[f"🏡 熊本房源更新｜{report['checked_at']}", f"刊登 {len(rows)} 筆｜物件變動 {len(changes)} 筆"]
+    for c in changes[:5]:
+        lines.append(f"【{c.get('region','')}】{c['title'][:40]}："+'；'.join(c['updates'])[:180])
+    if len(changes)>5:
+        lines.append(f"其餘 {len(changes)-5} 筆變動詳見網站。")
+    lines.extend(['完整物件清單、變動前後及原始連結：',KUMAMOTO_REPORT_URL,'未再讀到不等於已售；來源範圍與時間以報告為準。'])
+    return ['\n'.join(lines)]
+
+
 def resolve_target(token):
     endpoint = os.getenv('LINE_PUSH_TARGET_URL')
     if endpoint:
@@ -145,8 +160,14 @@ if __name__ == '__main__':
     messages = build_messages(report, rows)
     if os.getenv('LINE_DRY_RUN') == '1':
         print('\n\n--- MESSAGE ---\n\n'.join(messages))
+    elif '--summary' in sys.argv:
+        from pathlib import Path
+        expected='\n\n--- MESSAGE ---\n\n'.join(messages)+'\n'
+        if Path('kumamoto_preview.txt').read_text()!=expected:
+            raise RuntimeError('網站報告與本輪房源不一致，停止發送摘要')
+        push_line(summarize_housing(report, rows))
     else:
-        push_line(messages)
+        push_line(messages+[KUMAMOTO_REPORT_URL])
 
 
 

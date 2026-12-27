@@ -57,4 +57,13 @@ class NewListingTests(unittest.TestCase):
         self.assertIn('再次讀到刊登',again['listing_changes'][0]['updates'])
         self.assertFalse(again['listings'][0]['is_new_listing'])
 
+    def test_link_summary(self):
+        from tainan import summarize_housing as tn
+        from line_notify import summarize_housing as km
+        changes=[dict(title='測試物件',region='光之森',url='https://example.com/home',updates=['降價'])]
+        self.assertIn('tainan-luxury-home-map.chuangkaifu.chatgpt.site/updates.html',tn(dict(checked_at='test',listings=[],pending=[],listing_changes=changes))[0])
+        self.assertIn('5,000萬',tn(dict(checked_at='test',listings=[],pending=[],listing_changes=changes))[0])
+        self.assertIn('kumamoto-home-map.chuangkaifu.chatgpt.site/updates.html',km(dict(checked_at='test',listing_changes=changes),[])[0])
+        self.assertIn('降價',km(dict(checked_at='test',listing_changes=changes),[])[0])
+
 if __name__ == '__main__': unittest.main()

@@ -333,6 +333,23 @@ def messages(report):
     return chunks
 
 
+TAINAN_REPORT_URL = 'https://tainan-luxury-home-map.chuangkaifu.chatgpt.site/updates.html'
+
+
+def summarize_housing(report):
+    changes=report.get('listing_changes',[])
+    lines=[f"🏡 台南電梯透天｜{report['checked_at']}",f"總價≤{CONFIG['max_price_twd']//10000:,.0f}萬｜刊登符合 {len(report['listings'])} 筆｜待核對 {len(report['pending'])} 筆",
+           f"物件變動 {len(changes)} 筆"]
+    for c in changes[:5]:
+        lines.append(f"【{c['title'][:40]}】"+'；'.join(c['updates'])[:180])
+    if len(changes)>5:
+        lines.append(f"其餘 {len(changes)-5} 筆變動詳見網站。")
+    if report.get('sources'):
+        lines.append(f"本輪可核對房源來源 {sum(s.get('parsed',0)>0 for s in report['sources'])}/{len(report['sources'])}。")
+    lines.extend(['完整物件清單、變動前後及原始連結：',TAINAN_REPORT_URL,'私人網站需登入；未再讀到不等於已售。'])
+    return ['\n'.join(lines)]
+
+
 def main():
     parser=argparse.ArgumentParser();parser.add_argument('--push',action='store_true');parser.add_argument('--pages',type=int,default=3);parser.add_argument('--details',type=int,default=20)
     args=parser.parse_args()
@@ -343,7 +360,7 @@ def main():
     parts=messages(report);(ROOT/'tainan_preview.txt').write_text('\n\n---\n\n'.join(parts)+'\n')
     if args.push:
         from line_notify import push_line
-        push_line(parts)
+        push_line(parts+[TAINAN_REPORT_URL])
     print('report/preview written; push requested:',args.push)
 
 if __name__=='__main__':main()
