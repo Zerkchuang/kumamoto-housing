@@ -5,3 +5,4 @@ beautifulsoup4
 folium
 streamlit-folium
 flask
+Pillow>=11,<13

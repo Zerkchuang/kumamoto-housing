@@ -10,6 +10,7 @@ from zoneinfo import ZoneInfo
 
 import requests
 from bs4 import BeautifulSoup
+from photo_dedup import extract_photos, deduplicate
 
 ROOT = Path(__file__).resolve().parent
 CONFIG = json.loads((ROOT / 'tainan_config.json').read_text())
@@ -100,6 +101,7 @@ def sf_record(d, url):
 
 def parse_detail(source, html, url, expected_title=''):
     soup = BeautifulSoup(html, 'html.parser')
+    photos = extract_photos(html, url)
     if source == '幸福家':
         node = soup.find('script', id='__NEXT_DATA__')
         d = json.loads(node.string)['props']['pageProps']['detailAPI']['detail']
@@ -132,7 +134,7 @@ def parse_detail(source, html, url, expected_title=''):
                    main_ping=extract(r'主建物\s*([\d,.]+)\s*坪', text),
                    age_years=(float(re.search(r'屋齡\s*(\d+(?:\.\d+)?)\s*年',text)[1]) if re.search(r'屋齡\s*(\d+(?:\.\d+)?)\s*年',text) else None), elevator=elevator(title+' '+text),
                    amenities=amenities(text))
-    row.update(source=source, url=url, checked_at=datetime.now(ZoneInfo('Asia/Taipei')).isoformat(timespec='seconds'))
+    row.update(source=source, url=url, photo_urls=photos, checked_at=datetime.now(ZoneInfo('Asia/Taipei')).isoformat(timespec='seconds'))
     row['status'], row['reasons'] = qualify(row)
     return row
 
@@ -298,7 +300,9 @@ def mark_new_listings(report, previous):
 
 
 def messages(report):
-    blocks = [f"🏡 {CONFIG['title']}\n核對：{report['checked_at']}\n安南／北區／安平／中西\n總價≤{CONFIG['max_price_twd']//10000:,.0f}萬｜建坪≥100坪｜地坪≥40坪｜屋齡≤20年｜已有電梯\n採買→交通→醫療；公園加分。無五公里限制。\n刊登符合 {len(report['listings'])} 筆；待核對 {len(report['pending'])} 筆。跨站未合併，不代表獨立房屋數。"]
+    blocks = [f"🏡 {CONFIG['title']}\n核對：{report['checked_at']}\n安南／北區／安平／中西\n總價≤{CONFIG['max_price_twd']//10000:,.0f}萬｜建坪≥100坪｜地坪≥40坪｜屋齡≤20年｜已有電梯\n採買→交通→醫療；公園加分。無五公里限制。\n刊登符合 {len(report['listings'])} 筆；待核對 {len(report['pending'])} 筆。照片確認同戶已自動去重；未能辨識者仍可能重複。"]
+    evidence=report.get('photo_dedup',{})
+    blocks.append(f"照片去重：移除 {evidence.get('removed_count',0)} 筆重複；{evidence.get('unverified_count',0)} 筆缺照片證據，保留待查。")
     updates=report.get('listing_changes',[])
     blocks.append(f'本輪刊登變動 {len(updates)} 筆（跨站可能重複）')
     for c in updates:
@@ -311,6 +315,7 @@ def messages(report):
             for k in ['採買','交通','醫療','公園']:
                 lines.append(k+'：'+('；'.join(r['amenities'][k]) if r['amenities'][k] else '待確認'))
             if r['reasons']:lines.append('缺項：'+'、'.join(r['reasons']))
+            lines.extend(['其他刊登：'+a['url'] for a in r.get('alternate_listings',[])])
             lines.extend(['周邊為刊登線索，名稱／距離／行車時間未獨立驗證。',r['url']])
             blocks.append('\n'.join(lines))
     for r in report.get('reviewed', []):
@@ -355,7 +360,22 @@ def main():
     args=parser.parse_args()
     previous_path = ROOT/'tainan_report.json'
     previous = json.loads(previous_path.read_text()) if previous_path.exists() else {}
-    report=mark_new_listings(collect(args.pages,args.details), previous)
+    report=collect(args.pages,args.details)
+    groups=('listings','pending','reviewed','excluded')
+    rows=[r for g in groups for r in report.get(g,[])]
+    unique, photo_report=deduplicate(rows,previous.get('photo_dedup',{}))
+    keep={id(r) for r in unique}
+    for group in groups:
+        report[group]=[r for r in report.get(group,[]) if id(r) in keep]
+    # Alias URLs remain known, so a duplicate is never advertised as a new home.
+    previous=dict(previous)
+    previous['known_listing_keys']=sorted(set(previous.get('known_listing_keys',[])) | {
+        urlparse(r['url']).netloc.lower()+urlparse(r['url']).path.rstrip('/')
+        for r in photo_report['duplicates']})
+    report['photo_dedup']=photo_report
+    report=mark_new_listings(report, previous)
+    duplicate_urls={r['url'] for r in photo_report['duplicates']}
+    report['listing_changes']=[r for r in report['listing_changes'] if r['url'] not in duplicate_urls]
     (ROOT/'tainan_report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
     parts=messages(report);(ROOT/'tainan_preview.txt').write_text('\n\n---\n\n'.join(parts)+'\n')
     if args.push:

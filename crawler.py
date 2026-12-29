@@ -11,6 +11,7 @@ from urllib.parse import urljoin, urlparse, unquote
 import requests
 from bs4 import BeautifulSoup
 from amenities import extract_amenities
+from photo_dedup import extract_photos, deduplicate
 
 
 HEADERS = {
@@ -282,6 +283,7 @@ def detail(pid, href, label, property_type):
 
     return {
         "property_id": "suumo_" + pid,
+        "photo_urls": extract_photos(response.text, url),
         "title": title,
         "url": url,
         "region": region,
@@ -421,6 +423,12 @@ def save(items, report=None):
     conn = sqlite3.connect(DB_NAME)
     cur = conn.cursor()
     today = datetime.now(ZoneInfo('Asia/Tokyo')).strftime("%Y-%m-%d")
+    cur.execute('CREATE TABLE IF NOT EXISTS run_report(id INTEGER PRIMARY KEY, payload TEXT)')
+    previous_row = cur.execute('SELECT payload FROM run_report WHERE id=1').fetchone()
+    previous = json.loads(previous_row[0]) if previous_row else {}
+    unique, photo_report = deduplicate(items, previous.get('photo_dedup', {}))
+    duplicate_ids = {x['property_id'] for x in photo_report['duplicates']}
+    unique_ids = {x['property_id'] for x in unique}
     ids = {item["property_id"] for item in items}
     new = changed = 0
     new_ids = []
@@ -495,9 +503,14 @@ def save(items, report=None):
                 listing_changes.append(dict(property_id=pid,title=title,region=region,url=url,
                     updates=['本輪未讀到（範圍及來源有限，並非確認下架或成交）']))
             cur.execute("UPDATE properties SET status='unverified' WHERE property_id=?", (pid,))
+    for pid in duplicate_ids:
+        cur.execute("UPDATE properties SET status='duplicate' WHERE property_id=?", (pid,))
     if report is not None:
-        report['new_property_ids'] = sorted(new_ids)
-        report['listing_changes'] = listing_changes
+        report['photo_dedup'] = photo_report
+        report['property_ids'] = sorted(unique_ids)
+        report['count'] = len(unique)
+        report['new_property_ids'] = sorted(set(new_ids) - duplicate_ids)
+        report['listing_changes'] = [x for x in listing_changes if x['property_id'] not in duplicate_ids]
         cur.execute('CREATE TABLE IF NOT EXISTS run_report(id INTEGER PRIMARY KEY, payload TEXT)')
         cur.execute('INSERT OR REPLACE INTO run_report VALUES(1,?)', (json.dumps(report, ensure_ascii=False),))
     conn.commit()

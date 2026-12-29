@@ -63,8 +63,14 @@ def build_messages(report, rows):
             if r.get(key) and '待確認' not in str(r[key]):
                 facts.append(str(r[key]))
         base = '\n'.join([title, '｜'.join(facts), r['url']])
+        for evidence_row in report.get('photo_dedup', {}).get('photo_records', []):
+            if evidence_row.get('url') == r['url']:
+                base += ''.join('\n其他刊登：'+x['url'] for x in evidence_row.get('alternate_listings',[]))
+                break
         nearby = amenity_text(r)
         blocks.append(base + ('\n' + nearby if nearby else ''))
+    evidence = report.get('photo_dedup', {})
+    header += f"\n照片去重：移除 {evidence.get('removed_count',0)} 筆重複；{evidence.get('unverified_count',0)} 筆缺照片證據，保留待查。"
     # Preserve every changed listing and link; split instead of failing on a long report.
     if not rows:
         header += '\n本輪沒有取得符合刊登；不等於市場無房或已售。'
