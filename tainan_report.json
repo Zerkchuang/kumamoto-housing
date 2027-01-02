@@ -33,7 +33,7 @@
     ],
     "max_age_years": 20
   },
-  "checked_at": "2026-12-29T08:20:07+08:00",
+  "checked_at": "2027-01-02T13:35:32+08:00",
   "sources": [
     {
       "source": "幸福家",
@@ -49,15 +49,15 @@
     },
     {
       "source": "永慶",
-      "pages": 0,
-      "discovered": 0,
-      "parsed": 0,
+      "pages": 1,
+      "discovered": 31,
+      "parsed": 19,
       "matched": 0,
       "errors": [
-        "403 Client Error: Forbidden for url: https://buy.yungching.com.tw/list/%E5%8F%B0%E5%8D%97%E5%B8%82-_c/%E9%9B%BB%E6%A2%AF_kw"
+        "列表與詳細頁標題不一致，不採用"
       ],
       "scope": "最多3頁、20詳細頁；不代表全市場",
-      "status": "讀取失敗"
+      "status": "部分範圍已讀取（達本輪上限）"
     },
     {
       "source": "信義",
@@ -73,15 +73,13 @@
     },
     {
       "source": "5168",
-      "pages": 0,
-      "discovered": 0,
-      "parsed": 0,
-      "matched": 0,
-      "errors": [
-        "403 Client Error: Forbidden for url: https://buy.houseprice.tw/list/%E5%8F%B0%E5%8D%97%E5%B8%82_city/"
-      ],
+      "pages": 1,
+      "discovered": 20,
+      "parsed": 20,
+      "matched": 2,
+      "errors": [],
       "scope": "最多3頁、20詳細頁；不代表全市場",
-      "status": "讀取失敗"
+      "status": "部分範圍已讀取"
     },
     {
       "source": "591",
@@ -96,159 +94,315 @@
       "status": "部分範圍已讀取"
     }
   ],
-  "listings": [],
-  "pending": [],
-  "excluded": [
+  "listings": [
     {
-      "title": "${title}",
-      "address": "",
-      "district": "",
-      "type": "",
-      "price_twd": null,
-      "building_ping": null,
-      "land_ping": null,
-      "main_ping": null,
-      "age_years": null,
-      "elevator": "待確認",
+      "title": "台南小魏🔥亞太球場旁｜太子花博臨路百坪邊間四車墅",
+      "address": "台南市安南區環館五路",
+      "district": "安南區",
+      "type": "透天厝",
+      "price_twd": 29800000,
+      "building_ping": 101.1,
+      "land_ping": 51.12,
+      "main_ping": 94.19,
+      "age_years": 13.2,
+      "elevator": "刊登稱有電梯，設備現況待看屋",
       "amenities": {
-        "採買": [
-          "m.value} 生 活 機能 近便利商店 近傳統市場 近百貨公司 近公園綠地 近 學校 近醫療 機構 "
-        ],
-        "交通": [
-          " 學校 近醫療 機構 附近交通 捷運芝山站(福華)公車站 芝山捷運站 行業資質 所屬公司： 住商不動產-",
-          " 交通 學校 購物 餐飲 醫院 公園 銀行 捷運 公車 國小 國中 幼兒園 醫院 藥店 此區域暫無信息 "
-        ],
+        "採買": [],
+        "交通": [],
         "醫療": [
-          "的新房 地圖&街景 地圖 交通 學校 購物 餐飲 醫院 公園 銀行 <iframe id=\"detail",
-          "</iframe> 周邊 交通 學校 購物 餐飲 醫院 公園 銀行 捷運 公車 國小 國中 幼兒園 醫院"
+          "🛣️ 近史博館、亞太棒球場及安南醫院"
         ],
-        "公園": [
-          " 活 機能 近便利商店 近傳統市場 近百貨公司 近公園綠地 近 學校 近醫療 機構 附近交通 捷運芝山站",
-          " 地圖&街景 地圖 交通 學校 購物 餐飲 醫院 公園 銀行 <iframe id=\"detail-ma"
-        ]
+        "公園": []
       },
-      "source": "591",
-      "url": "https://sale.591.com.tw/home/house/detail/2/21222994.html",
+      "source": "5168",
+      "url": "https://buy.houseprice.tw/house/37666885_1662188/",
       "photo_urls": [
-        "https://img1.591.com.tw/house/2026/07/22/178470308493222509.jpg!1000x.water2.jpg"
+        "https://image.houseprice.tw/p1-hpimage/MTUwMTQ5MTNocGltYWdl/844f1e7a5ac84cc0_1448x1086.jpg"
       ],
-      "checked_at": "2026-12-29T08:20:27+08:00",
-      "status": "排除",
-      "reasons": [
-        "不在指定四區"
-      ],
+      "checked_at": "2027-01-02T13:36:23+08:00",
+      "status": "刊登符合",
+      "reasons": [],
       "photo_fingerprints": [
         {
-          "hash": "472fb4f4eab463ea",
+          "hash": "b595ce8c0eb94f0d",
           "color": [
-            103,
-            82,
-            79
-          ],
-          "ratio": 1.63
-        }
-      ],
-      "dedup_primary": true,
-      "alternate_listings": [],
-      "is_new_listing": true
-    },
-    {
-      "title": "${title}",
-      "address": "",
-      "district": "",
-      "type": "",
-      "price_twd": null,
-      "building_ping": null,
-      "land_ping": null,
-      "main_ping": null,
-      "age_years": null,
-      "elevator": "待確認",
-      "amenities": {
-        "採買": [
-          ".value} 生 活 機能 近便利商店 近傳 統市場 近公園綠地 近 學校 附近交通 長沙街公車站 西"
-        ],
-        "交通": [
-          "傳 統市場 近公園綠地 近 學校 附近交通 長沙街公車站 西門捷運站 行業資質 所屬公司： 住商不動產-",
-          " 交通 學校 購物 餐飲 醫院 公園 銀行 捷運 公車 國小 國中 幼兒園 醫院 藥店 此區域暫無信息 "
-        ],
-        "醫療": [
-          "的新房 地圖&街景 地圖 交通 學校 購物 餐飲 醫院 公園 銀行 <iframe id=\"detail",
-          "</iframe> 周邊 交通 學校 購物 餐飲 醫院 公園 銀行 捷運 公車 國小 國中 幼兒園 醫院"
-        ],
-        "公園": [
-          "ue} 生 活 機能 近便利商店 近傳 統市場 近公園綠地 近 學校 附近交通 長沙街公車站 西門捷運站",
-          " 地圖&街景 地圖 交通 學校 購物 餐飲 醫院 公園 銀行 <iframe id=\"detail-ma"
-        ]
-      },
-      "source": "591",
-      "url": "https://sale.591.com.tw/home/house/detail/2/21249976.html",
-      "photo_urls": [
-        "https://img2.591.com.tw/house/2026/03/06/177276998260705405.jpg!1000x.water2.jpg"
-      ],
-      "checked_at": "2026-12-29T08:20:30+08:00",
-      "status": "排除",
-      "reasons": [
-        "不在指定四區"
-      ],
-      "photo_fingerprints": [
-        {
-          "hash": "9d15256167a71a0f",
-          "color": [
-            197,
-            179,
-            157
+            120,
+            122,
+            107
           ],
           "ratio": 1.33
         }
       ],
       "dedup_primary": true,
       "alternate_listings": [],
-      "is_new_listing": true
+      "is_new_listing": true,
+      "listing_changes": [
+        "首次收錄（不等於剛上市）"
+      ]
     },
     {
-      "title": "${title}",
-      "address": "",
-      "district": "",
+      "title": "台南小魏🔥安南亞太棒球場帝王朝南臨路五車電梯豪邸",
+      "address": "台南市安南區環館路",
+      "district": "安南區",
+      "type": "別墅",
+      "price_twd": 46800000,
+      "building_ping": 125.21,
+      "land_ping": 81.43,
+      "main_ping": 108.57,
+      "age_years": 13.0,
+      "elevator": "刊登稱有電梯，設備現況待看屋",
+      "amenities": {
+        "採買": [],
+        "交通": [],
+        "醫療": [],
+        "公園": []
+      },
+      "source": "5168",
+      "url": "https://buy.houseprice.tw/house/39297767_1662188/",
+      "photo_urls": [
+        "https://image.houseprice.tw/p1-hpimage/MTUwMTUwOTFocGltYWdl/53ac3a6008554a49_1920x1440.jpg"
+      ],
+      "checked_at": "2027-01-02T13:36:32+08:00",
+      "status": "刊登符合",
+      "reasons": [],
+      "photo_fingerprints": [
+        {
+          "hash": "494949592d2d8d8c",
+          "color": [
+            144,
+            133,
+            110
+          ],
+          "ratio": 1.33
+        }
+      ],
+      "dedup_primary": true,
+      "alternate_listings": [],
+      "is_new_listing": true,
+      "listing_changes": [
+        "首次收錄（不等於剛上市）"
+      ]
+    }
+  ],
+  "pending": [
+    {
+      "title": "安平市政春池經典鉅作霸氣三車電梯豪宅/伯爵皇宮",
+      "address": "台南市安平區府前三街住宅",
+      "district": "安平區",
       "type": "",
       "price_twd": null,
-      "building_ping": null,
-      "land_ping": null,
-      "main_ping": null,
-      "age_years": null,
+      "building_ping": 128.5,
+      "land_ping": 46.05,
+      "main_ping": 119.94,
+      "age_years": 20.0,
+      "elevator": "刊登稱有電梯，設備現況待看屋",
+      "amenities": {
+        "採買": [],
+        "交通": [],
+        "醫療": [],
+        "公園": [
+          "面公園永久棟距採光獨一無二\t\t\t\t\t\t\t\t\t\t\t\t"
+        ]
+      },
+      "source": "永慶",
+      "url": "https://buy.yungching.com.tw/house/7511574",
+      "photo_urls": [
+        "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCt2HwJvSNTI3c_IvXlhCz1mLB6pukTuJ6t1CLIB1CK4J7W20vmkDinOqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RKluDB4vs3XCba78wTuCNPINc3dOPPQMQruh-Gt23mTzaYgmqa__ngegw_kxkxkdM5Y2LgriectG9txh5JQn0mw&width=1024&height=768"
+      ],
+      "checked_at": "2027-01-02T13:35:46+08:00",
+      "status": "待核對",
+      "reasons": [
+        "住宅類型待確認",
+        "price_twd待確認"
+      ],
+      "photo_fingerprints": [
+        {
+          "hash": "f62e36d6dffff7cd",
+          "color": [
+            107,
+            120,
+            129
+          ],
+          "ratio": 1.33
+        }
+      ],
+      "dedup_primary": true,
+      "alternate_listings": [],
+      "is_new_listing": false
+    },
+    {
+      "title": "安南近商60|大面寬可停雙車|五套房電梯邊間豪墅",
+      "address": "台南市安南區安中路一段住宅",
+      "district": "安南區",
+      "type": "",
+      "price_twd": null,
+      "building_ping": 114.45,
+      "land_ping": 51.2,
+      "main_ping": 108.3,
+      "age_years": 8.8,
+      "elevator": "刊登稱有電梯，設備現況待看屋",
+      "amenities": {
+        "採買": [],
+        "交通": [],
+        "醫療": [],
+        "公園": []
+      },
+      "source": "永慶",
+      "url": "https://buy.yungching.com.tw/house/7529150",
+      "photo_urls": [
+        "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCvTYHMg2U0t4gQuz4YL3D-yJeDCOFGEMBC5T3mO4msVrEyZXm0V2CYbqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RKluDB4vs3XCba78wTuCNPINc3dOPPQMQruh-Gt23mTzaYgmqa__ngegw_kxkxkdM5Y2LgriectG9txh5JQn0mw&width=1024&height=768"
+      ],
+      "checked_at": "2027-01-02T13:36:00+08:00",
+      "status": "待核對",
+      "reasons": [
+        "住宅類型待確認",
+        "price_twd待確認"
+      ],
+      "photo_fingerprints": [
+        {
+          "hash": "bea46162434145ee",
+          "color": [
+            113,
+            139,
+            164
+          ],
+          "ratio": 1.33
+        }
+      ],
+      "dedup_primary": true,
+      "alternate_listings": [],
+      "is_new_listing": false
+    },
+    {
+      "title": "獨棟府平路霸氣店面透天｜電梯別墅｜臨路",
+      "address": "台南市安平區府平路住宅",
+      "district": "安平區",
+      "type": "",
+      "price_twd": null,
+      "building_ping": 124.52,
+      "land_ping": 54.0,
+      "main_ping": 108.45,
+      "age_years": 11.8,
       "elevator": "刊登稱有電梯，設備現況待看屋",
       "amenities": {
         "採買": [
-          ".value} 生 活 機能 近 便利商店 近傳統市場 近公園綠地 近 學校 附近交通 松江南京捷運站 "
+          "安平市場"
+        ],
+        "交通": [],
+        "醫療": [],
+        "公園": []
+      },
+      "source": "永慶",
+      "url": "https://buy.yungching.com.tw/house/7315384",
+      "photo_urls": [
+        "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCuzICuTLTjHouzjem5wBOeETDSSmAOWmuBPkestX73kcXzFGpyU3-1vqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=1024&height=768"
+      ],
+      "checked_at": "2027-01-02T13:36:06+08:00",
+      "status": "待核對",
+      "reasons": [
+        "住宅類型待確認",
+        "price_twd待確認"
+      ],
+      "photo_fingerprints": [
+        {
+          "hash": "86c42d2b22060b01",
+          "color": [
+            176,
+            157,
+            131
+          ],
+          "ratio": 1.33
+        }
+      ],
+      "dedup_primary": true,
+      "alternate_listings": [],
+      "is_new_listing": false
+    }
+  ],
+  "excluded": [
+    {
+      "title": "轉角遇到愛大坪數藝術創作風格套房電梯透天",
+      "address": "台南市中西區衛民街住宅",
+      "district": "中西區",
+      "type": "",
+      "price_twd": null,
+      "building_ping": 82.93,
+      "land_ping": 38.76,
+      "main_ping": 69.2,
+      "age_years": 15.6,
+      "elevator": "刊登稱有電梯，設備現況待看屋",
+      "amenities": {
+        "採買": [
+          "2.近成功大學、中正商圈、東市場"
         ],
         "交通": [
-          " 交通 學校 購物 餐飲 醫院 公園 銀行 捷運 公車 國小 國中 幼兒園 醫院 藥店 此區域暫無信息 "
+          "8.近台南火車站",
+          "民權路串聯中山路、西門路等主要幹道"
         ],
         "醫療": [
-          "的新房 地圖&街景 地圖 交通 學校 購物 餐飲 醫院 公園 銀行 <iframe id=\"detail",
-          "</iframe> 周邊 交通 學校 購物 餐飲 醫院 公園 銀行 捷運 公車 國小 國中 幼兒園 醫院"
+          "1.鄰近衛民街、民族路、青年路商圈及台南醫院"
         ],
-        "公園": [
-          "ue} 生 活 機能 近 便利商店 近傳統市場 近公園綠地 近 學校 附近交通 松江南京捷運站 行業資質",
-          "松江南京捷運280米(GOOGLE測量) 緊鄰一江公園 起床就聞到芬多精 邊間採光好及雙陽台 【請不要在"
-        ]
+        "公園": []
       },
-      "source": "591",
-      "url": "https://sale.591.com.tw/home/house/detail/2/21399728.html",
+      "source": "永慶",
+      "url": "https://buy.yungching.com.tw/house/7465019",
       "photo_urls": [
-        "https://img2.591.com.tw/house/2026/04/08/177563569415969203.jpg!1000x.water2.jpg"
+        "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCsYO5C4I0W6ycNAmtXQU2lhF_nCTf49AlAK8fSgMQD-rae8GB4t2IjuqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=1024&height=768"
       ],
-      "checked_at": "2026-12-29T08:20:31+08:00",
+      "checked_at": "2027-01-02T13:35:46+08:00",
+      "status": "排除",
+      "reasons": [
+        "building_ping不符條件"
+      ],
+      "photo_fingerprints": [
+        {
+          "hash": "6c6a1a989c9c9ac8",
+          "color": [
+            117,
+            116,
+            112
+          ],
+          "ratio": 1.33
+        }
+      ],
+      "dedup_primary": true,
+      "alternate_listings": [],
+      "is_new_listing": false
+    },
+    {
+      "title": "東區優質電梯3+1房｜低公設、自住首選",
+      "address": "",
+      "district": "",
+      "type": "",
+      "price_twd": null,
+      "building_ping": 44.73,
+      "land_ping": 4.3,
+      "main_ping": 31.26,
+      "age_years": 32.7,
+      "elevator": "刊登稱有電梯，設備現況待看屋",
+      "amenities": {
+        "採買": [],
+        "交通": [],
+        "醫療": [],
+        "公園": []
+      },
+      "source": "永慶",
+      "url": "https://buy.yungching.com.tw/house/7605411",
+      "photo_urls": [
+        "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCssYMs9SSAHG2lMLf0VZbbFX2y2Tik8v_mffERzfw2r7K_wgrSN4MyyqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=1024&height=768"
+      ],
+      "checked_at": "2027-01-02T13:35:47+08:00",
       "status": "排除",
       "reasons": [
         "不在指定四區"
       ],
       "photo_fingerprints": [
         {
-          "hash": "cf4f434307474fcf",
+          "hash": "4c351d9e4e0e0e1b",
           "color": [
-            162,
-            157,
-            146
+            188,
+            185,
+            178
           ],
           "ratio": 1.33
         }
@@ -258,20 +412,1442 @@
       "is_new_listing": true
     },
     {
-      "title": "${title}",
-      "address": "",
-      "district": "",
+      "title": "運河星鑽特區低總價採光電梯一房一廳",
+      "address": "台南市中西區民生路二段住宅",
+      "district": "中西區",
       "type": "",
       "price_twd": null,
-      "building_ping": null,
-      "land_ping": null,
-      "main_ping": null,
-      "age_years": null,
+      "building_ping": 16.71,
+      "land_ping": 1.26,
+      "main_ping": 10.61,
+      "age_years": 30.0,
       "elevator": "刊登稱有電梯，設備現況待看屋",
       "amenities": {
         "採買": [],
         "交通": [
-          "通 松江南京捷運站 中山捷運站 雙連捷運站 台北火車站 行業資質 所屬公司： 台灣房屋-台北長安店 經紀",
+          "星鑽通中心：BOT規劃立體停車場、公車／YouBike轉乘、複合商業空間"
+        ],
+        "醫療": [],
+        "公園": []
+      },
+      "source": "永慶",
+      "url": "https://buy.yungching.com.tw/house/7592138",
+      "photo_urls": [
+        "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCsJ_zLGKl_zdAXeS-7y7PjWGKVHh4bwatlKNPto7IFMWaZN22Otn3GgqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RKluDB4vs3XCba78wTuCNPINc3dOPPQMQ7B1phpHz8Gf1IwmTkNi-8egw_kxkxkdM5Y2LgriectG9txh5JQn0mw&width=1024&height=768"
+      ],
+      "checked_at": "2027-01-02T13:35:48+08:00",
+      "status": "排除",
+      "reasons": [
+        "building_ping不符條件"
+      ],
+      "photo_fingerprints": [
+        {
+          "hash": "83830397f666e3d9",
+          "color": [
+            166,
+            169,
+            166
+          ],
+          "ratio": 1.33
+        }
+      ],
+      "dedup_primary": true,
+      "alternate_listings": [],
+      "is_new_listing": true
+    },
+    {
+      "title": "成大新樓商圈後甲學區雙房電梯華廈",
+      "address": "",
+      "district": "",
+      "type": "",
+      "price_twd": null,
+      "building_ping": 27.12,
+      "land_ping": 4.88,
+      "main_ping": 16.51,
+      "age_years": 34.2,
+      "elevator": "刊登稱有電梯，設備現況待看屋",
+      "amenities": {
+        "採買": [],
+        "交通": [
+          "成功大學周邊鄰前鋒路青年路口 火車站好地段"
+        ],
+        "醫療": [
+          "新樓醫院僅約70公尺 步行兩分鐘 學生護理師首選"
+        ],
+        "公園": []
+      },
+      "source": "永慶",
+      "url": "https://buy.yungching.com.tw/house/7652807",
+      "photo_urls": [
+        "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCvmi_4CAui0ZR8rcOcYLTP-bZIFaMfNjKsJU1dnMwP5AA4LjOfMNHo8qVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=1024&height=768"
+      ],
+      "checked_at": "2027-01-02T13:35:49+08:00",
+      "status": "排除",
+      "reasons": [
+        "不在指定四區"
+      ],
+      "photo_fingerprints": [
+        {
+          "hash": "4b3498b8b0696a6b",
+          "color": [
+            183,
+            175,
+            172
+          ],
+          "ratio": 1.33
+        }
+      ],
+      "dedup_primary": true,
+      "alternate_listings": [],
+      "is_new_listing": true
+    },
+    {
+      "title": "南區｜誠品生活館｜全新電梯透天雙車豪邸D",
+      "address": "",
+      "district": "",
+      "type": "",
+      "price_twd": null,
+      "building_ping": 66.6,
+      "land_ping": 35.04,
+      "main_ping": 60.95,
+      "age_years": 2.8,
+      "elevator": "刊登稱有電梯，設備現況待看屋",
+      "amenities": {
+        "採買": [],
+        "交通": [],
+        "醫療": [],
+        "公園": []
+      },
+      "source": "永慶",
+      "url": "https://buy.yungching.com.tw/house/7529146",
+      "photo_urls": [
+        "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCugf6GWZwGY8w16F1MMkIn2u9wNIkhcLXQwWRCuBFSh_RikHiua68gHqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RKluDB4vs3XCba78wTuCNPINc3dOPPQMQruh-Gt23mTzaYgmqa__ngegw_kxkxkdM5Y2LgriectG9txh5JQn0mw&width=1024&height=768"
+      ],
+      "checked_at": "2027-01-02T13:35:50+08:00",
+      "status": "排除",
+      "reasons": [
+        "不在指定四區"
+      ],
+      "photo_fingerprints": [
+        {
+          "hash": "9ec29cb3b38e037e",
+          "color": [
+            141,
+            157,
+            166
+          ],
+          "ratio": 1.33
+        }
+      ],
+      "dedup_primary": true,
+      "alternate_listings": [],
+      "is_new_listing": false
+    },
+    {
+      "title": "【專】安南區｜優質地段大面寬角窗電梯雙車別墅",
+      "address": "台南市安南區頂安街住宅",
+      "district": "安南區",
+      "type": "",
+      "price_twd": null,
+      "building_ping": 102.65,
+      "land_ping": 37.37,
+      "main_ping": 96.71,
+      "age_years": 9.0,
+      "elevator": "刊登稱有電梯，設備現況待看屋",
+      "amenities": {
+        "採買": [
+          "近各大重劃區、市場、學校、商圈"
+        ],
+        "交通": [],
+        "醫療": [],
+        "公園": []
+      },
+      "source": "永慶",
+      "url": "https://buy.yungching.com.tw/house/7626160",
+      "photo_urls": [
+        "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCuszKQ_b2DXPkWu6sEx8qNlaXS6bT2mV8OvdNkKzzwarWIqD2iss7ELqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RKluDB4vs3XCba78wTuCNPINc3dOPPQMQruh-Gt23mTzaYgmqa__ngegw_kxkxkdM5Y2LgriectG9txh5JQn0mw&width=1024&height=768"
+      ],
+      "checked_at": "2027-01-02T13:35:52+08:00",
+      "status": "排除",
+      "reasons": [
+        "land_ping不符條件"
+      ],
+      "photo_fingerprints": [
+        {
+          "hash": "c24968f0f0c3a4a6",
+          "color": [
+            143,
+            155,
+            168
+          ],
+          "ratio": 1.33
+        }
+      ],
+      "dedup_primary": true,
+      "alternate_listings": [],
+      "is_new_listing": false
+    },
+    {
+      "title": "專|善化南科首選|一年屋|宇成大面寬電梯雙車墅",
+      "address": "",
+      "district": "",
+      "type": "",
+      "price_twd": null,
+      "building_ping": 64.84,
+      "land_ping": 22.04,
+      "main_ping": 58.41,
+      "age_years": 2.0,
+      "elevator": "刊登稱有電梯，設備現況待看屋",
+      "amenities": {
+        "採買": [],
+        "交通": [],
+        "醫療": [],
+        "公園": []
+      },
+      "source": "永慶",
+      "url": "https://buy.yungching.com.tw/house/7581383",
+      "photo_urls": [
+        "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCv9Mj3xOP2HWWGNhfZGWKaaLA29ZfdAp1LjN2WZQvz8e1cSa8Tc_uUSqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RKluDB4vs3XCba78wTuCNPINc3dOPPQMQruh-Gt23mTzaYgmqa__ngegw_kxkxkdM5Y2LgriectG9txh5JQn0mw&width=1024&height=768"
+      ],
+      "checked_at": "2027-01-02T13:35:53+08:00",
+      "status": "排除",
+      "reasons": [
+        "不在指定四區"
+      ],
+      "photo_fingerprints": [
+        {
+          "hash": "3e2677f7d337739d",
+          "color": [
+            128,
+            132,
+            135
+          ],
+          "ratio": 1.33
+        }
+      ],
+      "dedup_primary": true,
+      "alternate_listings": [],
+      "is_new_listing": false
+    },
+    {
+      "title": "安平億載國小輕屋齡間間套房電梯店住",
+      "address": "台南市安平區健康四街住店",
+      "district": "安平區",
+      "type": "",
+      "price_twd": null,
+      "building_ping": 74.98,
+      "land_ping": 26.71,
+      "main_ping": 65.86,
+      "age_years": 5.1,
+      "elevator": "刊登稱有電梯，設備現況待看屋",
+      "amenities": {
+        "採買": [
+          "全聯、超商及日常採買機能完整"
+        ],
+        "交通": [],
+        "醫療": [],
+        "公園": [
+          "周邊公園綠地豐富",
+          "包含億載公園、府平公園"
+        ]
+      },
+      "source": "永慶",
+      "url": "https://buy.yungching.com.tw/house/7631601",
+      "photo_urls": [
+        "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCt8wJ3iX7Vlbr1bByTpCMLJBO11F39U_7HXR4ItELyybogclkrb8DyPqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=1024&height=768"
+      ],
+      "checked_at": "2027-01-02T13:35:54+08:00",
+      "status": "排除",
+      "reasons": [
+        "building_ping不符條件"
+      ],
+      "photo_fingerprints": [
+        {
+          "hash": "1616961646e7c1e9",
+          "color": [
+            198,
+            181,
+            166
+          ],
+          "ratio": 1.33
+        }
+      ],
+      "dedup_primary": true,
+      "alternate_listings": [],
+      "is_new_listing": false
+    },
+    {
+      "title": "出價談全新竣工｜北區電梯豪墅｜使用坪效大(C)",
+      "address": "台南市北區大興街住宅",
+      "district": "北區",
+      "type": "",
+      "price_twd": null,
+      "building_ping": 54.62,
+      "land_ping": 27.4,
+      "main_ping": 42.49,
+      "age_years": 4.6,
+      "elevator": "刊登稱有電梯，設備現況待看屋",
+      "amenities": {
+        "採買": [
+          "3分鐘內抵達COSTCO和和緯黃昏市場"
+        ],
+        "交通": [],
+        "醫療": [],
+        "公園": []
+      },
+      "source": "永慶",
+      "url": "https://buy.yungching.com.tw/house/7297904",
+      "photo_urls": [
+        "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCvmXC0tDEHrNl3888mf2CU588AjJYIk6hoQuuZJ3vzLfiGPgeIPduiWqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RKluDB4vs3XCba78wTuCNPINc3dOPPQMQruh-Gt23mTzaYgmqa__ngegw_kxkxkdM5Y2LgriectG9txh5JQn0mw&width=1024&height=768"
+      ],
+      "checked_at": "2027-01-02T13:35:55+08:00",
+      "status": "排除",
+      "reasons": [
+        "building_ping不符條件"
+      ],
+      "photo_fingerprints": [
+        {
+          "hash": "ffdb99999084d492",
+          "color": [
+            102,
+            113,
+            127
+          ],
+          "ratio": 0.75
+        }
+      ],
+      "dedup_primary": true,
+      "alternate_listings": [],
+      "is_new_listing": true
+    },
+    {
+      "title": "新市南科「鄉景臻品」輕屋齡採光四房平車電梯華廈",
+      "address": "",
+      "district": "",
+      "type": "",
+      "price_twd": null,
+      "building_ping": 39.12,
+      "land_ping": 10.43,
+      "main_ping": 21.7,
+      "age_years": 3.1,
+      "elevator": "刊登稱有電梯，設備現況待看屋",
+      "amenities": {
+        "採買": [],
+        "交通": [],
+        "醫療": [],
+        "公園": []
+      },
+      "source": "永慶",
+      "url": "https://buy.yungching.com.tw/house/7561141",
+      "photo_urls": [
+        "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCvS9-wTL6VGLkh4SZguaDIb9KYjDJzy_EG1p9MbDFHpxJRl2CNOaq9bqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=1024&height=768"
+      ],
+      "checked_at": "2027-01-02T13:35:56+08:00",
+      "status": "排除",
+      "reasons": [
+        "不在指定四區"
+      ],
+      "photo_fingerprints": [
+        {
+          "hash": "d4dc98b9d3db9d6c",
+          "color": [
+            171,
+            168,
+            168
+          ],
+          "ratio": 1.33
+        }
+      ],
+      "dedup_primary": true,
+      "alternate_listings": [],
+      "is_new_listing": true
+    },
+    {
+      "title": "仁德區■德南國小三房低總價電梯大樓",
+      "address": "",
+      "district": "",
+      "type": "",
+      "price_twd": null,
+      "building_ping": 30.62,
+      "land_ping": 4.02,
+      "main_ping": 20.56,
+      "age_years": 32.6,
+      "elevator": "刊登稱有電梯，設備現況待看屋",
+      "amenities": {
+        "採買": [],
+        "交通": [],
+        "醫療": [],
+        "公園": []
+      },
+      "source": "永慶",
+      "url": "https://buy.yungching.com.tw/house/7618395",
+      "photo_urls": [
+        "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCvV4TUwlQ21hZ51tkFAo2R09m5As6pMLNvGBUsFG94Nxxf-pygc0_rYqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=1024&height=768"
+      ],
+      "checked_at": "2027-01-02T13:35:58+08:00",
+      "status": "排除",
+      "reasons": [
+        "不在指定四區"
+      ],
+      "photo_fingerprints": [
+        {
+          "hash": "25e49c9a9c8c874f",
+          "color": [
+            179,
+            175,
+            170
+          ],
+          "ratio": 1.33
+        }
+      ],
+      "dedup_primary": true,
+      "alternate_listings": [],
+      "is_new_listing": false
+    },
+    {
+      "title": "永康交流道佳順永康超美平面車位雙房電梯大樓",
+      "address": "",
+      "district": "",
+      "type": "",
+      "price_twd": null,
+      "building_ping": 39.72,
+      "land_ping": 6.15,
+      "main_ping": 18.06,
+      "age_years": 4.3,
+      "elevator": "刊登稱有電梯，設備現況待看屋",
+      "amenities": {
+        "採買": [],
+        "交通": [
+          "永康交流道佳順永康超美平面車位雙房電梯大樓 | 佳順永康 |",
+          " 專任委託 永康交流道佳順永康超美平面車位雙房電梯大樓 台南市永康區永安"
+        ],
+        "醫療": [],
+        "公園": []
+      },
+      "source": "永慶",
+      "url": "https://buy.yungching.com.tw/house/7571939",
+      "photo_urls": [
+        "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCtA_PkuUMkWFq57GLmQEizyo5UItRyX0ovktxHJeCGVR-onZSthvbzyqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=1024&height=768"
+      ],
+      "checked_at": "2027-01-02T13:35:59+08:00",
+      "status": "排除",
+      "reasons": [
+        "不在指定四區"
+      ],
+      "photo_fingerprints": [
+        {
+          "hash": "4f6f0a1b1b598e19",
+          "color": [
+            177,
+            176,
+            172
+          ],
+          "ratio": 1.33
+        }
+      ],
+      "dedup_primary": true,
+      "alternate_listings": [],
+      "is_new_listing": false
+    },
+    {
+      "title": "近南科10年屋有電梯12間陽台套房",
+      "address": "",
+      "district": "",
+      "type": "",
+      "price_twd": null,
+      "building_ping": 119.71,
+      "land_ping": 36.49,
+      "main_ping": 107.46,
+      "age_years": 11.1,
+      "elevator": "刊登稱有電梯，設備現況待看屋",
+      "amenities": {
+        "採買": [
+          "日後如市場改變"
+        ],
+        "交通": [],
+        "醫療": [],
+        "公園": []
+      },
+      "source": "永慶",
+      "url": "https://buy.yungching.com.tw/house/7630098",
+      "photo_urls": [
+        "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCvnta83_AtJWM6fozp_AKOzIq-By3XRfz21-8-8eobr-BbMHAluZpaqqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RKluDB4vs3XCba78wTuCNPINc3dOPPQMQruh-Gt23mTzaYgmqa__ngegw_kxkxkdM5Y2LgriectG9txh5JQn0mw&width=1024&height=768"
+      ],
+      "checked_at": "2027-01-02T13:36:01+08:00",
+      "status": "排除",
+      "reasons": [
+        "不在指定四區"
+      ],
+      "photo_fingerprints": [
+        {
+          "hash": "05445414abcce46e",
+          "color": [
+            118,
+            123,
+            123
+          ],
+          "ratio": 0.75
+        }
+      ],
+      "dedup_primary": true,
+      "alternate_listings": [],
+      "is_new_listing": true
+    },
+    {
+      "title": "近南科邊間有電梯間間陽台12間套房",
+      "address": "",
+      "district": "",
+      "type": "",
+      "price_twd": null,
+      "building_ping": 125.32,
+      "land_ping": 38.26,
+      "main_ping": 112.32,
+      "age_years": 11.1,
+      "elevator": "刊登稱有電梯，設備現況待看屋",
+      "amenities": {
+        "採買": [],
+        "交通": [],
+        "醫療": [],
+        "公園": []
+      },
+      "source": "永慶",
+      "url": "https://buy.yungching.com.tw/house/7630118",
+      "photo_urls": [
+        "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCtD3xHAVGi-jLWmL87fSB83GirMbITr2ebEqcFDEicDZqJ1xMRitIraqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=1024&height=768"
+      ],
+      "checked_at": "2027-01-02T13:36:03+08:00",
+      "status": "排除",
+      "reasons": [
+        "不在指定四區"
+      ],
+      "photo_fingerprints": [
+        {
+          "hash": "06393b13d1cd8999",
+          "color": [
+            184,
+            183,
+            178
+          ],
+          "ratio": 1.33
+        }
+      ],
+      "dedup_primary": true,
+      "alternate_listings": [],
+      "is_new_listing": false
+    },
+    {
+      "title": "🎈文成三路地66坪電梯朝南別墅",
+      "address": "台南市北區文成三路住宅",
+      "district": "北區",
+      "type": "",
+      "price_twd": null,
+      "building_ping": 155.59,
+      "land_ping": 66.3,
+      "main_ping": 147.3,
+      "age_years": 24.3,
+      "elevator": "刊登稱有電梯，設備現況待看屋",
+      "amenities": {
+        "採買": [],
+        "交通": [],
+        "醫療": [],
+        "公園": [
+          "鄰近文元國小、公園綠地",
+          "鄰近文元國小、公園綠地及文賢、和緯商圈"
+        ]
+      },
+      "source": "永慶",
+      "url": "https://buy.yungching.com.tw/house/7564274",
+      "photo_urls": [
+        "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCuc4wqVSB7dsrthj6tv4oZ7CZZnAjqPw60zjnGy-SgmsInztPgsr_wYqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RKluDB4vs3XCba78wTuCNPINc3dOPPQMQMQDLL6rbVXv1IwmTkNi-8egw_kxkxkdM5Y2LgriectG9txh5JQn0mw&width=1024&height=768"
+      ],
+      "checked_at": "2027-01-02T13:36:04+08:00",
+      "status": "排除",
+      "reasons": [
+        "age_years不符條件"
+      ],
+      "photo_fingerprints": [
+        {
+          "hash": "b0a33e8c8de7e90c",
+          "color": [
+            111,
+            119,
+            124
+          ],
+          "ratio": 1.33
+        }
+      ],
+      "dedup_primary": true,
+      "alternate_listings": [],
+      "is_new_listing": true
+    },
+    {
+      "title": "巴克禮文化中心｜吾與森電梯採光2+1房｜充電平車",
+      "address": "",
+      "district": "",
+      "type": "",
+      "price_twd": null,
+      "building_ping": 31.36,
+      "land_ping": 9.08,
+      "main_ping": 18.75,
+      "age_years": 2.8,
+      "elevator": "刊登稱有電梯，設備現況待看屋",
+      "amenities": {
+        "採買": [],
+        "交通": [],
+        "醫療": [
+          "成大醫院"
+        ],
+        "公園": [
+          "✅下樓就是巴克禮公園"
+        ]
+      },
+      "source": "永慶",
+      "url": "https://buy.yungching.com.tw/house/7584247",
+      "photo_urls": [
+        "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCuWzidahFnPYiK6MJh24G4t4kU_m9LU3PWur2Gu_tOSN8Q13qCZJ-lKqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=1024&height=768"
+      ],
+      "checked_at": "2027-01-02T13:36:07+08:00",
+      "status": "排除",
+      "reasons": [
+        "不在指定四區"
+      ],
+      "photo_fingerprints": [
+        {
+          "hash": "d8ccd2b2323333dc",
+          "color": [
+            160,
+            158,
+            148
+          ],
+          "ratio": 1.34
+        }
+      ],
+      "dedup_primary": true,
+      "alternate_listings": [],
+      "is_new_listing": false
+    },
+    {
+      "title": "翡翠大郡景觀4房+平車",
+      "address": "",
+      "district": "",
+      "type": "",
+      "price_twd": 8880000,
+      "building_ping": 45.76,
+      "land_ping": 4.48,
+      "main_ping": 24.44,
+      "age_years": 27.4,
+      "elevator": "刊登稱有電梯，設備現況待看屋",
+      "amenities": {
+        "採買": [
+          "近成大、家樂福、中華商圈、市場、學校,機能一級棒,"
+        ],
+        "交通": [],
+        "醫療": [],
+        "公園": []
+      },
+      "source": "5168",
+      "url": "https://buy.houseprice.tw/house/40185346_1501808/",
+      "photo_urls": [
+        "https://image.houseprice.tw/p1-hpimage/MTQ4ODQ1NzRocGltYWdl/5668b09295134c4c_1920x1440.jpg"
+      ],
+      "checked_at": "2027-01-02T13:36:17+08:00",
+      "status": "排除",
+      "reasons": [
+        "不在指定四區"
+      ],
+      "photo_fingerprints": [
+        {
+          "hash": "d3f2764e4e4e9793",
+          "color": [
+            189,
+            175,
+            148
+          ],
+          "ratio": 1.33
+        }
+      ],
+      "dedup_primary": true,
+      "alternate_listings": [],
+      "is_new_listing": false
+    },
+    {
+      "title": "降價‼️安南安豐五街四房孝親車墅｜買房找丁丁",
+      "address": "台南市安南區安豐五街",
+      "district": "安南區",
+      "type": "透天厝",
+      "price_twd": 14800000,
+      "building_ping": 59.9,
+      "land_ping": 20.44,
+      "main_ping": 58.63,
+      "age_years": 19.0,
+      "elevator": "待確認",
+      "amenities": {
+        "採買": [],
+        "交通": [
+          "近北安路、安和路主要幹道"
+        ],
+        "醫療": [],
+        "公園": []
+      },
+      "source": "5168",
+      "url": "https://buy.houseprice.tw/house/38259752_1908049/",
+      "photo_urls": [
+        "https://image.houseprice.tw/p1-hpimage/MTQ5NTM5NzhocGltYWdl/6e567201a0ad49ea_1448x1086.png"
+      ],
+      "checked_at": "2027-01-02T13:36:18+08:00",
+      "status": "排除",
+      "reasons": [
+        "building_ping不符條件"
+      ],
+      "photo_fingerprints": [
+        {
+          "hash": "1e2620313786070f",
+          "color": [
+            179,
+            169,
+            158
+          ],
+          "ratio": 1.33
+        }
+      ],
+      "dedup_primary": true,
+      "alternate_listings": [],
+      "is_new_listing": false
+    },
+    {
+      "title": "出價就談│近永康車站│次頂樓三房│一樓平面車位",
+      "address": "",
+      "district": "",
+      "type": "",
+      "price_twd": 7500000,
+      "building_ping": 36.08,
+      "land_ping": 4.72,
+      "main_ping": 22.88,
+      "age_years": 26.0,
+      "elevator": "刊登稱有電梯，設備現況待看屋",
+      "amenities": {
+        "採買": [],
+        "交通": [
+          "出價就談│近永康車站│次頂樓三房│一樓平面車位",
+          "他 -- 坪 土地 4.72 坪 出價就談│近永康車站│次頂樓三房│一樓平面車位 750 萬"
+        ],
+        "醫療": [],
+        "公園": []
+      },
+      "source": "5168",
+      "url": "https://buy.houseprice.tw/house/32534758_1925660/",
+      "photo_urls": [
+        "https://image.houseprice.tw/p1-hpimage/MTIzNTU3ODFocGltYWdl/5e77c4e0bdb14ae2_1920x1440.jpg"
+      ],
+      "checked_at": "2027-01-02T13:36:19+08:00",
+      "status": "排除",
+      "reasons": [
+        "不在指定四區"
+      ],
+      "photo_fingerprints": [
+        {
+          "hash": "4cede36786c61323",
+          "color": [
+            190,
+            179,
+            164
+          ],
+          "ratio": 1.33
+        }
+      ],
+      "dedup_primary": true,
+      "alternate_listings": [],
+      "is_new_listing": true
+    },
+    {
+      "title": "出價就談‼️太子龍大空間四房平車｜買房找丁丁",
+      "address": "台南市北區臨安路二段",
+      "district": "北區",
+      "type": "",
+      "price_twd": 15980000,
+      "building_ping": 61.33,
+      "land_ping": 5.17,
+      "main_ping": 33.89,
+      "age_years": 26.0,
+      "elevator": "刊登稱有電梯，設備現況待看屋",
+      "amenities": {
+        "採買": [
+          "鄰近台南火車站、成大、大全聯"
+        ],
+        "交通": [
+          "鄰近台南火車站、成大、大全聯"
+        ],
+        "醫療": [],
+        "公園": []
+      },
+      "source": "5168",
+      "url": "https://buy.houseprice.tw/house/37123804_1908049/",
+      "photo_urls": [
+        "https://image.houseprice.tw/p1-hpimage/MTQ5NTM3OTNocGltYWdl/9e260d13a9ce4abd_1448x1086.png"
+      ],
+      "checked_at": "2027-01-02T13:36:19+08:00",
+      "status": "排除",
+      "reasons": [
+        "building_ping不符條件"
+      ],
+      "photo_fingerprints": [
+        {
+          "hash": "9294edad96933b1f",
+          "color": [
+            184,
+            170,
+            158
+          ],
+          "ratio": 1.33
+        }
+      ],
+      "dedup_primary": true,
+      "alternate_listings": [],
+      "is_new_listing": false
+    },
+    {
+      "title": "東區副都心⭐富立真邦花園三房平車｜買房找丁丁",
+      "address": "",
+      "district": "",
+      "type": "",
+      "price_twd": 31600000,
+      "building_ping": 68.42,
+      "land_ping": 11.77,
+      "main_ping": 33.15,
+      "age_years": 8.0,
+      "elevator": "刊登稱有電梯，設備現況待看屋",
+      "amenities": {
+        "採買": [],
+        "交通": [],
+        "醫療": [],
+        "公園": []
+      },
+      "source": "5168",
+      "url": "https://buy.houseprice.tw/house/34961809_1908049/",
+      "photo_urls": [
+        "https://image.houseprice.tw/p1-hpimage/MTUwMTAyMjdocGltYWdl/1c5c348b73884b9d_1448x1086.png"
+      ],
+      "checked_at": "2027-01-02T13:36:20+08:00",
+      "status": "排除",
+      "reasons": [
+        "不在指定四區"
+      ],
+      "photo_fingerprints": [
+        {
+          "hash": "c57f371f39519b3f",
+          "color": [
+            163,
+            149,
+            128
+          ],
+          "ratio": 1.33
+        }
+      ],
+      "dedup_primary": true,
+      "alternate_listings": [],
+      "is_new_listing": false
+    },
+    {
+      "title": "降價‼️鄭仔寮遠雄北府苑質感三房平車｜買房找丁丁",
+      "address": "台南市北區文成一路",
+      "district": "北區",
+      "type": "",
+      "price_twd": 18980000,
+      "building_ping": 42.49,
+      "land_ping": 7.77,
+      "main_ping": 21.77,
+      "age_years": 3.5,
+      "elevator": "刊登稱有電梯，設備現況待看屋",
+      "amenities": {
+        "採買": [],
+        "交通": [],
+        "醫療": [],
+        "公園": [
+          "周邊還有3座公園"
+        ]
+      },
+      "source": "5168",
+      "url": "https://buy.houseprice.tw/house/38547556_1908049/",
+      "photo_urls": [
+        "https://image.houseprice.tw/p1-hpimage/MTQ5NTQ1NTJocGltYWdl/646f19ea3aa84b9c_1448x1086.png"
+      ],
+      "checked_at": "2027-01-02T13:36:21+08:00",
+      "status": "排除",
+      "reasons": [
+        "building_ping不符條件"
+      ],
+      "photo_fingerprints": [
+        {
+          "hash": "4c4d85a9b98d0f0b",
+          "color": [
+            166,
+            159,
+            147
+          ],
+          "ratio": 1.33
+        }
+      ],
+      "dedup_primary": true,
+      "alternate_listings": [],
+      "is_new_listing": false
+    },
+    {
+      "title": "永康東橋三發匯世界閃亮兩房平車｜買房找丁丁",
+      "address": "",
+      "district": "",
+      "type": "",
+      "price_twd": 11900000,
+      "building_ping": 31.52,
+      "land_ping": 5.77,
+      "main_ping": 15.03,
+      "age_years": 8.0,
+      "elevator": "刊登稱有電梯，設備現況待看屋",
+      "amenities": {
+        "採買": [],
+        "交通": [],
+        "醫療": [],
+        "公園": []
+      },
+      "source": "5168",
+      "url": "https://buy.houseprice.tw/house/38372271_1908049/",
+      "photo_urls": [
+        "https://image.houseprice.tw/p1-hpimage/MTQ5NTQyNzNocGltYWdl/aab5d680685b4f93_1448x1086.png"
+      ],
+      "checked_at": "2027-01-02T13:36:22+08:00",
+      "status": "排除",
+      "reasons": [
+        "不在指定四區"
+      ],
+      "photo_fingerprints": [
+        {
+          "hash": "c8211193971b8383",
+          "color": [
+            159,
+            162,
+            160
+          ],
+          "ratio": 1.33
+        }
+      ],
+      "dedup_primary": true,
+      "alternate_listings": [],
+      "is_new_listing": false
+    },
+    {
+      "title": "鄭仔寮⭐遠雄新源邸1＋1公園景觀宅｜買房找丁丁",
+      "address": "台南市北區海安路三段",
+      "district": "北區",
+      "type": "",
+      "price_twd": 11280000,
+      "building_ping": 28.95,
+      "land_ping": 3.37,
+      "main_ping": 17.92,
+      "age_years": 6.0,
+      "elevator": "刊登稱有電梯，設備現況待看屋",
+      "amenities": {
+        "採買": [
+          "周邊有全聯、傳統市場及大型商場"
+        ],
+        "交通": [],
+        "醫療": [],
+        "公園": [
+          "鄭仔寮⭐遠雄新源邸1＋1公園景觀宅｜買房找丁丁",
+          " 坪 土地 3.37 坪 鄭仔寮⭐遠雄新源邸1＋1公園景觀宅｜買房找丁丁 1,128 萬 >台南市北區海"
+        ]
+      },
+      "source": "5168",
+      "url": "https://buy.houseprice.tw/house/37121868_1908049/",
+      "photo_urls": [
+        "https://image.houseprice.tw/p1-hpimage/MTUwMDE3OThocGltYWdl/0e808ac8cae745ba_1448x1086.png"
+      ],
+      "checked_at": "2027-01-02T13:36:23+08:00",
+      "status": "排除",
+      "reasons": [
+        "building_ping不符條件"
+      ],
+      "photo_fingerprints": [
+        {
+          "hash": "6169c8c39397c31f",
+          "color": [
+            175,
+            164,
+            149
+          ],
+          "ratio": 1.33
+        }
+      ],
+      "dedup_primary": true,
+      "alternate_listings": [],
+      "is_new_listing": false
+    },
+    {
+      "title": "專台南小魏！大灣商圈/免千萬5米7面寬透天/乙工地",
+      "address": "",
+      "district": "",
+      "type": "透天厝",
+      "price_twd": 9880000,
+      "building_ping": 47.24,
+      "land_ping": 25.72,
+      "main_ping": 41.86,
+      "age_years": 33.3,
+      "elevator": "待確認",
+      "amenities": {
+        "採買": [],
+        "交通": [
+          "🚗 鄰近大灣交流道"
+        ],
+        "醫療": [],
+        "公園": []
+      },
+      "source": "5168",
+      "url": "https://buy.houseprice.tw/house/37513732_1662188/",
+      "photo_urls": [
+        "https://image.houseprice.tw/p1-hpimage/MTI3MTQ3NTNocGltYWdl/9bbf9389eb064756_1448x1086.png"
+      ],
+      "checked_at": "2027-01-02T13:36:24+08:00",
+      "status": "排除",
+      "reasons": [
+        "不在指定四區"
+      ],
+      "photo_fingerprints": [
+        {
+          "hash": "944ecb336312c0d3",
+          "color": [
+            144,
+            135,
+            129
+          ],
+          "ratio": 1.33
+        }
+      ],
+      "dedup_primary": true,
+      "alternate_listings": [],
+      "is_new_listing": false
+    },
+    {
+      "title": "台南小魏🔥永康鹽行｜近南科｜輕屋齡大面寬雙車透天",
+      "address": "",
+      "district": "",
+      "type": "透天厝",
+      "price_twd": 19800000,
+      "building_ping": 51.8,
+      "land_ping": 21.96,
+      "main_ping": 50.02,
+      "age_years": 7.1,
+      "elevator": "待確認",
+      "amenities": {
+        "採買": [
+          "家樂福、愛買及各式美食"
+        ],
+        "交通": [
+          "🛣️ 近永康交流道"
+        ],
+        "醫療": [
+          "🏥 鄰近奇美醫院、台南應用科技大學"
+        ],
+        "公園": []
+      },
+      "source": "5168",
+      "url": "https://buy.houseprice.tw/house/32408874_1662188/",
+      "photo_urls": [
+        "https://image.houseprice.tw/p1-hpimage/MTUwMDk3NjJocGltYWdl/2572e04d0377449d_1200x896.jpg"
+      ],
+      "checked_at": "2027-01-02T13:36:25+08:00",
+      "status": "排除",
+      "reasons": [
+        "不在指定四區"
+      ],
+      "photo_fingerprints": [
+        {
+          "hash": "e6c46871712a0741",
+          "color": [
+            137,
+            135,
+            138
+          ],
+          "ratio": 1.34
+        }
+      ],
+      "dedup_primary": true,
+      "alternate_listings": [],
+      "is_new_listing": false
+    },
+    {
+      "title": "專台南小魏🔥出價談｜安南大空間正樓中樓四房平車",
+      "address": "台南市安南區惠安街",
+      "district": "安南區",
+      "type": "",
+      "price_twd": 9880000,
+      "building_ping": 52.02,
+      "land_ping": 13.24,
+      "main_ping": 31.52,
+      "age_years": 32.3,
+      "elevator": "刊登稱有電梯，設備現況待看屋",
+      "amenities": {
+        "採買": [],
+        "交通": [],
+        "醫療": [
+          "🏥 經溪頂寮橋可前往奇美醫院"
+        ],
+        "公園": []
+      },
+      "source": "5168",
+      "url": "https://buy.houseprice.tw/house/37391170_1662188/",
+      "photo_urls": [
+        "https://image.houseprice.tw/p1-hpimage/MTQyOTg5NDJocGltYWdl/79a8bd40ab514aea_1920x1440.jpg"
+      ],
+      "checked_at": "2027-01-02T13:36:26+08:00",
+      "status": "排除",
+      "reasons": [
+        "building_ping不符條件"
+      ],
+      "photo_fingerprints": [
+        {
+          "hash": "eb7234272330191d",
+          "color": [
+            140,
+            118,
+            92
+          ],
+          "ratio": 1.33
+        }
+      ],
+      "dedup_primary": true,
+      "alternate_listings": [],
+      "is_new_listing": false
+    },
+    {
+      "title": "專-台南小魏🔥出價談｜三發夢世代全新可改兩房平車",
+      "address": "",
+      "district": "",
+      "type": "",
+      "price_twd": 11680000,
+      "building_ping": 31.76,
+      "land_ping": 5.05,
+      "main_ping": 14.29,
+      "age_years": 2.6,
+      "elevator": "待確認",
+      "amenities": {
+        "採買": [],
+        "交通": [
+          "🚗 鄰近大灣交流道及未來捷運藍線"
+        ],
+        "醫療": [],
+        "公園": [
+          "🛍️ 近平實公園、南紡購物中心"
+        ]
+      },
+      "source": "5168",
+      "url": "https://buy.houseprice.tw/house/37342506_1662188/",
+      "photo_urls": [
+        "https://image.houseprice.tw/p1-hpimage/MTQ2Mzc4NTZocGltYWdl/cd8f1d527d744819_1385x1039.jpg"
+      ],
+      "checked_at": "2027-01-02T13:36:27+08:00",
+      "status": "排除",
+      "reasons": [
+        "不在指定四區"
+      ],
+      "photo_fingerprints": [
+        {
+          "hash": "c6dc1e5e0ece8a0e",
+          "color": [
+            229,
+            225,
+            217
+          ],
+          "ratio": 1.33
+        }
+      ],
+      "dedup_primary": true,
+      "alternate_listings": [],
+      "is_new_listing": false
+    },
+    {
+      "title": "台南小魏🔥出價談｜永康8米活巷前後雙車｜需整理",
+      "address": "",
+      "district": "",
+      "type": "透天厝",
+      "price_twd": 11800000,
+      "building_ping": 61.97,
+      "land_ping": 21.18,
+      "main_ping": 48.84,
+      "age_years": 32.6,
+      "elevator": "待確認",
+      "amenities": {
+        "採買": [
+          "周邊有全聯、永大夜市及各式餐飲"
+        ],
+        "交通": [],
+        "醫療": [],
+        "公園": [
+          "32.6 年 房屋照片 特色描寫 📍 鄰近探索教育公園"
+        ]
+      },
+      "source": "5168",
+      "url": "https://buy.houseprice.tw/house/37342528_1662188/",
+      "photo_urls": [
+        "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCvgjWPSL9J9HAwx_Wd3TBXjtu3JKoPT4FV1QrWApBi5FsRfHfI7BYtkqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rs3QB1qzhlP20dQWbTXPeiPJpfT6ht43JBkfHZIEYYrhnkoH-bgreuyG3bH_0n8M4u4ncJw8Wjg6jbJ7CWKSNRJAlhmlNw-JqAXdLVNcPRYYeRdAVcK1EUebtA6t4KrpHTw2vMAzJ0suiXctQpwafdJ&width=1024&height=768"
+      ],
+      "checked_at": "2027-01-02T13:36:27+08:00",
+      "status": "排除",
+      "reasons": [
+        "不在指定四區"
+      ],
+      "photo_fingerprints": [
+        {
+          "hash": "164e4d8e4e274f4e",
+          "color": [
+            144,
+            146,
+            143
+          ],
+          "ratio": 1.33
+        }
+      ],
+      "dedup_primary": true,
+      "alternate_listings": [],
+      "is_new_listing": false
+    },
+    {
+      "title": "東區近南紡｜全新未住質感裝潢雙車墅｜買房找丁丁",
+      "address": "",
+      "district": "",
+      "type": "透天厝",
+      "price_twd": 35800000,
+      "building_ping": 72.04,
+      "land_ping": 26.32,
+      "main_ping": 66.04,
+      "age_years": 0.8,
+      "elevator": "待確認",
+      "amenities": {
+        "採買": [
+          "平日到家樂福補貨",
+          "從台南第二家好市多、鐵路地下化綠園道到捷運藍線"
+        ],
+        "交通": [
+          "經東門路可往仁德交流道"
+        ],
+        "醫療": [],
+        "公園": []
+      },
+      "source": "5168",
+      "url": "https://buy.houseprice.tw/house/40192991_1908049/",
+      "photo_urls": [
+        "https://image.houseprice.tw/p1-hpimage/MTQ5NTQ4ODRocGltYWdl/aafbdda812244f5d_1448x1086.png"
+      ],
+      "checked_at": "2027-01-02T13:36:28+08:00",
+      "status": "排除",
+      "reasons": [
+        "不在指定四區"
+      ],
+      "photo_fingerprints": [
+        {
+          "hash": "cb5e7a3b1b0d8f4f",
+          "color": [
+            183,
+            168,
+            151
+          ],
+          "ratio": 1.33
+        }
+      ],
+      "dedup_primary": true,
+      "alternate_listings": [],
+      "is_new_listing": false
+    },
+    {
+      "title": "預售-平轉南科首購｜叁拾睦｜次頂樓2房2衛+車位",
+      "address": "",
+      "district": "",
+      "type": "",
+      "price_twd": 8880000,
+      "building_ping": 23.15,
+      "land_ping": 6.13,
+      "main_ping": 14.83,
+      "age_years": null,
+      "elevator": "待確認",
+      "amenities": {
+        "採買": [
+          "約5分鐘車程可達新市公有市場、全聯及中正路商圈"
+        ],
+        "交通": [
+          "約6分鐘車程可達新市火車站"
+        ],
+        "醫療": [],
+        "公園": [
+          "約3分鐘車程可達新市生態休閒公園"
+        ]
+      },
+      "source": "5168",
+      "url": "https://buy.houseprice.tw/house/40171585_1662188/",
+      "photo_urls": [
+        "https://image.houseprice.tw/p1-hpimage/MTQ4NjM1NzFocGltYWdl/b1ecb014d9be4b9e_1448x1086.jpg"
+      ],
+      "checked_at": "2027-01-02T13:36:29+08:00",
+      "status": "排除",
+      "reasons": [
+        "不在指定四區"
+      ],
+      "photo_fingerprints": [
+        {
+          "hash": "2f63717870707963",
+          "color": [
+            137,
+            147,
+            156
+          ],
+          "ratio": 1.33
+        }
+      ],
+      "dedup_primary": true,
+      "alternate_listings": [],
+      "is_new_listing": false
+    },
+    {
+      "title": "台南小魏🔥正東區只有一間︱全新筏式獨棟雙車墅",
+      "address": "",
+      "district": "",
+      "type": "透天厝",
+      "price_twd": 35800000,
+      "building_ping": 72.04,
+      "land_ping": 26.32,
+      "main_ping": 66.04,
+      "age_years": 0.9,
+      "elevator": "待確認",
+      "amenities": {
+        "採買": [
+          "平日到家樂福補貨",
+          "台南第二家好市多、鐵路地下化綠園道及捷運藍線等發展值得關注"
+        ],
+        "交通": [
+          "經東門路可往仁德交流道"
+        ],
+        "醫療": [],
+        "公園": []
+      },
+      "source": "5168",
+      "url": "https://buy.houseprice.tw/house/39967205_1662188/",
+      "photo_urls": [
+        "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCsx1FYIFffVDiERr4NiHnwz8jMzO2uj49yiAXpRU_NI-wGy-rUksgukqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rs3QB1qzhlP20dQWbTXPeiPJpfT6ht43JBkfHZIEYYrhnkoH-bgreuyG3bH_0n8M4u4ncJw8Wjg6jbJ7CWKSNRJAlhmlNw-JqAXdLVNcPRYYeRdAVcK1EUebtA6t4KrpHTw2vMAzJ0suiXctQpwafdJ&width=1024&height=768"
+      ],
+      "checked_at": "2027-01-02T13:36:30+08:00",
+      "status": "排除",
+      "reasons": [
+        "不在指定四區"
+      ],
+      "photo_fingerprints": [
+        {
+          "hash": "848e697171698c9e",
+          "color": [
+            180,
+            174,
+            169
+          ],
+          "ratio": 1.33
+        }
+      ],
+      "dedup_primary": true,
+      "alternate_listings": [],
+      "is_new_listing": false
+    },
+    {
+      "title": "安南大面寬孝親傳統車墅",
+      "address": "台南市安南區安和路一段",
+      "district": "安南區",
+      "type": "別墅",
+      "price_twd": 11800000,
+      "building_ping": 29.96,
+      "land_ping": 28.77,
+      "main_ping": 29.96,
+      "age_years": 47.0,
+      "elevator": "待確認",
+      "amenities": {
+        "採買": [],
+        "交通": [],
+        "醫療": [],
+        "公園": []
+      },
+      "source": "5168",
+      "url": "https://buy.houseprice.tw/house/39927407_1049004/",
+      "photo_urls": [
+        "https://image.houseprice.tw/p1-hpimage/MTQ2NzQxODZocGltYWdl/ce83877848ed4146_1448x1086.png"
+      ],
+      "checked_at": "2027-01-02T13:36:31+08:00",
+      "status": "排除",
+      "reasons": [
+        "building_ping不符條件"
+      ],
+      "photo_fingerprints": [
+        {
+          "hash": "1c10406969783136",
+          "color": [
+            209,
+            181,
+            170
+          ],
+          "ratio": 1.33
+        }
+      ],
+      "dedup_primary": true,
+      "alternate_listings": [],
+      "is_new_listing": true
+    },
+    {
+      "title": "專)台南小魏🔥永康復華朝南邊間｜自有花園雙車墅",
+      "address": "",
+      "district": "",
+      "type": "透天厝",
+      "price_twd": 15880000,
+      "building_ping": 62.01,
+      "land_ping": 31.29,
+      "main_ping": 58.41,
+      "age_years": 33.1,
+      "elevator": "待確認",
+      "amenities": {
+        "採買": [],
+        "交通": [],
+        "醫療": [],
+        "公園": []
+      },
+      "source": "5168",
+      "url": "https://buy.houseprice.tw/house/39673340_1662188/",
+      "photo_urls": [
+        "https://image.houseprice.tw/p1-hpimage/MTQ0NDk2MDBocGltYWdl/2d1d866955c74492_1448x1086.jpg"
+      ],
+      "checked_at": "2027-01-02T13:36:31+08:00",
+      "status": "排除",
+      "reasons": [
+        "不在指定四區"
+      ],
+      "photo_fingerprints": [
+        {
+          "hash": "18779289e94896c5",
+          "color": [
+            183,
+            176,
+            170
+          ],
+          "ratio": 1.33
+        }
+      ],
+      "dedup_primary": true,
+      "alternate_listings": [],
+      "is_new_listing": true
+    },
+    {
+      "title": "${title}",
+      "address": "",
+      "district": "",
+      "type": "",
+      "price_twd": null,
+      "building_ping": null,
+      "land_ping": null,
+      "main_ping": null,
+      "age_years": null,
+      "elevator": "待確認",
+      "amenities": {
+        "採買": [],
+        "交通": [
           " 交通 學校 購物 餐飲 醫院 公園 銀行 捷運 公車 國小 國中 幼兒園 醫院 藥店 此區域暫無信息 "
         ],
         "醫療": [
@@ -279,27 +1855,186 @@
           "</iframe> 周邊 交通 學校 購物 餐飲 醫院 公園 銀行 捷運 公車 國小 國中 幼兒園 醫院"
         ],
         "公園": [
-          "value} 生活機能 近便利商店 近百貨公司 近公園綠地 近 學校 近醫療機構 附近交通 松江南京捷運",
+          "item.value} 生活機能 近便 利商店 近公園 綠地 近學校 行業資質 所屬公司： 台灣房屋-先",
           " 地圖&街景 地圖 交通 學校 購物 餐飲 醫院 公園 銀行 <iframe id=\"detail-ma"
         ]
       },
       "source": "591",
-      "url": "https://sale.591.com.tw/home/house/detail/2/21400553.html",
+      "url": "https://sale.591.com.tw/home/house/detail/2/20952099.html",
       "photo_urls": [
-        "https://img2.591.com.tw/house/2026/06/10/178108305685684400.jpg!1000x.water2.jpg"
+        "https://img2.591.com.tw/house/2026/10/20/179248143017830909.jpg!1000x.water2.jpg"
       ],
-      "checked_at": "2026-12-29T08:20:32+08:00",
+      "checked_at": "2027-01-02T13:36:39+08:00",
       "status": "排除",
       "reasons": [
         "不在指定四區"
       ],
       "photo_fingerprints": [
         {
-          "hash": "397834353535ea72",
+          "hash": "8cf8d0989cfc1c4e",
           "color": [
-            202,
-            171,
-            154
+            150,
+            144,
+            132
+          ],
+          "ratio": 1.33
+        }
+      ],
+      "dedup_primary": true,
+      "alternate_listings": [],
+      "is_new_listing": true
+    },
+    {
+      "title": "${title}",
+      "address": "",
+      "district": "",
+      "type": "",
+      "price_twd": null,
+      "building_ping": null,
+      "land_ping": null,
+      "main_ping": null,
+      "age_years": null,
+      "elevator": "刊登稱有電梯，設備現況待看屋",
+      "amenities": {
+        "採買": [
+          "value} 生 活 機能 近 便利商店 近傳 統市場 近公園綠地 近 學 校 附近交通 大業路公車站 "
+        ],
+        "交通": [
+          " 統市場 近公園綠地 近 學 校 附近交通 大業路公車站 北投捷運站 行業資質 所屬公司： 住商不動產-",
+          " 交通 學校 購物 餐飲 醫院 公園 銀行 捷運 公車 國小 國中 幼兒園 醫院 藥店 此區域暫無信息 "
+        ],
+        "醫療": [
+          "的新房 地圖&街景 地圖 交通 學校 購物 餐飲 醫院 公園 銀行 <iframe id=\"detail",
+          "</iframe> 周邊 交通 學校 購物 餐飲 醫院 公園 銀行 捷運 公車 國小 國中 幼兒園 醫院"
+        ],
+        "公園": [
+          "e} 生 活 機能 近 便利商店 近傳 統市場 近公園綠地 近 學 校 附近交通 大業路公車站 北投捷運",
+          " 地圖&街景 地圖 交通 學校 購物 餐飲 醫院 公園 銀行 <iframe id=\"detail-ma"
+        ]
+      },
+      "source": "591",
+      "url": "https://sale.591.com.tw/home/house/detail/2/21316373.html",
+      "photo_urls": [
+        "https://img2.591.com.tw/house/2026/11/28/179583313164119603.png!1000x.water2.png"
+      ],
+      "checked_at": "2027-01-02T13:36:42+08:00",
+      "status": "排除",
+      "reasons": [
+        "不在指定四區"
+      ],
+      "photo_fingerprints": [
+        {
+          "hash": "dcd698981c1492eb",
+          "color": [
+            107,
+            119,
+            129
+          ],
+          "ratio": 1.41
+        }
+      ],
+      "dedup_primary": true,
+      "alternate_listings": [],
+      "is_new_listing": true
+    },
+    {
+      "title": "${title}",
+      "address": "",
+      "district": "",
+      "type": "",
+      "price_twd": null,
+      "building_ping": null,
+      "land_ping": null,
+      "main_ping": null,
+      "age_years": null,
+      "elevator": "刊登稱有電梯，設備現況待看屋",
+      "amenities": {
+        "採買": [
+          "m.value} 生 活機能 近便 利商店 近傳統市場 近百貨公司 近公 園綠地 近 夜 市 附近交通 ",
+          "👍一層一戶 出電梯就到家 隱密性極高㊙️ 👍近雙連市場 採買方便 👍晶華酒店 新光三越 誠品南西商圈 中"
+        ],
+        "交通": [
+          " 交通 學校 購物 餐飲 醫院 公園 銀行 捷運 公車 國小 國中 幼兒園 醫院 藥店 此區域暫無信息 "
+        ],
+        "醫療": [
+          "的新房 地圖&街景 地圖 交通 學校 購物 餐飲 醫院 公園 銀行 <iframe id=\"detail",
+          "</iframe> 周邊 交通 學校 購物 餐飲 醫院 公園 銀行 捷運 公車 國小 國中 幼兒園 醫院"
+        ],
+        "公園": [
+          " 地圖&街景 地圖 交通 學校 購物 餐飲 醫院 公園 銀行 <iframe id=\"detail-ma",
+          "frame> 周邊 交通 學校 購物 餐飲 醫院 公園 銀行 捷運 公車 國小 國中 幼兒園 醫院 藥店"
+        ]
+      },
+      "source": "591",
+      "url": "https://sale.591.com.tw/home/house/detail/2/21042252.html",
+      "photo_urls": [
+        "https://img2.591.com.tw/house/2026/10/08/179145850522055800.jpg!1000x.water2.jpg"
+      ],
+      "checked_at": "2027-01-02T13:36:44+08:00",
+      "status": "排除",
+      "reasons": [
+        "不在指定四區"
+      ],
+      "photo_fingerprints": [
+        {
+          "hash": "c3c6c646cc8e8f69",
+          "color": [
+            140,
+            129,
+            118
+          ],
+          "ratio": 1.78
+        }
+      ],
+      "dedup_primary": true,
+      "alternate_listings": [],
+      "is_new_listing": true
+    },
+    {
+      "title": "${title}",
+      "address": "",
+      "district": "",
+      "type": "",
+      "price_twd": null,
+      "building_ping": null,
+      "land_ping": null,
+      "main_ping": null,
+      "age_years": null,
+      "elevator": "刊登稱有電梯，設備現況待看屋",
+      "amenities": {
+        "採買": [
+          ".value} 生 活機能 近便利 商店 近傳 統市場 近百貨公司 近公園綠地 近學校 近醫療機構 近夜",
+          "快速看清關鍵、做出正確判斷」的工作方式、進入房地產市場後"
+        ],
+        "交通": [
+          " 交通 學校 購物 餐飲 醫院 公園 銀行 捷運 公車 國小 國中 幼兒園 醫院 藥店 此區域暫無信息 "
+        ],
+        "醫療": [
+          "的新房 地圖&街景 地圖 交通 學校 購物 餐飲 醫院 公園 銀行 <iframe id=\"detail",
+          "</iframe> 周邊 交通 學校 購物 餐飲 醫院 公園 銀行 捷運 公車 國小 國中 幼兒園 醫院"
+        ],
+        "公園": [
+          "活機能 近便利 商店 近傳 統市場 近百貨公司 近公園綠地 近學校 近醫療機構 近夜市 附近交通 信義安",
+          " 地圖&街景 地圖 交通 學校 購物 餐飲 醫院 公園 銀行 <iframe id=\"detail-ma"
+        ]
+      },
+      "source": "591",
+      "url": "https://sale.591.com.tw/home/house/detail/2/21421805.html",
+      "photo_urls": [
+        "https://img2.591.com.tw/house/2026/12/13/179717759647465904.jpg!1000x.water2.jpg"
+      ],
+      "checked_at": "2027-01-02T13:36:45+08:00",
+      "status": "排除",
+      "reasons": [
+        "不在指定四區"
+      ],
+      "photo_fingerprints": [
+        {
+          "hash": "f3726467676761d5",
+          "color": [
+            147,
+            146,
+            141
           ],
           "ratio": 1.33
         }
@@ -312,18 +2047,18 @@
   "reviewed": [
     {
       "title": "宗大湖美霞觀｜西賢一街角窗電梯雙車別墅（優先候選）",
-      "reviewed_at": "2026-12-27",
+      "reviewed_at": "2027-01-01",
       "expires_at": "2027-01-03T23:59:59+08:00",
       "address": "台南市中西區西賢一街（門牌未公開核實）",
       "price_twd": 43880000,
       "building_ping": 106.34,
       "land_ping": 45.02,
-      "age_years": 15.1,
+      "age_years": 15.2,
       "shopping": "住商其他同社區刊登提和緯黃昏市場；實際距離未核對",
       "transport": "確切門牌與Google開車距離未核實",
       "medical": "醫院名稱及距離未核實",
       "park": "永慶刊登提西賢公園；實際步行距離未核實",
-      "notes": "住商GS162109及社區列表、永慶區域列表交叉可見開價4,388萬，原刊4,880萬，差492萬（10.08%），實際調價日未確認。主建物104.69坪；刊登稱一樓有孝親房、並排雙車。GS162109四樓5房2廳5衛，FS231487五樓，疑似同戶而非兩戶；仍需核對門牌、登記格局、法定用途、在售與電梯現況。首次補查，不代表剛上市。",
+      "notes": "住商GS162109及社區列表、永慶區域列表交叉可見開價4,388萬，原刊4,880萬，差492萬（10.08%），實際調價日未確認。主建物104.69坪；刊登稱一樓有孝親房、並排雙車。GS162109四樓5房2廳5衛，FS231487五樓，疑似同戶而非兩戶；仍需核對門牌、登記格局、法定用途、在售與電梯現況。首次補查，不代表剛上市。 2027/1/1補核：GS162109當日頁及住商社區列表均可見4,388萬、106.34/45.02坪、15.2年；FS231487直接頁快照5日前亦同價，社區當日列表仍有其刊登。GS為4樓5房2廳5衛，FS為5樓4房3廳5衛、登記用途住宅及停車空間、刊登路寬約8米；朝向及樓層有差異，仍只列一筆疑似同戶候選。永慶區域頁快照較舊，不能作今日在售證明。未取得仲介確認，未確認實際降價日。",
       "url": "https://www.hbhousing.com.tw/detail?sn=GS162109",
       "source": "住商",
       "type": "透天別墅（刊登）",
@@ -336,14 +2071,11 @@
       "photo_fingerprints": [],
       "dedup_primary": true,
       "alternate_listings": [],
-      "is_new_listing": true,
-      "listing_changes": [
-        "首次收錄（不等於剛上市）"
-      ]
+      "is_new_listing": false
     },
     {
       "title": "海佃路三段電梯店住（混合用途，非純住宅推薦）",
-      "reviewed_at": "2026-12-27",
+      "reviewed_at": "2027-01-01",
       "expires_at": "2027-01-03T23:59:59+08:00",
       "address": "台南市安南區海佃路三段（門牌未核實）",
       "price_twd": 39880000,
@@ -354,7 +2086,7 @@
       "transport": "確切Google開車距離未核實",
       "medical": "刊登生活圈提奇美醫院；距離未核實",
       "park": "刊登生活圈提台江文化中心；距離未核實",
-      "notes": "信義0455VK及永慶7358786開價3,988萬；來源歷史價及不同平台目前開價不同，疑似同戶，不能當作兩戶或認定今日降價。信義標示謄本住宅、辦公室；主建物88.79坪、主加陽台97.47坪，總建坪108.22含6.35坪屋頂突出物及4.40坪騎樓，另有加蓋1房1廳。永慶廣告明示電梯店住辦。非純住宅嚴格符合項，需確認登記、加蓋、車位、在售與電梯現況。",
+      "notes": "信義0455VK及永慶7358786開價3,988萬；來源歷史價及不同平台目前開價不同，疑似同戶，不能當作兩戶或認定今日降價。信義標示謄本住宅、辦公室；主建物88.79坪、主加陽台97.47坪，總建坪108.22含6.35坪屋頂突出物及4.40坪騎樓，另有加蓋1房1廳。永慶廣告明示電梯店住辦。非純住宅嚴格符合項，需確認登記、加蓋、車位、在售與電梯現況。 2027/1/1補核：信義及永慶當日頁皆開價3,988萬、108.22/49.96坪；信義歷史標示4,980萬，永慶4,580萬，兩者不是今日新降價證據。信義7.2年、主建88.79坪＋陽台8.68坪＝97.47坪；永慶7.3年、主建99.54坪＋陽台8.68坪＝108.22坪，面積歸分類別與格局不一致，須以謄本為準，仍不列純住宅嚴格符合。",
       "url": "https://www.sinyi.com.tw/buy/house/0455VK",
       "source": "信義／永慶",
       "type": "店住／住辦",
@@ -367,10 +2099,7 @@
       "photo_fingerprints": [],
       "dedup_primary": true,
       "alternate_listings": [],
-      "is_new_listing": true,
-      "listing_changes": [
-        "首次收錄（不等於剛上市）"
-      ]
+      "is_new_listing": false
     }
   ],
   "photo_dedup": {
@@ -380,18 +2109,18 @@
     "photo_records": [
       {
         "title": "宗大湖美霞觀｜西賢一街角窗電梯雙車別墅（優先候選）",
-        "reviewed_at": "2026-12-27",
+        "reviewed_at": "2027-01-01",
         "expires_at": "2027-01-03T23:59:59+08:00",
         "address": "台南市中西區西賢一街（門牌未公開核實）",
         "price_twd": 43880000,
         "building_ping": 106.34,
         "land_ping": 45.02,
-        "age_years": 15.1,
+        "age_years": 15.2,
         "shopping": "住商其他同社區刊登提和緯黃昏市場；實際距離未核對",
         "transport": "確切門牌與Google開車距離未核實",
         "medical": "醫院名稱及距離未核實",
         "park": "永慶刊登提西賢公園；實際步行距離未核實",
-        "notes": "住商GS162109及社區列表、永慶區域列表交叉可見開價4,388萬，原刊4,880萬，差492萬（10.08%），實際調價日未確認。主建物104.69坪；刊登稱一樓有孝親房、並排雙車。GS162109四樓5房2廳5衛，FS231487五樓，疑似同戶而非兩戶；仍需核對門牌、登記格局、法定用途、在售與電梯現況。首次補查，不代表剛上市。",
+        "notes": "住商GS162109及社區列表、永慶區域列表交叉可見開價4,388萬，原刊4,880萬，差492萬（10.08%），實際調價日未確認。主建物104.69坪；刊登稱一樓有孝親房、並排雙車。GS162109四樓5房2廳5衛，FS231487五樓，疑似同戶而非兩戶；仍需核對門牌、登記格局、法定用途、在售與電梯現況。首次補查，不代表剛上市。 2027/1/1補核：GS162109當日頁及住商社區列表均可見4,388萬、106.34/45.02坪、15.2年；FS231487直接頁快照5日前亦同價，社區當日列表仍有其刊登。GS為4樓5房2廳5衛，FS為5樓4房3廳5衛、登記用途住宅及停車空間、刊登路寬約8米；朝向及樓層有差異，仍只列一筆疑似同戶候選。永慶區域頁快照較舊，不能作今日在售證明。未取得仲介確認，未確認實際降價日。",
         "url": "https://www.hbhousing.com.tw/detail?sn=GS162109",
         "source": "住商",
         "type": "透天別墅（刊登）",
@@ -404,14 +2133,11 @@
         "photo_fingerprints": [],
         "dedup_primary": true,
         "alternate_listings": [],
-        "is_new_listing": true,
-        "listing_changes": [
-          "首次收錄（不等於剛上市）"
-        ]
+        "is_new_listing": false
       },
       {
         "title": "海佃路三段電梯店住（混合用途，非純住宅推薦）",
-        "reviewed_at": "2026-12-27",
+        "reviewed_at": "2027-01-01",
         "expires_at": "2027-01-03T23:59:59+08:00",
         "address": "台南市安南區海佃路三段（門牌未核實）",
         "price_twd": 39880000,
@@ -422,7 +2148,7 @@
         "transport": "確切Google開車距離未核實",
         "medical": "刊登生活圈提奇美醫院；距離未核實",
         "park": "刊登生活圈提台江文化中心；距離未核實",
-        "notes": "信義0455VK及永慶7358786開價3,988萬；來源歷史價及不同平台目前開價不同，疑似同戶，不能當作兩戶或認定今日降價。信義標示謄本住宅、辦公室；主建物88.79坪、主加陽台97.47坪，總建坪108.22含6.35坪屋頂突出物及4.40坪騎樓，另有加蓋1房1廳。永慶廣告明示電梯店住辦。非純住宅嚴格符合項，需確認登記、加蓋、車位、在售與電梯現況。",
+        "notes": "信義0455VK及永慶7358786開價3,988萬；來源歷史價及不同平台目前開價不同，疑似同戶，不能當作兩戶或認定今日降價。信義標示謄本住宅、辦公室；主建物88.79坪、主加陽台97.47坪，總建坪108.22含6.35坪屋頂突出物及4.40坪騎樓，另有加蓋1房1廳。永慶廣告明示電梯店住辦。非純住宅嚴格符合項，需確認登記、加蓋、車位、在售與電梯現況。 2027/1/1補核：信義及永慶當日頁皆開價3,988萬、108.22/49.96坪；信義歷史標示4,980萬，永慶4,580萬，兩者不是今日新降價證據。信義7.2年、主建88.79坪＋陽台8.68坪＝97.47坪；永慶7.3年、主建99.54坪＋陽台8.68坪＝108.22坪，面積歸分類別與格局不一致，須以謄本為準，仍不列純住宅嚴格符合。",
         "url": "https://www.sinyi.com.tw/buy/house/0455VK",
         "source": "信義／永慶",
         "type": "店住／住辦",
@@ -435,10 +2161,7 @@
         "photo_fingerprints": [],
         "dedup_primary": true,
         "alternate_listings": [],
-        "is_new_listing": true,
-        "listing_changes": [
-          "首次收錄（不等於剛上市）"
-        ]
+        "is_new_listing": false
       },
       {
         "title": "${title}",
@@ -648,9 +2371,1953 @@
         "dedup_primary": true,
         "alternate_listings": [],
         "is_new_listing": true
+      },
+      {
+        "title": "台南小魏🔥亞太球場旁｜太子花博臨路百坪邊間四車墅",
+        "address": "台南市安南區環館五路",
+        "district": "安南區",
+        "type": "透天厝",
+        "price_twd": 29800000,
+        "building_ping": 101.1,
+        "land_ping": 51.12,
+        "main_ping": 94.19,
+        "age_years": 13.2,
+        "elevator": "刊登稱有電梯，設備現況待看屋",
+        "amenities": {
+          "採買": [],
+          "交通": [],
+          "醫療": [
+            "🛣️ 近史博館、亞太棒球場及安南醫院"
+          ],
+          "公園": []
+        },
+        "source": "5168",
+        "url": "https://buy.houseprice.tw/house/37666885_1662188/",
+        "photo_urls": [
+          "https://image.houseprice.tw/p1-hpimage/MTUwMTQ5MTNocGltYWdl/844f1e7a5ac84cc0_1448x1086.jpg"
+        ],
+        "checked_at": "2027-01-02T13:36:23+08:00",
+        "status": "刊登符合",
+        "reasons": [],
+        "photo_fingerprints": [
+          {
+            "hash": "b595ce8c0eb94f0d",
+            "color": [
+              120,
+              122,
+              107
+            ],
+            "ratio": 1.33
+          }
+        ],
+        "dedup_primary": true,
+        "alternate_listings": [],
+        "is_new_listing": true,
+        "listing_changes": [
+          "首次收錄（不等於剛上市）"
+        ]
+      },
+      {
+        "title": "台南小魏🔥安南亞太棒球場帝王朝南臨路五車電梯豪邸",
+        "address": "台南市安南區環館路",
+        "district": "安南區",
+        "type": "別墅",
+        "price_twd": 46800000,
+        "building_ping": 125.21,
+        "land_ping": 81.43,
+        "main_ping": 108.57,
+        "age_years": 13.0,
+        "elevator": "刊登稱有電梯，設備現況待看屋",
+        "amenities": {
+          "採買": [],
+          "交通": [],
+          "醫療": [],
+          "公園": []
+        },
+        "source": "5168",
+        "url": "https://buy.houseprice.tw/house/39297767_1662188/",
+        "photo_urls": [
+          "https://image.houseprice.tw/p1-hpimage/MTUwMTUwOTFocGltYWdl/53ac3a6008554a49_1920x1440.jpg"
+        ],
+        "checked_at": "2027-01-02T13:36:32+08:00",
+        "status": "刊登符合",
+        "reasons": [],
+        "photo_fingerprints": [
+          {
+            "hash": "494949592d2d8d8c",
+            "color": [
+              144,
+              133,
+              110
+            ],
+            "ratio": 1.33
+          }
+        ],
+        "dedup_primary": true,
+        "alternate_listings": [],
+        "is_new_listing": true,
+        "listing_changes": [
+          "首次收錄（不等於剛上市）"
+        ]
+      },
+      {
+        "title": "安平市政春池經典鉅作霸氣三車電梯豪宅/伯爵皇宮",
+        "address": "台南市安平區府前三街住宅",
+        "district": "安平區",
+        "type": "",
+        "price_twd": null,
+        "building_ping": 128.5,
+        "land_ping": 46.05,
+        "main_ping": 119.94,
+        "age_years": 20.0,
+        "elevator": "刊登稱有電梯，設備現況待看屋",
+        "amenities": {
+          "採買": [],
+          "交通": [],
+          "醫療": [],
+          "公園": [
+            "面公園永久棟距採光獨一無二\t\t\t\t\t\t\t\t\t\t\t\t"
+          ]
+        },
+        "source": "永慶",
+        "url": "https://buy.yungching.com.tw/house/7511574",
+        "photo_urls": [
+          "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCt2HwJvSNTI3c_IvXlhCz1mLB6pukTuJ6t1CLIB1CK4J7W20vmkDinOqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RKluDB4vs3XCba78wTuCNPINc3dOPPQMQruh-Gt23mTzaYgmqa__ngegw_kxkxkdM5Y2LgriectG9txh5JQn0mw&width=1024&height=768"
+        ],
+        "checked_at": "2027-01-02T13:35:46+08:00",
+        "status": "待核對",
+        "reasons": [
+          "住宅類型待確認",
+          "price_twd待確認"
+        ],
+        "photo_fingerprints": [
+          {
+            "hash": "f62e36d6dffff7cd",
+            "color": [
+              107,
+              120,
+              129
+            ],
+            "ratio": 1.33
+          }
+        ],
+        "dedup_primary": true,
+        "alternate_listings": [],
+        "is_new_listing": false
+      },
+      {
+        "title": "安南近商60|大面寬可停雙車|五套房電梯邊間豪墅",
+        "address": "台南市安南區安中路一段住宅",
+        "district": "安南區",
+        "type": "",
+        "price_twd": null,
+        "building_ping": 114.45,
+        "land_ping": 51.2,
+        "main_ping": 108.3,
+        "age_years": 8.8,
+        "elevator": "刊登稱有電梯，設備現況待看屋",
+        "amenities": {
+          "採買": [],
+          "交通": [],
+          "醫療": [],
+          "公園": []
+        },
+        "source": "永慶",
+        "url": "https://buy.yungching.com.tw/house/7529150",
+        "photo_urls": [
+          "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCvTYHMg2U0t4gQuz4YL3D-yJeDCOFGEMBC5T3mO4msVrEyZXm0V2CYbqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RKluDB4vs3XCba78wTuCNPINc3dOPPQMQruh-Gt23mTzaYgmqa__ngegw_kxkxkdM5Y2LgriectG9txh5JQn0mw&width=1024&height=768"
+        ],
+        "checked_at": "2027-01-02T13:36:00+08:00",
+        "status": "待核對",
+        "reasons": [
+          "住宅類型待確認",
+          "price_twd待確認"
+        ],
+        "photo_fingerprints": [
+          {
+            "hash": "bea46162434145ee",
+            "color": [
+              113,
+              139,
+              164
+            ],
+            "ratio": 1.33
+          }
+        ],
+        "dedup_primary": true,
+        "alternate_listings": [],
+        "is_new_listing": false
+      },
+      {
+        "title": "獨棟府平路霸氣店面透天｜電梯別墅｜臨路",
+        "address": "台南市安平區府平路住宅",
+        "district": "安平區",
+        "type": "",
+        "price_twd": null,
+        "building_ping": 124.52,
+        "land_ping": 54.0,
+        "main_ping": 108.45,
+        "age_years": 11.8,
+        "elevator": "刊登稱有電梯，設備現況待看屋",
+        "amenities": {
+          "採買": [
+            "安平市場"
+          ],
+          "交通": [],
+          "醫療": [],
+          "公園": []
+        },
+        "source": "永慶",
+        "url": "https://buy.yungching.com.tw/house/7315384",
+        "photo_urls": [
+          "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCuzICuTLTjHouzjem5wBOeETDSSmAOWmuBPkestX73kcXzFGpyU3-1vqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=1024&height=768"
+        ],
+        "checked_at": "2027-01-02T13:36:06+08:00",
+        "status": "待核對",
+        "reasons": [
+          "住宅類型待確認",
+          "price_twd待確認"
+        ],
+        "photo_fingerprints": [
+          {
+            "hash": "86c42d2b22060b01",
+            "color": [
+              176,
+              157,
+              131
+            ],
+            "ratio": 1.33
+          }
+        ],
+        "dedup_primary": true,
+        "alternate_listings": [],
+        "is_new_listing": false
+      },
+      {
+        "title": "轉角遇到愛大坪數藝術創作風格套房電梯透天",
+        "address": "台南市中西區衛民街住宅",
+        "district": "中西區",
+        "type": "",
+        "price_twd": null,
+        "building_ping": 82.93,
+        "land_ping": 38.76,
+        "main_ping": 69.2,
+        "age_years": 15.6,
+        "elevator": "刊登稱有電梯，設備現況待看屋",
+        "amenities": {
+          "採買": [
+            "2.近成功大學、中正商圈、東市場"
+          ],
+          "交通": [
+            "8.近台南火車站",
+            "民權路串聯中山路、西門路等主要幹道"
+          ],
+          "醫療": [
+            "1.鄰近衛民街、民族路、青年路商圈及台南醫院"
+          ],
+          "公園": []
+        },
+        "source": "永慶",
+        "url": "https://buy.yungching.com.tw/house/7465019",
+        "photo_urls": [
+          "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCsYO5C4I0W6ycNAmtXQU2lhF_nCTf49AlAK8fSgMQD-rae8GB4t2IjuqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=1024&height=768"
+        ],
+        "checked_at": "2027-01-02T13:35:46+08:00",
+        "status": "排除",
+        "reasons": [
+          "building_ping不符條件"
+        ],
+        "photo_fingerprints": [
+          {
+            "hash": "6c6a1a989c9c9ac8",
+            "color": [
+              117,
+              116,
+              112
+            ],
+            "ratio": 1.33
+          }
+        ],
+        "dedup_primary": true,
+        "alternate_listings": [],
+        "is_new_listing": false
+      },
+      {
+        "title": "東區優質電梯3+1房｜低公設、自住首選",
+        "address": "",
+        "district": "",
+        "type": "",
+        "price_twd": null,
+        "building_ping": 44.73,
+        "land_ping": 4.3,
+        "main_ping": 31.26,
+        "age_years": 32.7,
+        "elevator": "刊登稱有電梯，設備現況待看屋",
+        "amenities": {
+          "採買": [],
+          "交通": [],
+          "醫療": [],
+          "公園": []
+        },
+        "source": "永慶",
+        "url": "https://buy.yungching.com.tw/house/7605411",
+        "photo_urls": [
+          "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCssYMs9SSAHG2lMLf0VZbbFX2y2Tik8v_mffERzfw2r7K_wgrSN4MyyqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=1024&height=768"
+        ],
+        "checked_at": "2027-01-02T13:35:47+08:00",
+        "status": "排除",
+        "reasons": [
+          "不在指定四區"
+        ],
+        "photo_fingerprints": [
+          {
+            "hash": "4c351d9e4e0e0e1b",
+            "color": [
+              188,
+              185,
+              178
+            ],
+            "ratio": 1.33
+          }
+        ],
+        "dedup_primary": true,
+        "alternate_listings": [],
+        "is_new_listing": true
+      },
+      {
+        "title": "運河星鑽特區低總價採光電梯一房一廳",
+        "address": "台南市中西區民生路二段住宅",
+        "district": "中西區",
+        "type": "",
+        "price_twd": null,
+        "building_ping": 16.71,
+        "land_ping": 1.26,
+        "main_ping": 10.61,
+        "age_years": 30.0,
+        "elevator": "刊登稱有電梯，設備現況待看屋",
+        "amenities": {
+          "採買": [],
+          "交通": [
+            "星鑽通中心：BOT規劃立體停車場、公車／YouBike轉乘、複合商業空間"
+          ],
+          "醫療": [],
+          "公園": []
+        },
+        "source": "永慶",
+        "url": "https://buy.yungching.com.tw/house/7592138",
+        "photo_urls": [
+          "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCsJ_zLGKl_zdAXeS-7y7PjWGKVHh4bwatlKNPto7IFMWaZN22Otn3GgqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RKluDB4vs3XCba78wTuCNPINc3dOPPQMQ7B1phpHz8Gf1IwmTkNi-8egw_kxkxkdM5Y2LgriectG9txh5JQn0mw&width=1024&height=768"
+        ],
+        "checked_at": "2027-01-02T13:35:48+08:00",
+        "status": "排除",
+        "reasons": [
+          "building_ping不符條件"
+        ],
+        "photo_fingerprints": [
+          {
+            "hash": "83830397f666e3d9",
+            "color": [
+              166,
+              169,
+              166
+            ],
+            "ratio": 1.33
+          }
+        ],
+        "dedup_primary": true,
+        "alternate_listings": [],
+        "is_new_listing": true
+      },
+      {
+        "title": "成大新樓商圈後甲學區雙房電梯華廈",
+        "address": "",
+        "district": "",
+        "type": "",
+        "price_twd": null,
+        "building_ping": 27.12,
+        "land_ping": 4.88,
+        "main_ping": 16.51,
+        "age_years": 34.2,
+        "elevator": "刊登稱有電梯，設備現況待看屋",
+        "amenities": {
+          "採買": [],
+          "交通": [
+            "成功大學周邊鄰前鋒路青年路口 火車站好地段"
+          ],
+          "醫療": [
+            "新樓醫院僅約70公尺 步行兩分鐘 學生護理師首選"
+          ],
+          "公園": []
+        },
+        "source": "永慶",
+        "url": "https://buy.yungching.com.tw/house/7652807",
+        "photo_urls": [
+          "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCvmi_4CAui0ZR8rcOcYLTP-bZIFaMfNjKsJU1dnMwP5AA4LjOfMNHo8qVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=1024&height=768"
+        ],
+        "checked_at": "2027-01-02T13:35:49+08:00",
+        "status": "排除",
+        "reasons": [
+          "不在指定四區"
+        ],
+        "photo_fingerprints": [
+          {
+            "hash": "4b3498b8b0696a6b",
+            "color": [
+              183,
+              175,
+              172
+            ],
+            "ratio": 1.33
+          }
+        ],
+        "dedup_primary": true,
+        "alternate_listings": [],
+        "is_new_listing": true
+      },
+      {
+        "title": "南區｜誠品生活館｜全新電梯透天雙車豪邸D",
+        "address": "",
+        "district": "",
+        "type": "",
+        "price_twd": null,
+        "building_ping": 66.6,
+        "land_ping": 35.04,
+        "main_ping": 60.95,
+        "age_years": 2.8,
+        "elevator": "刊登稱有電梯，設備現況待看屋",
+        "amenities": {
+          "採買": [],
+          "交通": [],
+          "醫療": [],
+          "公園": []
+        },
+        "source": "永慶",
+        "url": "https://buy.yungching.com.tw/house/7529146",
+        "photo_urls": [
+          "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCugf6GWZwGY8w16F1MMkIn2u9wNIkhcLXQwWRCuBFSh_RikHiua68gHqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RKluDB4vs3XCba78wTuCNPINc3dOPPQMQruh-Gt23mTzaYgmqa__ngegw_kxkxkdM5Y2LgriectG9txh5JQn0mw&width=1024&height=768"
+        ],
+        "checked_at": "2027-01-02T13:35:50+08:00",
+        "status": "排除",
+        "reasons": [
+          "不在指定四區"
+        ],
+        "photo_fingerprints": [
+          {
+            "hash": "9ec29cb3b38e037e",
+            "color": [
+              141,
+              157,
+              166
+            ],
+            "ratio": 1.33
+          }
+        ],
+        "dedup_primary": true,
+        "alternate_listings": [],
+        "is_new_listing": false
+      },
+      {
+        "title": "【專】安南區｜優質地段大面寬角窗電梯雙車別墅",
+        "address": "台南市安南區頂安街住宅",
+        "district": "安南區",
+        "type": "",
+        "price_twd": null,
+        "building_ping": 102.65,
+        "land_ping": 37.37,
+        "main_ping": 96.71,
+        "age_years": 9.0,
+        "elevator": "刊登稱有電梯，設備現況待看屋",
+        "amenities": {
+          "採買": [
+            "近各大重劃區、市場、學校、商圈"
+          ],
+          "交通": [],
+          "醫療": [],
+          "公園": []
+        },
+        "source": "永慶",
+        "url": "https://buy.yungching.com.tw/house/7626160",
+        "photo_urls": [
+          "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCuszKQ_b2DXPkWu6sEx8qNlaXS6bT2mV8OvdNkKzzwarWIqD2iss7ELqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RKluDB4vs3XCba78wTuCNPINc3dOPPQMQruh-Gt23mTzaYgmqa__ngegw_kxkxkdM5Y2LgriectG9txh5JQn0mw&width=1024&height=768"
+        ],
+        "checked_at": "2027-01-02T13:35:52+08:00",
+        "status": "排除",
+        "reasons": [
+          "land_ping不符條件"
+        ],
+        "photo_fingerprints": [
+          {
+            "hash": "c24968f0f0c3a4a6",
+            "color": [
+              143,
+              155,
+              168
+            ],
+            "ratio": 1.33
+          }
+        ],
+        "dedup_primary": true,
+        "alternate_listings": [],
+        "is_new_listing": false
+      },
+      {
+        "title": "專|善化南科首選|一年屋|宇成大面寬電梯雙車墅",
+        "address": "",
+        "district": "",
+        "type": "",
+        "price_twd": null,
+        "building_ping": 64.84,
+        "land_ping": 22.04,
+        "main_ping": 58.41,
+        "age_years": 2.0,
+        "elevator": "刊登稱有電梯，設備現況待看屋",
+        "amenities": {
+          "採買": [],
+          "交通": [],
+          "醫療": [],
+          "公園": []
+        },
+        "source": "永慶",
+        "url": "https://buy.yungching.com.tw/house/7581383",
+        "photo_urls": [
+          "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCv9Mj3xOP2HWWGNhfZGWKaaLA29ZfdAp1LjN2WZQvz8e1cSa8Tc_uUSqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RKluDB4vs3XCba78wTuCNPINc3dOPPQMQruh-Gt23mTzaYgmqa__ngegw_kxkxkdM5Y2LgriectG9txh5JQn0mw&width=1024&height=768"
+        ],
+        "checked_at": "2027-01-02T13:35:53+08:00",
+        "status": "排除",
+        "reasons": [
+          "不在指定四區"
+        ],
+        "photo_fingerprints": [
+          {
+            "hash": "3e2677f7d337739d",
+            "color": [
+              128,
+              132,
+              135
+            ],
+            "ratio": 1.33
+          }
+        ],
+        "dedup_primary": true,
+        "alternate_listings": [],
+        "is_new_listing": false
+      },
+      {
+        "title": "安平億載國小輕屋齡間間套房電梯店住",
+        "address": "台南市安平區健康四街住店",
+        "district": "安平區",
+        "type": "",
+        "price_twd": null,
+        "building_ping": 74.98,
+        "land_ping": 26.71,
+        "main_ping": 65.86,
+        "age_years": 5.1,
+        "elevator": "刊登稱有電梯，設備現況待看屋",
+        "amenities": {
+          "採買": [
+            "全聯、超商及日常採買機能完整"
+          ],
+          "交通": [],
+          "醫療": [],
+          "公園": [
+            "周邊公園綠地豐富",
+            "包含億載公園、府平公園"
+          ]
+        },
+        "source": "永慶",
+        "url": "https://buy.yungching.com.tw/house/7631601",
+        "photo_urls": [
+          "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCt8wJ3iX7Vlbr1bByTpCMLJBO11F39U_7HXR4ItELyybogclkrb8DyPqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=1024&height=768"
+        ],
+        "checked_at": "2027-01-02T13:35:54+08:00",
+        "status": "排除",
+        "reasons": [
+          "building_ping不符條件"
+        ],
+        "photo_fingerprints": [
+          {
+            "hash": "1616961646e7c1e9",
+            "color": [
+              198,
+              181,
+              166
+            ],
+            "ratio": 1.33
+          }
+        ],
+        "dedup_primary": true,
+        "alternate_listings": [],
+        "is_new_listing": false
+      },
+      {
+        "title": "出價談全新竣工｜北區電梯豪墅｜使用坪效大(C)",
+        "address": "台南市北區大興街住宅",
+        "district": "北區",
+        "type": "",
+        "price_twd": null,
+        "building_ping": 54.62,
+        "land_ping": 27.4,
+        "main_ping": 42.49,
+        "age_years": 4.6,
+        "elevator": "刊登稱有電梯，設備現況待看屋",
+        "amenities": {
+          "採買": [
+            "3分鐘內抵達COSTCO和和緯黃昏市場"
+          ],
+          "交通": [],
+          "醫療": [],
+          "公園": []
+        },
+        "source": "永慶",
+        "url": "https://buy.yungching.com.tw/house/7297904",
+        "photo_urls": [
+          "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCvmXC0tDEHrNl3888mf2CU588AjJYIk6hoQuuZJ3vzLfiGPgeIPduiWqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RKluDB4vs3XCba78wTuCNPINc3dOPPQMQruh-Gt23mTzaYgmqa__ngegw_kxkxkdM5Y2LgriectG9txh5JQn0mw&width=1024&height=768"
+        ],
+        "checked_at": "2027-01-02T13:35:55+08:00",
+        "status": "排除",
+        "reasons": [
+          "building_ping不符條件"
+        ],
+        "photo_fingerprints": [
+          {
+            "hash": "ffdb99999084d492",
+            "color": [
+              102,
+              113,
+              127
+            ],
+            "ratio": 0.75
+          }
+        ],
+        "dedup_primary": true,
+        "alternate_listings": [],
+        "is_new_listing": true
+      },
+      {
+        "title": "新市南科「鄉景臻品」輕屋齡採光四房平車電梯華廈",
+        "address": "",
+        "district": "",
+        "type": "",
+        "price_twd": null,
+        "building_ping": 39.12,
+        "land_ping": 10.43,
+        "main_ping": 21.7,
+        "age_years": 3.1,
+        "elevator": "刊登稱有電梯，設備現況待看屋",
+        "amenities": {
+          "採買": [],
+          "交通": [],
+          "醫療": [],
+          "公園": []
+        },
+        "source": "永慶",
+        "url": "https://buy.yungching.com.tw/house/7561141",
+        "photo_urls": [
+          "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCvS9-wTL6VGLkh4SZguaDIb9KYjDJzy_EG1p9MbDFHpxJRl2CNOaq9bqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=1024&height=768"
+        ],
+        "checked_at": "2027-01-02T13:35:56+08:00",
+        "status": "排除",
+        "reasons": [
+          "不在指定四區"
+        ],
+        "photo_fingerprints": [
+          {
+            "hash": "d4dc98b9d3db9d6c",
+            "color": [
+              171,
+              168,
+              168
+            ],
+            "ratio": 1.33
+          }
+        ],
+        "dedup_primary": true,
+        "alternate_listings": [],
+        "is_new_listing": true
+      },
+      {
+        "title": "仁德區■德南國小三房低總價電梯大樓",
+        "address": "",
+        "district": "",
+        "type": "",
+        "price_twd": null,
+        "building_ping": 30.62,
+        "land_ping": 4.02,
+        "main_ping": 20.56,
+        "age_years": 32.6,
+        "elevator": "刊登稱有電梯，設備現況待看屋",
+        "amenities": {
+          "採買": [],
+          "交通": [],
+          "醫療": [],
+          "公園": []
+        },
+        "source": "永慶",
+        "url": "https://buy.yungching.com.tw/house/7618395",
+        "photo_urls": [
+          "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCvV4TUwlQ21hZ51tkFAo2R09m5As6pMLNvGBUsFG94Nxxf-pygc0_rYqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=1024&height=768"
+        ],
+        "checked_at": "2027-01-02T13:35:58+08:00",
+        "status": "排除",
+        "reasons": [
+          "不在指定四區"
+        ],
+        "photo_fingerprints": [
+          {
+            "hash": "25e49c9a9c8c874f",
+            "color": [
+              179,
+              175,
+              170
+            ],
+            "ratio": 1.33
+          }
+        ],
+        "dedup_primary": true,
+        "alternate_listings": [],
+        "is_new_listing": false
+      },
+      {
+        "title": "永康交流道佳順永康超美平面車位雙房電梯大樓",
+        "address": "",
+        "district": "",
+        "type": "",
+        "price_twd": null,
+        "building_ping": 39.72,
+        "land_ping": 6.15,
+        "main_ping": 18.06,
+        "age_years": 4.3,
+        "elevator": "刊登稱有電梯，設備現況待看屋",
+        "amenities": {
+          "採買": [],
+          "交通": [
+            "永康交流道佳順永康超美平面車位雙房電梯大樓 | 佳順永康 |",
+            " 專任委託 永康交流道佳順永康超美平面車位雙房電梯大樓 台南市永康區永安"
+          ],
+          "醫療": [],
+          "公園": []
+        },
+        "source": "永慶",
+        "url": "https://buy.yungching.com.tw/house/7571939",
+        "photo_urls": [
+          "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCtA_PkuUMkWFq57GLmQEizyo5UItRyX0ovktxHJeCGVR-onZSthvbzyqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=1024&height=768"
+        ],
+        "checked_at": "2027-01-02T13:35:59+08:00",
+        "status": "排除",
+        "reasons": [
+          "不在指定四區"
+        ],
+        "photo_fingerprints": [
+          {
+            "hash": "4f6f0a1b1b598e19",
+            "color": [
+              177,
+              176,
+              172
+            ],
+            "ratio": 1.33
+          }
+        ],
+        "dedup_primary": true,
+        "alternate_listings": [],
+        "is_new_listing": false
+      },
+      {
+        "title": "近南科10年屋有電梯12間陽台套房",
+        "address": "",
+        "district": "",
+        "type": "",
+        "price_twd": null,
+        "building_ping": 119.71,
+        "land_ping": 36.49,
+        "main_ping": 107.46,
+        "age_years": 11.1,
+        "elevator": "刊登稱有電梯，設備現況待看屋",
+        "amenities": {
+          "採買": [
+            "日後如市場改變"
+          ],
+          "交通": [],
+          "醫療": [],
+          "公園": []
+        },
+        "source": "永慶",
+        "url": "https://buy.yungching.com.tw/house/7630098",
+        "photo_urls": [
+          "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCvnta83_AtJWM6fozp_AKOzIq-By3XRfz21-8-8eobr-BbMHAluZpaqqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RKluDB4vs3XCba78wTuCNPINc3dOPPQMQruh-Gt23mTzaYgmqa__ngegw_kxkxkdM5Y2LgriectG9txh5JQn0mw&width=1024&height=768"
+        ],
+        "checked_at": "2027-01-02T13:36:01+08:00",
+        "status": "排除",
+        "reasons": [
+          "不在指定四區"
+        ],
+        "photo_fingerprints": [
+          {
+            "hash": "05445414abcce46e",
+            "color": [
+              118,
+              123,
+              123
+            ],
+            "ratio": 0.75
+          }
+        ],
+        "dedup_primary": true,
+        "alternate_listings": [],
+        "is_new_listing": true
+      },
+      {
+        "title": "近南科邊間有電梯間間陽台12間套房",
+        "address": "",
+        "district": "",
+        "type": "",
+        "price_twd": null,
+        "building_ping": 125.32,
+        "land_ping": 38.26,
+        "main_ping": 112.32,
+        "age_years": 11.1,
+        "elevator": "刊登稱有電梯，設備現況待看屋",
+        "amenities": {
+          "採買": [],
+          "交通": [],
+          "醫療": [],
+          "公園": []
+        },
+        "source": "永慶",
+        "url": "https://buy.yungching.com.tw/house/7630118",
+        "photo_urls": [
+          "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCtD3xHAVGi-jLWmL87fSB83GirMbITr2ebEqcFDEicDZqJ1xMRitIraqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=1024&height=768"
+        ],
+        "checked_at": "2027-01-02T13:36:03+08:00",
+        "status": "排除",
+        "reasons": [
+          "不在指定四區"
+        ],
+        "photo_fingerprints": [
+          {
+            "hash": "06393b13d1cd8999",
+            "color": [
+              184,
+              183,
+              178
+            ],
+            "ratio": 1.33
+          }
+        ],
+        "dedup_primary": true,
+        "alternate_listings": [],
+        "is_new_listing": false
+      },
+      {
+        "title": "🎈文成三路地66坪電梯朝南別墅",
+        "address": "台南市北區文成三路住宅",
+        "district": "北區",
+        "type": "",
+        "price_twd": null,
+        "building_ping": 155.59,
+        "land_ping": 66.3,
+        "main_ping": 147.3,
+        "age_years": 24.3,
+        "elevator": "刊登稱有電梯，設備現況待看屋",
+        "amenities": {
+          "採買": [],
+          "交通": [],
+          "醫療": [],
+          "公園": [
+            "鄰近文元國小、公園綠地",
+            "鄰近文元國小、公園綠地及文賢、和緯商圈"
+          ]
+        },
+        "source": "永慶",
+        "url": "https://buy.yungching.com.tw/house/7564274",
+        "photo_urls": [
+          "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCuc4wqVSB7dsrthj6tv4oZ7CZZnAjqPw60zjnGy-SgmsInztPgsr_wYqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RKluDB4vs3XCba78wTuCNPINc3dOPPQMQMQDLL6rbVXv1IwmTkNi-8egw_kxkxkdM5Y2LgriectG9txh5JQn0mw&width=1024&height=768"
+        ],
+        "checked_at": "2027-01-02T13:36:04+08:00",
+        "status": "排除",
+        "reasons": [
+          "age_years不符條件"
+        ],
+        "photo_fingerprints": [
+          {
+            "hash": "b0a33e8c8de7e90c",
+            "color": [
+              111,
+              119,
+              124
+            ],
+            "ratio": 1.33
+          }
+        ],
+        "dedup_primary": true,
+        "alternate_listings": [],
+        "is_new_listing": true
+      },
+      {
+        "title": "巴克禮文化中心｜吾與森電梯採光2+1房｜充電平車",
+        "address": "",
+        "district": "",
+        "type": "",
+        "price_twd": null,
+        "building_ping": 31.36,
+        "land_ping": 9.08,
+        "main_ping": 18.75,
+        "age_years": 2.8,
+        "elevator": "刊登稱有電梯，設備現況待看屋",
+        "amenities": {
+          "採買": [],
+          "交通": [],
+          "醫療": [
+            "成大醫院"
+          ],
+          "公園": [
+            "✅下樓就是巴克禮公園"
+          ]
+        },
+        "source": "永慶",
+        "url": "https://buy.yungching.com.tw/house/7584247",
+        "photo_urls": [
+          "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCuWzidahFnPYiK6MJh24G4t4kU_m9LU3PWur2Gu_tOSN8Q13qCZJ-lKqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rtKfVoBsurTgAnsNQ3b1ueVa0jD0JJgeWt02Xc92Hgeax9ptXAdU5ZuHyqQdxAoaDgB84hAAJBJ-aPJnP6QjjHNJdO-8s9VPXXQ_ruSEFqcK8ShYsvown2RbJENeZqhwTM&width=1024&height=768"
+        ],
+        "checked_at": "2027-01-02T13:36:07+08:00",
+        "status": "排除",
+        "reasons": [
+          "不在指定四區"
+        ],
+        "photo_fingerprints": [
+          {
+            "hash": "d8ccd2b2323333dc",
+            "color": [
+              160,
+              158,
+              148
+            ],
+            "ratio": 1.34
+          }
+        ],
+        "dedup_primary": true,
+        "alternate_listings": [],
+        "is_new_listing": false
+      },
+      {
+        "title": "翡翠大郡景觀4房+平車",
+        "address": "",
+        "district": "",
+        "type": "",
+        "price_twd": 8880000,
+        "building_ping": 45.76,
+        "land_ping": 4.48,
+        "main_ping": 24.44,
+        "age_years": 27.4,
+        "elevator": "刊登稱有電梯，設備現況待看屋",
+        "amenities": {
+          "採買": [
+            "近成大、家樂福、中華商圈、市場、學校,機能一級棒,"
+          ],
+          "交通": [],
+          "醫療": [],
+          "公園": []
+        },
+        "source": "5168",
+        "url": "https://buy.houseprice.tw/house/40185346_1501808/",
+        "photo_urls": [
+          "https://image.houseprice.tw/p1-hpimage/MTQ4ODQ1NzRocGltYWdl/5668b09295134c4c_1920x1440.jpg"
+        ],
+        "checked_at": "2027-01-02T13:36:17+08:00",
+        "status": "排除",
+        "reasons": [
+          "不在指定四區"
+        ],
+        "photo_fingerprints": [
+          {
+            "hash": "d3f2764e4e4e9793",
+            "color": [
+              189,
+              175,
+              148
+            ],
+            "ratio": 1.33
+          }
+        ],
+        "dedup_primary": true,
+        "alternate_listings": [],
+        "is_new_listing": false
+      },
+      {
+        "title": "降價‼️安南安豐五街四房孝親車墅｜買房找丁丁",
+        "address": "台南市安南區安豐五街",
+        "district": "安南區",
+        "type": "透天厝",
+        "price_twd": 14800000,
+        "building_ping": 59.9,
+        "land_ping": 20.44,
+        "main_ping": 58.63,
+        "age_years": 19.0,
+        "elevator": "待確認",
+        "amenities": {
+          "採買": [],
+          "交通": [
+            "近北安路、安和路主要幹道"
+          ],
+          "醫療": [],
+          "公園": []
+        },
+        "source": "5168",
+        "url": "https://buy.houseprice.tw/house/38259752_1908049/",
+        "photo_urls": [
+          "https://image.houseprice.tw/p1-hpimage/MTQ5NTM5NzhocGltYWdl/6e567201a0ad49ea_1448x1086.png"
+        ],
+        "checked_at": "2027-01-02T13:36:18+08:00",
+        "status": "排除",
+        "reasons": [
+          "building_ping不符條件"
+        ],
+        "photo_fingerprints": [
+          {
+            "hash": "1e2620313786070f",
+            "color": [
+              179,
+              169,
+              158
+            ],
+            "ratio": 1.33
+          }
+        ],
+        "dedup_primary": true,
+        "alternate_listings": [],
+        "is_new_listing": false
+      },
+      {
+        "title": "出價就談│近永康車站│次頂樓三房│一樓平面車位",
+        "address": "",
+        "district": "",
+        "type": "",
+        "price_twd": 7500000,
+        "building_ping": 36.08,
+        "land_ping": 4.72,
+        "main_ping": 22.88,
+        "age_years": 26.0,
+        "elevator": "刊登稱有電梯，設備現況待看屋",
+        "amenities": {
+          "採買": [],
+          "交通": [
+            "出價就談│近永康車站│次頂樓三房│一樓平面車位",
+            "他 -- 坪 土地 4.72 坪 出價就談│近永康車站│次頂樓三房│一樓平面車位 750 萬"
+          ],
+          "醫療": [],
+          "公園": []
+        },
+        "source": "5168",
+        "url": "https://buy.houseprice.tw/house/32534758_1925660/",
+        "photo_urls": [
+          "https://image.houseprice.tw/p1-hpimage/MTIzNTU3ODFocGltYWdl/5e77c4e0bdb14ae2_1920x1440.jpg"
+        ],
+        "checked_at": "2027-01-02T13:36:19+08:00",
+        "status": "排除",
+        "reasons": [
+          "不在指定四區"
+        ],
+        "photo_fingerprints": [
+          {
+            "hash": "4cede36786c61323",
+            "color": [
+              190,
+              179,
+              164
+            ],
+            "ratio": 1.33
+          }
+        ],
+        "dedup_primary": true,
+        "alternate_listings": [],
+        "is_new_listing": true
+      },
+      {
+        "title": "出價就談‼️太子龍大空間四房平車｜買房找丁丁",
+        "address": "台南市北區臨安路二段",
+        "district": "北區",
+        "type": "",
+        "price_twd": 15980000,
+        "building_ping": 61.33,
+        "land_ping": 5.17,
+        "main_ping": 33.89,
+        "age_years": 26.0,
+        "elevator": "刊登稱有電梯，設備現況待看屋",
+        "amenities": {
+          "採買": [
+            "鄰近台南火車站、成大、大全聯"
+          ],
+          "交通": [
+            "鄰近台南火車站、成大、大全聯"
+          ],
+          "醫療": [],
+          "公園": []
+        },
+        "source": "5168",
+        "url": "https://buy.houseprice.tw/house/37123804_1908049/",
+        "photo_urls": [
+          "https://image.houseprice.tw/p1-hpimage/MTQ5NTM3OTNocGltYWdl/9e260d13a9ce4abd_1448x1086.png"
+        ],
+        "checked_at": "2027-01-02T13:36:19+08:00",
+        "status": "排除",
+        "reasons": [
+          "building_ping不符條件"
+        ],
+        "photo_fingerprints": [
+          {
+            "hash": "9294edad96933b1f",
+            "color": [
+              184,
+              170,
+              158
+            ],
+            "ratio": 1.33
+          }
+        ],
+        "dedup_primary": true,
+        "alternate_listings": [],
+        "is_new_listing": false
+      },
+      {
+        "title": "東區副都心⭐富立真邦花園三房平車｜買房找丁丁",
+        "address": "",
+        "district": "",
+        "type": "",
+        "price_twd": 31600000,
+        "building_ping": 68.42,
+        "land_ping": 11.77,
+        "main_ping": 33.15,
+        "age_years": 8.0,
+        "elevator": "刊登稱有電梯，設備現況待看屋",
+        "amenities": {
+          "採買": [],
+          "交通": [],
+          "醫療": [],
+          "公園": []
+        },
+        "source": "5168",
+        "url": "https://buy.houseprice.tw/house/34961809_1908049/",
+        "photo_urls": [
+          "https://image.houseprice.tw/p1-hpimage/MTUwMTAyMjdocGltYWdl/1c5c348b73884b9d_1448x1086.png"
+        ],
+        "checked_at": "2027-01-02T13:36:20+08:00",
+        "status": "排除",
+        "reasons": [
+          "不在指定四區"
+        ],
+        "photo_fingerprints": [
+          {
+            "hash": "c57f371f39519b3f",
+            "color": [
+              163,
+              149,
+              128
+            ],
+            "ratio": 1.33
+          }
+        ],
+        "dedup_primary": true,
+        "alternate_listings": [],
+        "is_new_listing": false
+      },
+      {
+        "title": "降價‼️鄭仔寮遠雄北府苑質感三房平車｜買房找丁丁",
+        "address": "台南市北區文成一路",
+        "district": "北區",
+        "type": "",
+        "price_twd": 18980000,
+        "building_ping": 42.49,
+        "land_ping": 7.77,
+        "main_ping": 21.77,
+        "age_years": 3.5,
+        "elevator": "刊登稱有電梯，設備現況待看屋",
+        "amenities": {
+          "採買": [],
+          "交通": [],
+          "醫療": [],
+          "公園": [
+            "周邊還有3座公園"
+          ]
+        },
+        "source": "5168",
+        "url": "https://buy.houseprice.tw/house/38547556_1908049/",
+        "photo_urls": [
+          "https://image.houseprice.tw/p1-hpimage/MTQ5NTQ1NTJocGltYWdl/646f19ea3aa84b9c_1448x1086.png"
+        ],
+        "checked_at": "2027-01-02T13:36:21+08:00",
+        "status": "排除",
+        "reasons": [
+          "building_ping不符條件"
+        ],
+        "photo_fingerprints": [
+          {
+            "hash": "4c4d85a9b98d0f0b",
+            "color": [
+              166,
+              159,
+              147
+            ],
+            "ratio": 1.33
+          }
+        ],
+        "dedup_primary": true,
+        "alternate_listings": [],
+        "is_new_listing": false
+      },
+      {
+        "title": "永康東橋三發匯世界閃亮兩房平車｜買房找丁丁",
+        "address": "",
+        "district": "",
+        "type": "",
+        "price_twd": 11900000,
+        "building_ping": 31.52,
+        "land_ping": 5.77,
+        "main_ping": 15.03,
+        "age_years": 8.0,
+        "elevator": "刊登稱有電梯，設備現況待看屋",
+        "amenities": {
+          "採買": [],
+          "交通": [],
+          "醫療": [],
+          "公園": []
+        },
+        "source": "5168",
+        "url": "https://buy.houseprice.tw/house/38372271_1908049/",
+        "photo_urls": [
+          "https://image.houseprice.tw/p1-hpimage/MTQ5NTQyNzNocGltYWdl/aab5d680685b4f93_1448x1086.png"
+        ],
+        "checked_at": "2027-01-02T13:36:22+08:00",
+        "status": "排除",
+        "reasons": [
+          "不在指定四區"
+        ],
+        "photo_fingerprints": [
+          {
+            "hash": "c8211193971b8383",
+            "color": [
+              159,
+              162,
+              160
+            ],
+            "ratio": 1.33
+          }
+        ],
+        "dedup_primary": true,
+        "alternate_listings": [],
+        "is_new_listing": false
+      },
+      {
+        "title": "鄭仔寮⭐遠雄新源邸1＋1公園景觀宅｜買房找丁丁",
+        "address": "台南市北區海安路三段",
+        "district": "北區",
+        "type": "",
+        "price_twd": 11280000,
+        "building_ping": 28.95,
+        "land_ping": 3.37,
+        "main_ping": 17.92,
+        "age_years": 6.0,
+        "elevator": "刊登稱有電梯，設備現況待看屋",
+        "amenities": {
+          "採買": [
+            "周邊有全聯、傳統市場及大型商場"
+          ],
+          "交通": [],
+          "醫療": [],
+          "公園": [
+            "鄭仔寮⭐遠雄新源邸1＋1公園景觀宅｜買房找丁丁",
+            " 坪 土地 3.37 坪 鄭仔寮⭐遠雄新源邸1＋1公園景觀宅｜買房找丁丁 1,128 萬 >台南市北區海"
+          ]
+        },
+        "source": "5168",
+        "url": "https://buy.houseprice.tw/house/37121868_1908049/",
+        "photo_urls": [
+          "https://image.houseprice.tw/p1-hpimage/MTUwMDE3OThocGltYWdl/0e808ac8cae745ba_1448x1086.png"
+        ],
+        "checked_at": "2027-01-02T13:36:23+08:00",
+        "status": "排除",
+        "reasons": [
+          "building_ping不符條件"
+        ],
+        "photo_fingerprints": [
+          {
+            "hash": "6169c8c39397c31f",
+            "color": [
+              175,
+              164,
+              149
+            ],
+            "ratio": 1.33
+          }
+        ],
+        "dedup_primary": true,
+        "alternate_listings": [],
+        "is_new_listing": false
+      },
+      {
+        "title": "專台南小魏！大灣商圈/免千萬5米7面寬透天/乙工地",
+        "address": "",
+        "district": "",
+        "type": "透天厝",
+        "price_twd": 9880000,
+        "building_ping": 47.24,
+        "land_ping": 25.72,
+        "main_ping": 41.86,
+        "age_years": 33.3,
+        "elevator": "待確認",
+        "amenities": {
+          "採買": [],
+          "交通": [
+            "🚗 鄰近大灣交流道"
+          ],
+          "醫療": [],
+          "公園": []
+        },
+        "source": "5168",
+        "url": "https://buy.houseprice.tw/house/37513732_1662188/",
+        "photo_urls": [
+          "https://image.houseprice.tw/p1-hpimage/MTI3MTQ3NTNocGltYWdl/9bbf9389eb064756_1448x1086.png"
+        ],
+        "checked_at": "2027-01-02T13:36:24+08:00",
+        "status": "排除",
+        "reasons": [
+          "不在指定四區"
+        ],
+        "photo_fingerprints": [
+          {
+            "hash": "944ecb336312c0d3",
+            "color": [
+              144,
+              135,
+              129
+            ],
+            "ratio": 1.33
+          }
+        ],
+        "dedup_primary": true,
+        "alternate_listings": [],
+        "is_new_listing": false
+      },
+      {
+        "title": "台南小魏🔥永康鹽行｜近南科｜輕屋齡大面寬雙車透天",
+        "address": "",
+        "district": "",
+        "type": "透天厝",
+        "price_twd": 19800000,
+        "building_ping": 51.8,
+        "land_ping": 21.96,
+        "main_ping": 50.02,
+        "age_years": 7.1,
+        "elevator": "待確認",
+        "amenities": {
+          "採買": [
+            "家樂福、愛買及各式美食"
+          ],
+          "交通": [
+            "🛣️ 近永康交流道"
+          ],
+          "醫療": [
+            "🏥 鄰近奇美醫院、台南應用科技大學"
+          ],
+          "公園": []
+        },
+        "source": "5168",
+        "url": "https://buy.houseprice.tw/house/32408874_1662188/",
+        "photo_urls": [
+          "https://image.houseprice.tw/p1-hpimage/MTUwMDk3NjJocGltYWdl/2572e04d0377449d_1200x896.jpg"
+        ],
+        "checked_at": "2027-01-02T13:36:25+08:00",
+        "status": "排除",
+        "reasons": [
+          "不在指定四區"
+        ],
+        "photo_fingerprints": [
+          {
+            "hash": "e6c46871712a0741",
+            "color": [
+              137,
+              135,
+              138
+            ],
+            "ratio": 1.34
+          }
+        ],
+        "dedup_primary": true,
+        "alternate_listings": [],
+        "is_new_listing": false
+      },
+      {
+        "title": "專台南小魏🔥出價談｜安南大空間正樓中樓四房平車",
+        "address": "台南市安南區惠安街",
+        "district": "安南區",
+        "type": "",
+        "price_twd": 9880000,
+        "building_ping": 52.02,
+        "land_ping": 13.24,
+        "main_ping": 31.52,
+        "age_years": 32.3,
+        "elevator": "刊登稱有電梯，設備現況待看屋",
+        "amenities": {
+          "採買": [],
+          "交通": [],
+          "醫療": [
+            "🏥 經溪頂寮橋可前往奇美醫院"
+          ],
+          "公園": []
+        },
+        "source": "5168",
+        "url": "https://buy.houseprice.tw/house/37391170_1662188/",
+        "photo_urls": [
+          "https://image.houseprice.tw/p1-hpimage/MTQyOTg5NDJocGltYWdl/79a8bd40ab514aea_1920x1440.jpg"
+        ],
+        "checked_at": "2027-01-02T13:36:26+08:00",
+        "status": "排除",
+        "reasons": [
+          "building_ping不符條件"
+        ],
+        "photo_fingerprints": [
+          {
+            "hash": "eb7234272330191d",
+            "color": [
+              140,
+              118,
+              92
+            ],
+            "ratio": 1.33
+          }
+        ],
+        "dedup_primary": true,
+        "alternate_listings": [],
+        "is_new_listing": false
+      },
+      {
+        "title": "專-台南小魏🔥出價談｜三發夢世代全新可改兩房平車",
+        "address": "",
+        "district": "",
+        "type": "",
+        "price_twd": 11680000,
+        "building_ping": 31.76,
+        "land_ping": 5.05,
+        "main_ping": 14.29,
+        "age_years": 2.6,
+        "elevator": "待確認",
+        "amenities": {
+          "採買": [],
+          "交通": [
+            "🚗 鄰近大灣交流道及未來捷運藍線"
+          ],
+          "醫療": [],
+          "公園": [
+            "🛍️ 近平實公園、南紡購物中心"
+          ]
+        },
+        "source": "5168",
+        "url": "https://buy.houseprice.tw/house/37342506_1662188/",
+        "photo_urls": [
+          "https://image.houseprice.tw/p1-hpimage/MTQ2Mzc4NTZocGltYWdl/cd8f1d527d744819_1385x1039.jpg"
+        ],
+        "checked_at": "2027-01-02T13:36:27+08:00",
+        "status": "排除",
+        "reasons": [
+          "不在指定四區"
+        ],
+        "photo_fingerprints": [
+          {
+            "hash": "c6dc1e5e0ece8a0e",
+            "color": [
+              229,
+              225,
+              217
+            ],
+            "ratio": 1.33
+          }
+        ],
+        "dedup_primary": true,
+        "alternate_listings": [],
+        "is_new_listing": false
+      },
+      {
+        "title": "台南小魏🔥出價談｜永康8米活巷前後雙車｜需整理",
+        "address": "",
+        "district": "",
+        "type": "透天厝",
+        "price_twd": 11800000,
+        "building_ping": 61.97,
+        "land_ping": 21.18,
+        "main_ping": 48.84,
+        "age_years": 32.6,
+        "elevator": "待確認",
+        "amenities": {
+          "採買": [
+            "周邊有全聯、永大夜市及各式餐飲"
+          ],
+          "交通": [],
+          "醫療": [],
+          "公園": [
+            "32.6 年 房屋照片 特色描寫 📍 鄰近探索教育公園"
+          ]
+        },
+        "source": "5168",
+        "url": "https://buy.houseprice.tw/house/37342528_1662188/",
+        "photo_urls": [
+          "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCvgjWPSL9J9HAwx_Wd3TBXjtu3JKoPT4FV1QrWApBi5FsRfHfI7BYtkqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rs3QB1qzhlP20dQWbTXPeiPJpfT6ht43JBkfHZIEYYrhnkoH-bgreuyG3bH_0n8M4u4ncJw8Wjg6jbJ7CWKSNRJAlhmlNw-JqAXdLVNcPRYYeRdAVcK1EUebtA6t4KrpHTw2vMAzJ0suiXctQpwafdJ&width=1024&height=768"
+        ],
+        "checked_at": "2027-01-02T13:36:27+08:00",
+        "status": "排除",
+        "reasons": [
+          "不在指定四區"
+        ],
+        "photo_fingerprints": [
+          {
+            "hash": "164e4d8e4e274f4e",
+            "color": [
+              144,
+              146,
+              143
+            ],
+            "ratio": 1.33
+          }
+        ],
+        "dedup_primary": true,
+        "alternate_listings": [],
+        "is_new_listing": false
+      },
+      {
+        "title": "東區近南紡｜全新未住質感裝潢雙車墅｜買房找丁丁",
+        "address": "",
+        "district": "",
+        "type": "透天厝",
+        "price_twd": 35800000,
+        "building_ping": 72.04,
+        "land_ping": 26.32,
+        "main_ping": 66.04,
+        "age_years": 0.8,
+        "elevator": "待確認",
+        "amenities": {
+          "採買": [
+            "平日到家樂福補貨",
+            "從台南第二家好市多、鐵路地下化綠園道到捷運藍線"
+          ],
+          "交通": [
+            "經東門路可往仁德交流道"
+          ],
+          "醫療": [],
+          "公園": []
+        },
+        "source": "5168",
+        "url": "https://buy.houseprice.tw/house/40192991_1908049/",
+        "photo_urls": [
+          "https://image.houseprice.tw/p1-hpimage/MTQ5NTQ4ODRocGltYWdl/aafbdda812244f5d_1448x1086.png"
+        ],
+        "checked_at": "2027-01-02T13:36:28+08:00",
+        "status": "排除",
+        "reasons": [
+          "不在指定四區"
+        ],
+        "photo_fingerprints": [
+          {
+            "hash": "cb5e7a3b1b0d8f4f",
+            "color": [
+              183,
+              168,
+              151
+            ],
+            "ratio": 1.33
+          }
+        ],
+        "dedup_primary": true,
+        "alternate_listings": [],
+        "is_new_listing": false
+      },
+      {
+        "title": "預售-平轉南科首購｜叁拾睦｜次頂樓2房2衛+車位",
+        "address": "",
+        "district": "",
+        "type": "",
+        "price_twd": 8880000,
+        "building_ping": 23.15,
+        "land_ping": 6.13,
+        "main_ping": 14.83,
+        "age_years": null,
+        "elevator": "待確認",
+        "amenities": {
+          "採買": [
+            "約5分鐘車程可達新市公有市場、全聯及中正路商圈"
+          ],
+          "交通": [
+            "約6分鐘車程可達新市火車站"
+          ],
+          "醫療": [],
+          "公園": [
+            "約3分鐘車程可達新市生態休閒公園"
+          ]
+        },
+        "source": "5168",
+        "url": "https://buy.houseprice.tw/house/40171585_1662188/",
+        "photo_urls": [
+          "https://image.houseprice.tw/p1-hpimage/MTQ4NjM1NzFocGltYWdl/b1ecb014d9be4b9e_1448x1086.jpg"
+        ],
+        "checked_at": "2027-01-02T13:36:29+08:00",
+        "status": "排除",
+        "reasons": [
+          "不在指定四區"
+        ],
+        "photo_fingerprints": [
+          {
+            "hash": "2f63717870707963",
+            "color": [
+              137,
+              147,
+              156
+            ],
+            "ratio": 1.33
+          }
+        ],
+        "dedup_primary": true,
+        "alternate_listings": [],
+        "is_new_listing": false
+      },
+      {
+        "title": "台南小魏🔥正東區只有一間︱全新筏式獨棟雙車墅",
+        "address": "",
+        "district": "",
+        "type": "透天厝",
+        "price_twd": 35800000,
+        "building_ping": 72.04,
+        "land_ping": 26.32,
+        "main_ping": 66.04,
+        "age_years": 0.9,
+        "elevator": "待確認",
+        "amenities": {
+          "採買": [
+            "平日到家樂福補貨",
+            "台南第二家好市多、鐵路地下化綠園道及捷運藍線等發展值得關注"
+          ],
+          "交通": [
+            "經東門路可往仁德交流道"
+          ],
+          "醫療": [],
+          "公園": []
+        },
+        "source": "5168",
+        "url": "https://buy.houseprice.tw/house/39967205_1662188/",
+        "photo_urls": [
+          "https://yccdn.yungching.com.tw/v1/image/?key=NF58Ko5oaCsx1FYIFffVDiERr4NiHnwz8jMzO2uj49yiAXpRU_NI-wGy-rUksgukqVhtUUJ4lA_cF1mBh5MY1RWd5eEaa7mn9qxu8f6s-rs3QB1qzhlP20dQWbTXPeiPJpfT6ht43JBkfHZIEYYrhnkoH-bgreuyG3bH_0n8M4u4ncJw8Wjg6jbJ7CWKSNRJAlhmlNw-JqAXdLVNcPRYYeRdAVcK1EUebtA6t4KrpHTw2vMAzJ0suiXctQpwafdJ&width=1024&height=768"
+        ],
+        "checked_at": "2027-01-02T13:36:30+08:00",
+        "status": "排除",
+        "reasons": [
+          "不在指定四區"
+        ],
+        "photo_fingerprints": [
+          {
+            "hash": "848e697171698c9e",
+            "color": [
+              180,
+              174,
+              169
+            ],
+            "ratio": 1.33
+          }
+        ],
+        "dedup_primary": true,
+        "alternate_listings": [],
+        "is_new_listing": false
+      },
+      {
+        "title": "安南大面寬孝親傳統車墅",
+        "address": "台南市安南區安和路一段",
+        "district": "安南區",
+        "type": "別墅",
+        "price_twd": 11800000,
+        "building_ping": 29.96,
+        "land_ping": 28.77,
+        "main_ping": 29.96,
+        "age_years": 47.0,
+        "elevator": "待確認",
+        "amenities": {
+          "採買": [],
+          "交通": [],
+          "醫療": [],
+          "公園": []
+        },
+        "source": "5168",
+        "url": "https://buy.houseprice.tw/house/39927407_1049004/",
+        "photo_urls": [
+          "https://image.houseprice.tw/p1-hpimage/MTQ2NzQxODZocGltYWdl/ce83877848ed4146_1448x1086.png"
+        ],
+        "checked_at": "2027-01-02T13:36:31+08:00",
+        "status": "排除",
+        "reasons": [
+          "building_ping不符條件"
+        ],
+        "photo_fingerprints": [
+          {
+            "hash": "1c10406969783136",
+            "color": [
+              209,
+              181,
+              170
+            ],
+            "ratio": 1.33
+          }
+        ],
+        "dedup_primary": true,
+        "alternate_listings": [],
+        "is_new_listing": true
+      },
+      {
+        "title": "專)台南小魏🔥永康復華朝南邊間｜自有花園雙車墅",
+        "address": "",
+        "district": "",
+        "type": "透天厝",
+        "price_twd": 15880000,
+        "building_ping": 62.01,
+        "land_ping": 31.29,
+        "main_ping": 58.41,
+        "age_years": 33.1,
+        "elevator": "待確認",
+        "amenities": {
+          "採買": [],
+          "交通": [],
+          "醫療": [],
+          "公園": []
+        },
+        "source": "5168",
+        "url": "https://buy.houseprice.tw/house/39673340_1662188/",
+        "photo_urls": [
+          "https://image.houseprice.tw/p1-hpimage/MTQ0NDk2MDBocGltYWdl/2d1d866955c74492_1448x1086.jpg"
+        ],
+        "checked_at": "2027-01-02T13:36:31+08:00",
+        "status": "排除",
+        "reasons": [
+          "不在指定四區"
+        ],
+        "photo_fingerprints": [
+          {
+            "hash": "18779289e94896c5",
+            "color": [
+              183,
+              176,
+              170
+            ],
+            "ratio": 1.33
+          }
+        ],
+        "dedup_primary": true,
+        "alternate_listings": [],
+        "is_new_listing": true
+      },
+      {
+        "title": "${title}",
+        "address": "",
+        "district": "",
+        "type": "",
+        "price_twd": null,
+        "building_ping": null,
+        "land_ping": null,
+        "main_ping": null,
+        "age_years": null,
+        "elevator": "待確認",
+        "amenities": {
+          "採買": [],
+          "交通": [
+            " 交通 學校 購物 餐飲 醫院 公園 銀行 捷運 公車 國小 國中 幼兒園 醫院 藥店 此區域暫無信息 "
+          ],
+          "醫療": [
+            "的新房 地圖&街景 地圖 交通 學校 購物 餐飲 醫院 公園 銀行 <iframe id=\"detail",
+            "</iframe> 周邊 交通 學校 購物 餐飲 醫院 公園 銀行 捷運 公車 國小 國中 幼兒園 醫院"
+          ],
+          "公園": [
+            "item.value} 生活機能 近便 利商店 近公園 綠地 近學校 行業資質 所屬公司： 台灣房屋-先",
+            " 地圖&街景 地圖 交通 學校 購物 餐飲 醫院 公園 銀行 <iframe id=\"detail-ma"
+          ]
+        },
+        "source": "591",
+        "url": "https://sale.591.com.tw/home/house/detail/2/20952099.html",
+        "photo_urls": [
+          "https://img2.591.com.tw/house/2026/10/20/179248143017830909.jpg!1000x.water2.jpg"
+        ],
+        "checked_at": "2027-01-02T13:36:39+08:00",
+        "status": "排除",
+        "reasons": [
+          "不在指定四區"
+        ],
+        "photo_fingerprints": [
+          {
+            "hash": "8cf8d0989cfc1c4e",
+            "color": [
+              150,
+              144,
+              132
+            ],
+            "ratio": 1.33
+          }
+        ],
+        "dedup_primary": true,
+        "alternate_listings": [],
+        "is_new_listing": true
+      },
+      {
+        "title": "${title}",
+        "address": "",
+        "district": "",
+        "type": "",
+        "price_twd": null,
+        "building_ping": null,
+        "land_ping": null,
+        "main_ping": null,
+        "age_years": null,
+        "elevator": "刊登稱有電梯，設備現況待看屋",
+        "amenities": {
+          "採買": [
+            "value} 生 活 機能 近 便利商店 近傳 統市場 近公園綠地 近 學 校 附近交通 大業路公車站 "
+          ],
+          "交通": [
+            " 統市場 近公園綠地 近 學 校 附近交通 大業路公車站 北投捷運站 行業資質 所屬公司： 住商不動產-",
+            " 交通 學校 購物 餐飲 醫院 公園 銀行 捷運 公車 國小 國中 幼兒園 醫院 藥店 此區域暫無信息 "
+          ],
+          "醫療": [
+            "的新房 地圖&街景 地圖 交通 學校 購物 餐飲 醫院 公園 銀行 <iframe id=\"detail",
+            "</iframe> 周邊 交通 學校 購物 餐飲 醫院 公園 銀行 捷運 公車 國小 國中 幼兒園 醫院"
+          ],
+          "公園": [
+            "e} 生 活 機能 近 便利商店 近傳 統市場 近公園綠地 近 學 校 附近交通 大業路公車站 北投捷運",
+            " 地圖&街景 地圖 交通 學校 購物 餐飲 醫院 公園 銀行 <iframe id=\"detail-ma"
+          ]
+        },
+        "source": "591",
+        "url": "https://sale.591.com.tw/home/house/detail/2/21316373.html",
+        "photo_urls": [
+          "https://img2.591.com.tw/house/2026/11/28/179583313164119603.png!1000x.water2.png"
+        ],
+        "checked_at": "2027-01-02T13:36:42+08:00",
+        "status": "排除",
+        "reasons": [
+          "不在指定四區"
+        ],
+        "photo_fingerprints": [
+          {
+            "hash": "dcd698981c1492eb",
+            "color": [
+              107,
+              119,
+              129
+            ],
+            "ratio": 1.41
+          }
+        ],
+        "dedup_primary": true,
+        "alternate_listings": [],
+        "is_new_listing": true
+      },
+      {
+        "title": "${title}",
+        "address": "",
+        "district": "",
+        "type": "",
+        "price_twd": null,
+        "building_ping": null,
+        "land_ping": null,
+        "main_ping": null,
+        "age_years": null,
+        "elevator": "刊登稱有電梯，設備現況待看屋",
+        "amenities": {
+          "採買": [
+            "m.value} 生 活機能 近便 利商店 近傳統市場 近百貨公司 近公 園綠地 近 夜 市 附近交通 ",
+            "👍一層一戶 出電梯就到家 隱密性極高㊙️ 👍近雙連市場 採買方便 👍晶華酒店 新光三越 誠品南西商圈 中"
+          ],
+          "交通": [
+            " 交通 學校 購物 餐飲 醫院 公園 銀行 捷運 公車 國小 國中 幼兒園 醫院 藥店 此區域暫無信息 "
+          ],
+          "醫療": [
+            "的新房 地圖&街景 地圖 交通 學校 購物 餐飲 醫院 公園 銀行 <iframe id=\"detail",
+            "</iframe> 周邊 交通 學校 購物 餐飲 醫院 公園 銀行 捷運 公車 國小 國中 幼兒園 醫院"
+          ],
+          "公園": [
+            " 地圖&街景 地圖 交通 學校 購物 餐飲 醫院 公園 銀行 <iframe id=\"detail-ma",
+            "frame> 周邊 交通 學校 購物 餐飲 醫院 公園 銀行 捷運 公車 國小 國中 幼兒園 醫院 藥店"
+          ]
+        },
+        "source": "591",
+        "url": "https://sale.591.com.tw/home/house/detail/2/21042252.html",
+        "photo_urls": [
+          "https://img2.591.com.tw/house/2026/10/08/179145850522055800.jpg!1000x.water2.jpg"
+        ],
+        "checked_at": "2027-01-02T13:36:44+08:00",
+        "status": "排除",
+        "reasons": [
+          "不在指定四區"
+        ],
+        "photo_fingerprints": [
+          {
+            "hash": "c3c6c646cc8e8f69",
+            "color": [
+              140,
+              129,
+              118
+            ],
+            "ratio": 1.78
+          }
+        ],
+        "dedup_primary": true,
+        "alternate_listings": [],
+        "is_new_listing": true
+      },
+      {
+        "title": "${title}",
+        "address": "",
+        "district": "",
+        "type": "",
+        "price_twd": null,
+        "building_ping": null,
+        "land_ping": null,
+        "main_ping": null,
+        "age_years": null,
+        "elevator": "刊登稱有電梯，設備現況待看屋",
+        "amenities": {
+          "採買": [
+            ".value} 生 活機能 近便利 商店 近傳 統市場 近百貨公司 近公園綠地 近學校 近醫療機構 近夜",
+            "快速看清關鍵、做出正確判斷」的工作方式、進入房地產市場後"
+          ],
+          "交通": [
+            " 交通 學校 購物 餐飲 醫院 公園 銀行 捷運 公車 國小 國中 幼兒園 醫院 藥店 此區域暫無信息 "
+          ],
+          "醫療": [
+            "的新房 地圖&街景 地圖 交通 學校 購物 餐飲 醫院 公園 銀行 <iframe id=\"detail",
+            "</iframe> 周邊 交通 學校 購物 餐飲 醫院 公園 銀行 捷運 公車 國小 國中 幼兒園 醫院"
+          ],
+          "公園": [
+            "活機能 近便利 商店 近傳 統市場 近百貨公司 近公園綠地 近學校 近醫療機構 近夜市 附近交通 信義安",
+            " 地圖&街景 地圖 交通 學校 購物 餐飲 醫院 公園 銀行 <iframe id=\"detail-ma"
+          ]
+        },
+        "source": "591",
+        "url": "https://sale.591.com.tw/home/house/detail/2/21421805.html",
+        "photo_urls": [
+          "https://img2.591.com.tw/house/2026/12/13/179717759647465904.jpg!1000x.water2.jpg"
+        ],
+        "checked_at": "2027-01-02T13:36:45+08:00",
+        "status": "排除",
+        "reasons": [
+          "不在指定四區"
+        ],
+        "photo_fingerprints": [
+          {
+            "hash": "f3726467676761d5",
+            "color": [
+              147,
+              146,
+              141
+            ],
+            "ratio": 1.33
+          }
+        ],
+        "dedup_primary": true,
+        "alternate_listings": [],
+        "is_new_listing": true
       }
     ],
-    "requests": 4,
+    "requests": 43,
     "failures": 0,
     "unverified_count": 2
   },
@@ -1019,7 +4686,7 @@
       "price_twd": null,
       "building_ping": 128.5,
       "land_ping": 46.05,
-      "age_years": 19.9,
+      "age_years": 20.0,
       "elevator": "刊登稱有電梯，設備現況待看屋",
       "address": "台南市安平區府前三街住宅",
       "type": "",
@@ -1028,7 +4695,7 @@
       "url": "https://buy.yungching.com.tw/house/7511574",
       "group": "pending",
       "seen": true,
-      "last_seen": "2026-12-27T15:59:39+08:00"
+      "last_seen": "2027-01-02T13:35:46+08:00"
     },
     "buy.yungching.com.tw/house/7315384": {
       "price_twd": null,
@@ -1043,7 +4710,7 @@
       "url": "https://buy.yungching.com.tw/house/7315384",
       "group": "pending",
       "seen": true,
-      "last_seen": "2026-12-27T15:59:41+08:00"
+      "last_seen": "2027-01-02T13:36:06+08:00"
     },
     "buy.yungching.com.tw/house/7529150": {
       "price_twd": null,
@@ -1058,7 +4725,7 @@
       "url": "https://buy.yungching.com.tw/house/7529150",
       "group": "pending",
       "seen": true,
-      "last_seen": "2026-12-27T15:59:47+08:00"
+      "last_seen": "2027-01-02T13:36:00+08:00"
     },
     "buy.yungching.com.tw/house/7138166": {
       "price_twd": null,
@@ -1079,7 +4746,7 @@
       "price_twd": null,
       "building_ping": 82.93,
       "land_ping": 38.76,
-      "age_years": 15.5,
+      "age_years": 15.6,
       "elevator": "刊登稱有電梯，設備現況待看屋",
       "address": "台南市中西區衛民街住宅",
       "type": "",
@@ -1088,13 +4755,13 @@
       "url": "https://buy.yungching.com.tw/house/7465019",
       "group": "excluded",
       "seen": true,
-      "last_seen": "2026-12-27T15:59:40+08:00"
+      "last_seen": "2027-01-02T13:35:46+08:00"
     },
     "buy.yungching.com.tw/house/7581383": {
       "price_twd": null,
       "building_ping": 64.84,
       "land_ping": 22.04,
-      "age_years": 1.9,
+      "age_years": 2.0,
       "elevator": "刊登稱有電梯，設備現況待看屋",
       "address": "",
       "type": "",
@@ -1103,7 +4770,7 @@
       "url": "https://buy.yungching.com.tw/house/7581383",
       "group": "excluded",
       "seen": true,
-      "last_seen": "2026-12-27T15:59:42+08:00"
+      "last_seen": "2027-01-02T13:35:53+08:00"
     },
     "buy.yungching.com.tw/house/7605922": {
       "price_twd": null,
@@ -1154,7 +4821,7 @@
       "price_twd": null,
       "building_ping": 102.65,
       "land_ping": 37.37,
-      "age_years": 8.9,
+      "age_years": 9.0,
       "elevator": "刊登稱有電梯，設備現況待看屋",
       "address": "台南市安南區頂安街住宅",
       "type": "",
@@ -1163,7 +4830,7 @@
       "url": "https://buy.yungching.com.tw/house/7626160",
       "group": "excluded",
       "seen": true,
-      "last_seen": "2026-12-27T15:59:47+08:00"
+      "last_seen": "2027-01-02T13:35:52+08:00"
     },
     "buy.yungching.com.tw/house/7529137": {
       "price_twd": null,
@@ -1193,13 +4860,13 @@
       "url": "https://buy.yungching.com.tw/house/7584247",
       "group": "excluded",
       "seen": true,
-      "last_seen": "2026-12-27T15:59:49+08:00"
+      "last_seen": "2027-01-02T13:36:07+08:00"
     },
     "buy.yungching.com.tw/house/7618395": {
       "price_twd": null,
       "building_ping": 30.62,
       "land_ping": 4.02,
-      "age_years": 32.5,
+      "age_years": 32.6,
       "elevator": "刊登稱有電梯，設備現況待看屋",
       "address": "",
       "type": "",
@@ -1208,13 +4875,13 @@
       "url": "https://buy.yungching.com.tw/house/7618395",
       "group": "excluded",
       "seen": true,
-      "last_seen": "2026-12-27T15:59:51+08:00"
+      "last_seen": "2027-01-02T13:35:58+08:00"
     },
     "buy.yungching.com.tw/house/7630118": {
       "price_twd": null,
       "building_ping": 125.32,
       "land_ping": 38.26,
-      "age_years": 11.0,
+      "age_years": 11.1,
       "elevator": "刊登稱有電梯，設備現況待看屋",
       "address": "",
       "type": "",
@@ -1223,13 +4890,13 @@
       "url": "https://buy.yungching.com.tw/house/7630118",
       "group": "excluded",
       "seen": true,
-      "last_seen": "2026-12-27T15:59:51+08:00"
+      "last_seen": "2027-01-02T13:36:03+08:00"
     },
     "buy.yungching.com.tw/house/7529146": {
       "price_twd": null,
       "building_ping": 66.6,
       "land_ping": 35.04,
-      "age_years": 2.7,
+      "age_years": 2.8,
       "elevator": "刊登稱有電梯，設備現況待看屋",
       "address": "",
       "type": "",
@@ -1238,7 +4905,7 @@
       "url": "https://buy.yungching.com.tw/house/7529146",
       "group": "excluded",
       "seen": true,
-      "last_seen": "2026-12-27T15:59:52+08:00"
+      "last_seen": "2027-01-02T13:35:50+08:00"
     },
     "buy.yungching.com.tw/house/7631331": {
       "price_twd": null,
@@ -1259,7 +4926,7 @@
       "price_twd": null,
       "building_ping": 74.98,
       "land_ping": 26.71,
-      "age_years": 5.0,
+      "age_years": 5.1,
       "elevator": "刊登稱有電梯，設備現況待看屋",
       "address": "台南市安平區健康四街住店",
       "type": "",
@@ -1268,7 +4935,7 @@
       "url": "https://buy.yungching.com.tw/house/7631601",
       "group": "excluded",
       "seen": true,
-      "last_seen": "2026-12-27T15:59:54+08:00"
+      "last_seen": "2027-01-02T13:35:54+08:00"
     },
     "buy.yungching.com.tw/house/7395913": {
       "price_twd": null,
@@ -1289,7 +4956,7 @@
       "price_twd": null,
       "building_ping": 39.72,
       "land_ping": 6.15,
-      "age_years": 4.2,
+      "age_years": 4.3,
       "elevator": "刊登稱有電梯，設備現況待看屋",
       "address": "",
       "type": "",
@@ -1298,7 +4965,7 @@
       "url": "https://buy.yungching.com.tw/house/7571939",
       "group": "excluded",
       "seen": true,
-      "last_seen": "2026-12-27T15:59:55+08:00"
+      "last_seen": "2027-01-02T13:35:59+08:00"
     },
     "buy.houseprice.tw/house/40185346_1501808": {
       "price_twd": 8880000,
@@ -1313,7 +4980,7 @@
       "url": "https://buy.houseprice.tw/house/40185346_1501808/",
       "group": "excluded",
       "seen": true,
-      "last_seen": "2026-12-27T16:00:33+08:00"
+      "last_seen": "2027-01-02T13:36:17+08:00"
     },
     "buy.houseprice.tw/house/38259752_1908049": {
       "price_twd": 14800000,
@@ -1328,7 +4995,7 @@
       "url": "https://buy.houseprice.tw/house/38259752_1908049/",
       "group": "excluded",
       "seen": true,
-      "last_seen": "2026-12-27T16:00:34+08:00"
+      "last_seen": "2027-01-02T13:36:18+08:00"
     },
     "buy.houseprice.tw/house/39672900_1908049": {
       "price_twd": 15880000,
@@ -1358,22 +5025,22 @@
       "url": "https://buy.houseprice.tw/house/37123804_1908049/",
       "group": "excluded",
       "seen": true,
-      "last_seen": "2026-12-27T16:00:35+08:00"
+      "last_seen": "2027-01-02T13:36:19+08:00"
     },
     "buy.houseprice.tw/house/34961809_1908049": {
-      "price_twd": 15880000,
-      "building_ping": 50.06,
-      "land_ping": 7.46,
-      "age_years": 9.8,
+      "price_twd": 31600000,
+      "building_ping": 68.42,
+      "land_ping": 11.77,
+      "age_years": 8.0,
       "elevator": "刊登稱有電梯，設備現況待看屋",
       "address": "",
       "type": "",
-      "title": "出價就談‼️東橋總圖良勳夢公園三房平車｜買房找丁丁",
+      "title": "東區副都心⭐富立真邦花園三房平車｜買房找丁丁",
       "source": "5168",
       "url": "https://buy.houseprice.tw/house/34961809_1908049/",
       "group": "excluded",
       "seen": true,
-      "last_seen": "2026-12-27T16:00:36+08:00"
+      "last_seen": "2027-01-02T13:36:20+08:00"
     },
     "buy.houseprice.tw/house/38674507_1662188": {
       "price_twd": 19800000,
@@ -1448,7 +5115,7 @@
       "url": "https://buy.houseprice.tw/house/38547556_1908049/",
       "group": "excluded",
       "seen": true,
-      "last_seen": "2026-12-27T16:00:39+08:00"
+      "last_seen": "2027-01-02T13:36:21+08:00"
     },
     "buy.houseprice.tw/house/38372271_1908049": {
       "price_twd": 11900000,
@@ -1463,22 +5130,22 @@
       "url": "https://buy.houseprice.tw/house/38372271_1908049/",
       "group": "excluded",
       "seen": true,
-      "last_seen": "2026-12-27T16:00:40+08:00"
+      "last_seen": "2027-01-02T13:36:22+08:00"
     },
     "buy.houseprice.tw/house/37121868_1908049": {
-      "price_twd": 10880000,
-      "building_ping": 36.32,
-      "land_ping": 3.67,
-      "age_years": 13.2,
+      "price_twd": 11280000,
+      "building_ping": 28.95,
+      "land_ping": 3.37,
+      "age_years": 6.0,
       "elevator": "刊登稱有電梯，設備現況待看屋",
-      "address": "台南市中西區中華西路二段",
+      "address": "台南市北區海安路三段",
       "type": "",
-      "title": "低於實登‼️皇龍湖美天河溫馨兩房平車｜買房找丁丁",
+      "title": "鄭仔寮⭐遠雄新源邸1＋1公園景觀宅｜買房找丁丁",
       "source": "5168",
       "url": "https://buy.houseprice.tw/house/37121868_1908049/",
       "group": "excluded",
       "seen": true,
-      "last_seen": "2026-12-27T16:00:40+08:00"
+      "last_seen": "2027-01-02T13:36:23+08:00"
     },
     "buy.houseprice.tw/house/37513732_1662188": {
       "price_twd": 9880000,
@@ -1493,22 +5160,22 @@
       "url": "https://buy.houseprice.tw/house/37513732_1662188/",
       "group": "excluded",
       "seen": true,
-      "last_seen": "2026-12-27T16:00:41+08:00"
+      "last_seen": "2027-01-02T13:36:24+08:00"
     },
     "buy.houseprice.tw/house/32408874_1662188": {
-      "price_twd": 15880000,
-      "building_ping": 50.06,
-      "land_ping": 7.46,
-      "age_years": 10.0,
-      "elevator": "刊登稱有電梯，設備現況待看屋",
+      "price_twd": 19800000,
+      "building_ping": 51.8,
+      "land_ping": 21.96,
+      "age_years": 7.1,
+      "elevator": "待確認",
       "address": "",
-      "type": "",
-      "title": "專-台南小魏🔥屋主想賣-東橋良勳夢公園三房平車",
+      "type": "透天厝",
+      "title": "台南小魏🔥永康鹽行｜近南科｜輕屋齡大面寬雙車透天",
       "source": "5168",
       "url": "https://buy.houseprice.tw/house/32408874_1662188/",
       "group": "excluded",
       "seen": true,
-      "last_seen": "2026-12-27T16:00:42+08:00"
+      "last_seen": "2027-01-02T13:36:25+08:00"
     },
     "buy.houseprice.tw/house/37391170_1662188": {
       "price_twd": 9880000,
@@ -1523,7 +5190,7 @@
       "url": "https://buy.houseprice.tw/house/37391170_1662188/",
       "group": "excluded",
       "seen": true,
-      "last_seen": "2026-12-27T16:00:43+08:00"
+      "last_seen": "2027-01-02T13:36:26+08:00"
     },
     "buy.houseprice.tw/house/37342506_1662188": {
       "price_twd": 11680000,
@@ -1538,7 +5205,7 @@
       "url": "https://buy.houseprice.tw/house/37342506_1662188/",
       "group": "excluded",
       "seen": true,
-      "last_seen": "2026-12-27T16:00:43+08:00"
+      "last_seen": "2027-01-02T13:36:27+08:00"
     },
     "buy.houseprice.tw/house/37342528_1662188": {
       "price_twd": 11800000,
@@ -1553,7 +5220,7 @@
       "url": "https://buy.houseprice.tw/house/37342528_1662188/",
       "group": "excluded",
       "seen": true,
-      "last_seen": "2026-12-27T16:00:44+08:00"
+      "last_seen": "2027-01-02T13:36:27+08:00"
     },
     "buy.houseprice.tw/house/40192991_1908049": {
       "price_twd": 35800000,
@@ -1568,7 +5235,7 @@
       "url": "https://buy.houseprice.tw/house/40192991_1908049/",
       "group": "excluded",
       "seen": true,
-      "last_seen": "2026-12-27T16:00:45+08:00"
+      "last_seen": "2027-01-02T13:36:28+08:00"
     },
     "buy.houseprice.tw/house/40171585_1662188": {
       "price_twd": 8880000,
@@ -1583,7 +5250,7 @@
       "url": "https://buy.houseprice.tw/house/40171585_1662188/",
       "group": "excluded",
       "seen": true,
-      "last_seen": "2026-12-27T16:00:45+08:00"
+      "last_seen": "2027-01-02T13:36:29+08:00"
     },
     "buy.houseprice.tw/house/39967205_1662188": {
       "price_twd": 35800000,
@@ -1598,7 +5265,7 @@
       "url": "https://buy.houseprice.tw/house/39967205_1662188/",
       "group": "excluded",
       "seen": true,
-      "last_seen": "2026-12-27T16:00:46+08:00"
+      "last_seen": "2027-01-02T13:36:30+08:00"
     },
     "sale.591.com.tw/home/house/detail/2/21233548.html": {
       "price_twd": null,
@@ -1679,7 +5346,7 @@
       "price_twd": 43880000,
       "building_ping": 106.34,
       "land_ping": 45.02,
-      "age_years": 15.1,
+      "age_years": 15.2,
       "elevator": null,
       "address": "台南市中西區西賢一街（門牌未公開核實）",
       "type": "透天別墅（刊登）",
@@ -1688,7 +5355,7 @@
       "url": "https://www.hbhousing.com.tw/detail?sn=GS162109",
       "group": "reviewed",
       "seen": true,
-      "last_seen": "2026-12-27"
+      "last_seen": "2027-01-01"
     },
     "www.sinyi.com.tw/buy/house/0455VK": {
       "price_twd": 39880000,
@@ -1703,7 +5370,7 @@
       "url": "https://www.sinyi.com.tw/buy/house/0455VK",
       "group": "reviewed",
       "seen": true,
-      "last_seen": "2026-12-27"
+      "last_seen": "2027-01-01"
     },
     "sale.591.com.tw/home/house/detail/2/21222994.html": {
       "price_twd": null,
@@ -1764,19 +5431,259 @@
       "group": "excluded",
       "seen": true,
       "last_seen": "2026-12-29T08:20:32+08:00"
+    },
+    "buy.houseprice.tw/house/37666885_1662188": {
+      "price_twd": 29800000,
+      "building_ping": 101.1,
+      "land_ping": 51.12,
+      "age_years": 13.2,
+      "elevator": "刊登稱有電梯，設備現況待看屋",
+      "address": "台南市安南區環館五路",
+      "type": "透天厝",
+      "title": "台南小魏🔥亞太球場旁｜太子花博臨路百坪邊間四車墅",
+      "source": "5168",
+      "url": "https://buy.houseprice.tw/house/37666885_1662188/",
+      "group": "listings",
+      "seen": true,
+      "last_seen": "2027-01-02T13:36:23+08:00"
+    },
+    "buy.houseprice.tw/house/39297767_1662188": {
+      "price_twd": 46800000,
+      "building_ping": 125.21,
+      "land_ping": 81.43,
+      "age_years": 13.0,
+      "elevator": "刊登稱有電梯，設備現況待看屋",
+      "address": "台南市安南區環館路",
+      "type": "別墅",
+      "title": "台南小魏🔥安南亞太棒球場帝王朝南臨路五車電梯豪邸",
+      "source": "5168",
+      "url": "https://buy.houseprice.tw/house/39297767_1662188/",
+      "group": "listings",
+      "seen": true,
+      "last_seen": "2027-01-02T13:36:32+08:00"
+    },
+    "buy.yungching.com.tw/house/7605411": {
+      "price_twd": null,
+      "building_ping": 44.73,
+      "land_ping": 4.3,
+      "age_years": 32.7,
+      "elevator": "刊登稱有電梯，設備現況待看屋",
+      "address": "",
+      "type": "",
+      "title": "東區優質電梯3+1房｜低公設、自住首選",
+      "source": "永慶",
+      "url": "https://buy.yungching.com.tw/house/7605411",
+      "group": "excluded",
+      "seen": true,
+      "last_seen": "2027-01-02T13:35:47+08:00"
+    },
+    "buy.yungching.com.tw/house/7592138": {
+      "price_twd": null,
+      "building_ping": 16.71,
+      "land_ping": 1.26,
+      "age_years": 30.0,
+      "elevator": "刊登稱有電梯，設備現況待看屋",
+      "address": "台南市中西區民生路二段住宅",
+      "type": "",
+      "title": "運河星鑽特區低總價採光電梯一房一廳",
+      "source": "永慶",
+      "url": "https://buy.yungching.com.tw/house/7592138",
+      "group": "excluded",
+      "seen": true,
+      "last_seen": "2027-01-02T13:35:48+08:00"
+    },
+    "buy.yungching.com.tw/house/7652807": {
+      "price_twd": null,
+      "building_ping": 27.12,
+      "land_ping": 4.88,
+      "age_years": 34.2,
+      "elevator": "刊登稱有電梯，設備現況待看屋",
+      "address": "",
+      "type": "",
+      "title": "成大新樓商圈後甲學區雙房電梯華廈",
+      "source": "永慶",
+      "url": "https://buy.yungching.com.tw/house/7652807",
+      "group": "excluded",
+      "seen": true,
+      "last_seen": "2027-01-02T13:35:49+08:00"
+    },
+    "buy.yungching.com.tw/house/7297904": {
+      "price_twd": null,
+      "building_ping": 54.62,
+      "land_ping": 27.4,
+      "age_years": 4.6,
+      "elevator": "刊登稱有電梯，設備現況待看屋",
+      "address": "台南市北區大興街住宅",
+      "type": "",
+      "title": "出價談全新竣工｜北區電梯豪墅｜使用坪效大(C)",
+      "source": "永慶",
+      "url": "https://buy.yungching.com.tw/house/7297904",
+      "group": "excluded",
+      "seen": true,
+      "last_seen": "2027-01-02T13:35:55+08:00"
+    },
+    "buy.yungching.com.tw/house/7561141": {
+      "price_twd": null,
+      "building_ping": 39.12,
+      "land_ping": 10.43,
+      "age_years": 3.1,
+      "elevator": "刊登稱有電梯，設備現況待看屋",
+      "address": "",
+      "type": "",
+      "title": "新市南科「鄉景臻品」輕屋齡採光四房平車電梯華廈",
+      "source": "永慶",
+      "url": "https://buy.yungching.com.tw/house/7561141",
+      "group": "excluded",
+      "seen": true,
+      "last_seen": "2027-01-02T13:35:56+08:00"
+    },
+    "buy.yungching.com.tw/house/7630098": {
+      "price_twd": null,
+      "building_ping": 119.71,
+      "land_ping": 36.49,
+      "age_years": 11.1,
+      "elevator": "刊登稱有電梯，設備現況待看屋",
+      "address": "",
+      "type": "",
+      "title": "近南科10年屋有電梯12間陽台套房",
+      "source": "永慶",
+      "url": "https://buy.yungching.com.tw/house/7630098",
+      "group": "excluded",
+      "seen": true,
+      "last_seen": "2027-01-02T13:36:01+08:00"
+    },
+    "buy.yungching.com.tw/house/7564274": {
+      "price_twd": null,
+      "building_ping": 155.59,
+      "land_ping": 66.3,
+      "age_years": 24.3,
+      "elevator": "刊登稱有電梯，設備現況待看屋",
+      "address": "台南市北區文成三路住宅",
+      "type": "",
+      "title": "🎈文成三路地66坪電梯朝南別墅",
+      "source": "永慶",
+      "url": "https://buy.yungching.com.tw/house/7564274",
+      "group": "excluded",
+      "seen": true,
+      "last_seen": "2027-01-02T13:36:04+08:00"
+    },
+    "buy.houseprice.tw/house/32534758_1925660": {
+      "price_twd": 7500000,
+      "building_ping": 36.08,
+      "land_ping": 4.72,
+      "age_years": 26.0,
+      "elevator": "刊登稱有電梯，設備現況待看屋",
+      "address": "",
+      "type": "",
+      "title": "出價就談│近永康車站│次頂樓三房│一樓平面車位",
+      "source": "5168",
+      "url": "https://buy.houseprice.tw/house/32534758_1925660/",
+      "group": "excluded",
+      "seen": true,
+      "last_seen": "2027-01-02T13:36:19+08:00"
+    },
+    "buy.houseprice.tw/house/39927407_1049004": {
+      "price_twd": 11800000,
+      "building_ping": 29.96,
+      "land_ping": 28.77,
+      "age_years": 47.0,
+      "elevator": "待確認",
+      "address": "台南市安南區安和路一段",
+      "type": "別墅",
+      "title": "安南大面寬孝親傳統車墅",
+      "source": "5168",
+      "url": "https://buy.houseprice.tw/house/39927407_1049004/",
+      "group": "excluded",
+      "seen": true,
+      "last_seen": "2027-01-02T13:36:31+08:00"
+    },
+    "buy.houseprice.tw/house/39673340_1662188": {
+      "price_twd": 15880000,
+      "building_ping": 62.01,
+      "land_ping": 31.29,
+      "age_years": 33.1,
+      "elevator": "待確認",
+      "address": "",
+      "type": "透天厝",
+      "title": "專)台南小魏🔥永康復華朝南邊間｜自有花園雙車墅",
+      "source": "5168",
+      "url": "https://buy.houseprice.tw/house/39673340_1662188/",
+      "group": "excluded",
+      "seen": true,
+      "last_seen": "2027-01-02T13:36:31+08:00"
+    },
+    "sale.591.com.tw/home/house/detail/2/20952099.html": {
+      "price_twd": null,
+      "building_ping": null,
+      "land_ping": null,
+      "age_years": null,
+      "elevator": "待確認",
+      "address": "",
+      "type": "",
+      "title": "${title}",
+      "source": "591",
+      "url": "https://sale.591.com.tw/home/house/detail/2/20952099.html",
+      "group": "excluded",
+      "seen": true,
+      "last_seen": "2027-01-02T13:36:39+08:00"
+    },
+    "sale.591.com.tw/home/house/detail/2/21316373.html": {
+      "price_twd": null,
+      "building_ping": null,
+      "land_ping": null,
+      "age_years": null,
+      "elevator": "刊登稱有電梯，設備現況待看屋",
+      "address": "",
+      "type": "",
+      "title": "${title}",
+      "source": "591",
+      "url": "https://sale.591.com.tw/home/house/detail/2/21316373.html",
+      "group": "excluded",
+      "seen": true,
+      "last_seen": "2027-01-02T13:36:42+08:00"
+    },
+    "sale.591.com.tw/home/house/detail/2/21042252.html": {
+      "price_twd": null,
+      "building_ping": null,
+      "land_ping": null,
+      "age_years": null,
+      "elevator": "刊登稱有電梯，設備現況待看屋",
+      "address": "",
+      "type": "",
+      "title": "${title}",
+      "source": "591",
+      "url": "https://sale.591.com.tw/home/house/detail/2/21042252.html",
+      "group": "excluded",
+      "seen": true,
+      "last_seen": "2027-01-02T13:36:44+08:00"
+    },
+    "sale.591.com.tw/home/house/detail/2/21421805.html": {
+      "price_twd": null,
+      "building_ping": null,
+      "land_ping": null,
+      "age_years": null,
+      "elevator": "刊登稱有電梯，設備現況待看屋",
+      "address": "",
+      "type": "",
+      "title": "${title}",
+      "source": "591",
+      "url": "https://sale.591.com.tw/home/house/detail/2/21421805.html",
+      "group": "excluded",
+      "seen": true,
+      "last_seen": "2027-01-02T13:36:45+08:00"
     }
   },
   "listing_changes": [
     {
-      "title": "宗大湖美霞觀｜西賢一街角窗電梯雙車別墅（優先候選）",
-      "url": "https://www.hbhousing.com.tw/detail?sn=GS162109",
+      "title": "台南小魏🔥亞太球場旁｜太子花博臨路百坪邊間四車墅",
+      "url": "https://buy.houseprice.tw/house/37666885_1662188/",
       "updates": [
         "首次收錄（不等於剛上市）"
       ]
     },
     {
-      "title": "海佃路三段電梯店住（混合用途，非純住宅推薦）",
-      "url": "https://www.sinyi.com.tw/buy/house/0455VK",
+      "title": "台南小魏🔥安南亞太棒球場帝王朝南臨路五車電梯豪邸",
+      "url": "https://buy.houseprice.tw/house/39297767_1662188/",
       "updates": [
         "首次收錄（不等於剛上市）"
       ]
@@ -1784,6 +5691,7 @@
   ],
   "known_listing_keys": [
     "buy.houseprice.tw/house/32408874_1662188",
+    "buy.houseprice.tw/house/32534758_1925660",
     "buy.houseprice.tw/house/34961809_1908049",
     "buy.houseprice.tw/house/37121868_1908049",
     "buy.houseprice.tw/house/37123804_1908049",
@@ -1791,6 +5699,7 @@
     "buy.houseprice.tw/house/37342528_1662188",
     "buy.houseprice.tw/house/37391170_1662188",
     "buy.houseprice.tw/house/37513732_1662188",
+    "buy.houseprice.tw/house/37666885_1662188",
     "buy.houseprice.tw/house/38163150_1925660",
     "buy.houseprice.tw/house/38259752_1908049",
     "buy.houseprice.tw/house/38358444_1662188",
@@ -1798,12 +5707,16 @@
     "buy.houseprice.tw/house/38417459_1662188",
     "buy.houseprice.tw/house/38547556_1908049",
     "buy.houseprice.tw/house/38674507_1662188",
+    "buy.houseprice.tw/house/39297767_1662188",
     "buy.houseprice.tw/house/39672900_1908049",
+    "buy.houseprice.tw/house/39673340_1662188",
+    "buy.houseprice.tw/house/39927407_1049004",
     "buy.houseprice.tw/house/39967205_1662188",
     "buy.houseprice.tw/house/40171585_1662188",
     "buy.houseprice.tw/house/40185346_1501808",
     "buy.houseprice.tw/house/40192991_1908049",
     "buy.yungching.com.tw/house/7138166",
+    "buy.yungching.com.tw/house/7297904",
     "buy.yungching.com.tw/house/7315384",
     "buy.yungching.com.tw/house/7395913",
     "buy.yungching.com.tw/house/7465019",
@@ -1811,22 +5724,30 @@
     "buy.yungching.com.tw/house/7529137",
     "buy.yungching.com.tw/house/7529146",
     "buy.yungching.com.tw/house/7529150",
+    "buy.yungching.com.tw/house/7561141",
+    "buy.yungching.com.tw/house/7564274",
     "buy.yungching.com.tw/house/7571939",
     "buy.yungching.com.tw/house/7581383",
     "buy.yungching.com.tw/house/7584247",
     "buy.yungching.com.tw/house/7589868",
+    "buy.yungching.com.tw/house/7592138",
+    "buy.yungching.com.tw/house/7605411",
     "buy.yungching.com.tw/house/7605922",
     "buy.yungching.com.tw/house/7618395",
     "buy.yungching.com.tw/house/7626160",
+    "buy.yungching.com.tw/house/7630098",
     "buy.yungching.com.tw/house/7630118",
     "buy.yungching.com.tw/house/7630194",
     "buy.yungching.com.tw/house/7631331",
     "buy.yungching.com.tw/house/7631601",
+    "buy.yungching.com.tw/house/7652807",
     "sale.591.com.tw/home/house/detail/2/20651373.html",
     "sale.591.com.tw/home/house/detail/2/20923078.html",
+    "sale.591.com.tw/home/house/detail/2/20952099.html",
     "sale.591.com.tw/home/house/detail/2/20957998.html",
     "sale.591.com.tw/home/house/detail/2/20964695.html",
     "sale.591.com.tw/home/house/detail/2/21034998.html",
+    "sale.591.com.tw/home/house/detail/2/21042252.html",
     "sale.591.com.tw/home/house/detail/2/21071829.html",
     "sale.591.com.tw/home/house/detail/2/21072670.html",
     "sale.591.com.tw/home/house/detail/2/21096381.html",
@@ -1855,12 +5776,14 @@
     "sale.591.com.tw/home/house/detail/2/21291430.html",
     "sale.591.com.tw/home/house/detail/2/21291704.html",
     "sale.591.com.tw/home/house/detail/2/21298510.html",
+    "sale.591.com.tw/home/house/detail/2/21316373.html",
     "sale.591.com.tw/home/house/detail/2/21316850.html",
     "sale.591.com.tw/home/house/detail/2/21359418.html",
     "sale.591.com.tw/home/house/detail/2/21380086.html",
     "sale.591.com.tw/home/house/detail/2/21386730.html",
     "sale.591.com.tw/home/house/detail/2/21399728.html",
     "sale.591.com.tw/home/house/detail/2/21400553.html",
+    "sale.591.com.tw/home/house/detail/2/21421805.html",
     "sale.591.com.tw/home/house/detail/2/21437543.html",
     "sale.591.com.tw/home/house/detail/2/21439027.html",
     "sale.591.com.tw/home/house/detail/2/21486845.html",
